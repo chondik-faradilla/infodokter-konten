@@ -17,6 +17,7 @@ Secrets yang dibaca dari environment (tidak pernah dicetak):
   THREADS_USER_ID   id akun Threads (opsional)
 
 Status posting dicatat di status.json di folder konten, supaya tidak ada posting ganda.
+Penanda tahan: status.json berisi "tahan": true (atau alasan) -> folder dilewati.
 """
 import json
 import os
@@ -61,12 +62,15 @@ def public_url(path: pathlib.Path) -> str:
 def pick_folder(slot: str) -> pathlib.Path | None:
     today = datetime.datetime.now(WIB).strftime("%Y-%m-%d")
     main = QUEUE / f"{today}-{slot}"
+    if main.is_dir() and ditahan(main):
+        print(f"{main.name} ditahan. Tidak ada yang diposting.")
+        return "SELESAI"
     if main.is_dir() and not done(main):
         return main
     if main.is_dir() and done(main):
         print(f"{main.name} sudah terposting lebih awal. Tidak ada yang perlu diposting.")
         return "SELESAI"
-    spares = sorted(p for p in QUEUE.glob("cadangan-*") if p.is_dir() and not done(p))
+    spares = sorted(p for p in QUEUE.glob("cadangan-*") if p.is_dir() and not done(p) and not ditahan(p))
     if spares:
         print(f"Konten {main.name} tidak ada, memakai cadangan {spares[0].name}")
         return spares[0]
@@ -80,6 +84,10 @@ def load_status(folder):
 
 def save_status(folder, status):
     (folder / "status.json").write_text(json.dumps(status, indent=2, ensure_ascii=False))
+
+
+def ditahan(folder):
+    return bool(load_status(folder).get("tahan"))
 
 
 def done(folder):
@@ -139,6 +147,9 @@ def main():
     if not folder:
         print("Antrean kosong: tidak ada konten untuk diposting.")
         sys.exit(1)
+
+    if ditahan(folder):  # juga untuk folder yang dipilih manual
+        print(f"{folder.name} ditahan. Tidak ada yang diposting."); return
 
     caption = (folder / "caption.txt").read_text(encoding="utf-8").strip()
     status = load_status(folder)

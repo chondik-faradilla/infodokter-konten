@@ -8,8 +8,9 @@
    "elements": [
     {"type": "text", "lines": ["Mandi malam bikin rematik?", "Faktanya, ada"], "size": 66, "y": 520, "at": 0.1},
     {"type": "number", "value": 3, "size": 300, "y": 790, "color": [226, 76, 75], "at": 2.2, "count": 0.8, "dots": false},
-    {"type": "text", "lines": ["*jenis_rematik* umum", "bukan karena mandi malam"], "size": 76, "y": 1060, "at": 3.0},
-    {"type": "icon", "icon": "tub", "size": 220, "x": 540, "y": 1320, "at": 3.8, "rot": 4},
+    {"type": "text", "lines": ["*jenis_rematik* umum"], "size": 86, "y": 1040, "at": 3.0},
+    {"type": "text", "lines": ["bukan karena mandi malam"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1190, "at": 5.0},
+    {"type": "icon", "icon": "tub", "size": 180, "x": 540, "y": 1380, "at": 5.6, "rot": 4},
     {"type": "source", "text": "Sumber: dr. Rudy Hidayat, Sp.PD-KR via Cenderawasih Pos, 28/11/2026", "at": 0.6}
    ]
   },

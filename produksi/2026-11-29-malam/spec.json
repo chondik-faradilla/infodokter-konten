@@ -10,8 +10,6 @@
     {"type": "text", "lines": ["Tidak berkaitan dengan risiko", "rematik apa pun"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 790, "at": 2.2},
     {"type": "icon", "icon": "tub", "size": 220, "x": 540, "y": 1060, "at": 3.0, "rot": 4},
     {"type": "text", "lines": ["bukan karena mandi malam"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1310, "at": 5.0},
-    {"type": "text", "lines": ["bukan karena mandi malam"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1190, "at": 5.0},
-    {"type": "icon", "icon": "tub", "size": 180, "x": 540, "y": 1380, "at": 5.6, "rot": 4},
     {"type": "source", "text": "Sumber: dr. Rudy Hidayat, Sp.PD-KR via Cenderawasih Pos, 28/11/2026", "at": 0.6}
    ]
   },
@@ -43,7 +41,7 @@
   {
    "vo": "Penyebabnya berbeda-beda. Namun, faktor keturunan, gangguan sistem kekebalan tubuh, pertambahan usia, serta gaya hidup dapat berperan dalam meningkatkan risiko.",
    "elements": [
-    {"type": "text", "lines": ["Faktor yang *dapat berperan*", "dalam meningkatkan risiko:"], "size": 80, "y": 470, "at": 0.1},
+    {"type": "text", "lines": ["Faktor yang *dapat berperan*", "dalam meningkatkan risiko:"], "size": 56, "y": 470, "at": 0.1},
     {"type": "card", "icon": "check", "text": "Faktor\nketurunan", "y": 780, "h": 210, "at": 1.8, "from": -1, "accent": [240, 150, 60]},
     {"type": "card", "icon": "shield", "text": "Gangguan sistem\nkekebalan tubuh", "y": 1030, "h": 210, "at": 3.4, "from": 1, "accent": [31, 111, 209]},
     {"type": "card", "icon": "walk", "text": "Pertambahan usia\n& gaya hidup", "y": 1280, "h": 210, "at": 5.6, "from": -1},

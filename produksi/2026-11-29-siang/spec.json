@@ -1,0 +1,88 @@
+{
+ "voice": "Achernar",
+ "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+ "accent": [226, 76, 75],
+ "scenes": [
+  {
+   "vo": "Hingga pekan keempat puluh enam tahun ini, Kemenkes mencatat sekitar tiga koma sembilan juta kasus diare akut.",
+   "elements": [
+    {"type": "text", "lines": ["Hingga pekan ke-46 2026,", "Kemenkes mencatat"], "size": 66, "y": 520, "at": 0.1},
+    {"type": "number", "value": 3, "suffix": ",9", "size": 300, "y": 790, "color": [226, 76, 75], "at": 0.6, "count": 1.0, "dots": false},
+    {"type": "text", "lines": ["*juta* kasus diare akut"], "size": 86, "y": 1040, "at": 4.6},
+    {"type": "icon", "icon": "drop", "size": 220, "x": 540, "y": 1280, "at": 5.2, "rot": 4},
+    {"type": "source", "text": "Sumber: Kemenkes via Jawa Pos, 27/11/2026 (data kumulatif s.d. M46)", "at": 0.6}
+   ]
+  },
+  {
+   "vo": "Kemenkes mengingatkan, diare termasuk penyakit yang rawan muncul di musim hujan. Apalagi saat ada banjir dan genangan.",
+   "elements": [
+    {"type": "text", "lines": ["Diare termasuk penyakit", "rawan *musim_hujan*"], "size": 86, "y": 700, "at": 0.1},
+    {"type": "text", "lines": ["Apalagi saat ada banjir"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1050, "at": 5.6},
+    {"type": "source", "text": "Sumber: Kemenkes via Jawa Pos, 27/11/2026", "at": 0.3}
+   ]
+  },
+  {
+   "vo": "Kuman penyebab diare bisa masuk lewat air dan makanan yang tercemar, juga dari tangan yang kotor.",
+   "elements": [
+    {"type": "icon", "icon": "drop", "size": 260, "x": 340, "y": 620, "at": 0.1},
+    {"type": "icon", "icon": "food", "size": 260, "x": 740, "y": 640, "at": 0.4, "rot": -4},
+    {"type": "text", "lines": ["Kuman masuk lewat", "*air_&_makanan* tercemar"], "size": 84, "y": 1000, "at": 0.6},
+    {"type": "text", "lines": ["juga dari tangan yang kotor"], "size": 56, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1230, "at": 5.2},
+    {"type": "source", "text": "Sumber: WHO, fact sheet Diarrhoeal disease (2024)", "at": 0.4}
+   ]
+  },
+  {
+   "vo": "Bahaya utamanya adalah dehidrasi.",
+   "min": 3.6,
+   "elements": [
+    {"type": "mascot", "pose": "dokter-07-menjelaskan-presentasi", "size": 800, "y": 1130, "at": 0.1, "bubble": "Bahaya utamanya:\ndehidrasi!"}
+   ]
+  },
+  {
+   "vo": "Waspadai tanda dehidrasi berat: lemas atau sulit dibangunkan, mata tampak cekung, dan tidak bisa atau malas minum.",
+   "elements": [
+    {"type": "text", "lines": ["Tanda *dehidrasi_berat:*"], "size": 80, "y": 420, "at": 0.1},
+    {"type": "card", "icon": "meter", "text": "Lemas atau\nsulit dibangunkan", "y": 690, "h": 220, "at": 2.6, "from": -1},
+    {"type": "card", "icon": "check", "text": "Mata tampak\ncekung", "y": 960, "h": 220, "at": 4.4, "from": 1, "accent": [31, 111, 209]},
+    {"type": "card", "icon": "drop", "text": "Tidak bisa atau\nmalas minum", "y": 1230, "h": 220, "at": 6.0, "from": -1},
+    {"type": "source", "text": "Sumber: WHO, fact sheet Diarrhoeal disease (2024)", "at": 0.5}
+   ]
+  },
+  {
+   "vo": "Kalau muncul tanda ini, segera ke faskes.",
+   "min": 3.6,
+   "elements": [
+    {"type": "mascot", "pose": "dokter-02-tangan-bersedekap", "size": 800, "y": 1130, "at": 0.1, "bubble": "Ada tanda ini?\nSegera ke faskes!"}
+   ]
+  },
+  {
+   "vo": "Cegah dari rumah: cuci tangan pakai sabun dengan air mengalir, pastikan air minum aman, jaga kebersihan makanan, dan gunakan jamban yang bersih.",
+   "elements": [
+    {"type": "text", "lines": ["Cegah *dari_rumah:*"], "size": 92, "y": 420, "at": 0.1},
+    {"type": "card", "icon": "drop", "text": "Cuci tangan pakai\nsabun & air mengalir", "y": 650, "h": 190, "size": 46, "at": 1.4, "from": -1, "accent": [31, 111, 209]},
+    {"type": "card", "icon": "shield", "text": "Pastikan air\nminum aman", "y": 870, "h": 190, "size": 50, "at": 4.6, "from": 1, "accent": [31, 111, 209]},
+    {"type": "card", "icon": "food", "text": "Jaga kebersihan\nmakanan", "y": 1090, "h": 190, "size": 50, "at": 6.6, "from": -1, "accent": [240, 150, 60]},
+    {"type": "card", "icon": "check", "text": "Gunakan jamban\nyang bersih", "y": 1310, "h": 190, "size": 50, "at": 8.6, "from": 1, "accent": [18, 48, 94]},
+    {"type": "source", "text": "Sumber: WHO (2024); Kemenkes RI", "at": 0.6}
+   ]
+  },
+  {
+   "vo": "Simpan video ini, dan bagikan ke grup keluarga, biar semua tahu tanda bahayanya.",
+   "tail": 2.5,
+   "elements": [
+    {"type": "text", "lines": ["*Simpan* & bagikan", "ke grup keluarga"], "size": 84, "y": 560, "at": 0.1},
+    {"type": "text", "lines": ["Biar semua tahu tanda bahayanya"], "size": 54, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 800, "at": 1.0},
+    {"type": "logo", "w": 780, "y": 1120, "at": 1.6}
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "WASPADA DIARE",
+  "lines": ["Diare saat hujan,", "*jangan_disepelekan*"],
+  "pose": "dokter-07-menjelaskan-presentasi",
+  "accent": [226, 76, 75],
+  "badge": ["3,9 juta", "kasus diare akut 2026"]
+ },
+ "caption": "Sekitar 3,9 juta kasus diare akut tercatat Kemenkes sepanjang 2026, hingga pekan ke-46 😟 Dan diare termasuk penyakit yang rawan muncul di musim hujan, apalagi saat banjir dan genangan.\n\nKuman penyebab diare bisa masuk lewat air dan makanan yang tercemar, juga dari tangan yang kotor. Bahaya utamanya: dehidrasi.\n\n⚠️ Waspadai tanda dehidrasi berat:\n• Lemas atau sulit dibangunkan\n• Mata tampak cekung\n• Tidak bisa atau malas minum\nKalau muncul tanda ini, atau ada darah di tinja, segera ke puskesmas atau fasilitas kesehatan terdekat.\n\nCegah dari rumah:\n✅ Cuci tangan pakai sabun dengan air mengalir\n✅ Pastikan air minum aman\n✅ Jaga kebersihan makanan\n✅ Gunakan jamban yang bersih\n\nSimpan video ini dan bagikan ke grup keluarga, biar semua tahu tanda bahayanya 👇\n\nSumber: Kementerian Kesehatan RI (dikutip Jawa Pos, 27/11/2026, data kumulatif hingga minggu ke-46 2026); WHO, fact sheet Diarrhoeal disease (2024).\n\n#Diare #MusimHujan #Dehidrasi #CuciTanganPakaiSabun #HidupBersih #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+ "threads": "Musim hujan gini, siapa yang di rumahnya paling sering kena diare? 🙋\n\na) Anak-anak\nb) Orang dewasa\nc) Alhamdulillah aman sejauh ini\n\nJawab pakai huruf di komentar. Terus, kebiasaan apa yang paling susah dijaga di rumahmu: cuci tangan pakai sabun atau jaga kebersihan makanan? 👇\n"
+}

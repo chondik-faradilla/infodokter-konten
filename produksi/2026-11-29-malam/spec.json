@@ -1,0 +1,88 @@
+{
+ "voice": "Achernar",
+ "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+ "accent": [31, 111, 209],
+ "scenes": [
+  {
+   "vo": "Mandi malam bikin rematik? Padahal, tiga jenis rematik yang paling sering kita dengar tidak disebabkan oleh mandi malam.",
+   "elements": [
+    {"type": "text", "lines": ["Mandi malam bikin rematik?", "Faktanya, ada"], "size": 66, "y": 520, "at": 0.1},
+    {"type": "number", "value": 3, "size": 300, "y": 790, "color": [226, 76, 75], "at": 2.2, "count": 0.8, "dots": false},
+    {"type": "text", "lines": ["*jenis_rematik* umum", "bukan karena mandi malam"], "size": 76, "y": 1060, "at": 3.0},
+    {"type": "icon", "icon": "tub", "size": 220, "x": 540, "y": 1320, "at": 3.8, "rot": 4},
+    {"type": "source", "text": "Sumber: dr. Rudy Hidayat, Sp.PD-KR via Cenderawasih Pos, 28/11/2026", "at": 0.6}
+   ]
+  },
+  {
+   "vo": "Menurut dokter spesialis reumatologi, itu mitos. Tidak ada kaitan mandi malam dengan risiko penyakit rematik apa pun.",
+   "elements": [
+    {"type": "text", "lines": ["Kata dokter reumatologi:"], "size": 70, "y": 560, "color": [31, 111, 209], "at": 0.1},
+    {"type": "text", "lines": ["*Itu_mitos!*"], "size": 96, "y": 780, "at": 2.6},
+    {"type": "text", "lines": ["Tak berkaitan dengan", "risiko rematik apa pun"], "size": 80, "y": 1060, "at": 3.8},
+    {"type": "source", "text": "Sumber: dr. Rudy Hidayat, Sp.PD-KR via Cenderawasih Pos, 28/11/2026", "at": 0.3}
+   ]
+  },
+  {
+   "vo": "Rematik adalah istilah umum untuk gangguan sendi, otot, dan jaringan di sekitarnya. Contohnya osteoartritis, rheumatoid arthritis, dan asam urat.",
+   "elements": [
+    {"type": "icon", "icon": "walk", "size": 260, "x": 540, "y": 600, "at": 0.1},
+    {"type": "text", "lines": ["Rematik = istilah umum", "gangguan *sendi_&_otot*"], "size": 80, "y": 920, "at": 0.4},
+    {"type": "text", "lines": ["Osteoartritis, rheumatoid", "arthritis, asam urat"], "size": 54, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1200, "at": 6.4},
+    {"type": "source", "text": "Sumber: Cenderawasih Pos, 28/11/2026", "at": 0.4}
+   ]
+  },
+  {
+   "vo": "Lalu, apa penyebab sebenarnya?",
+   "min": 3.6,
+   "elements": [
+    {"type": "mascot", "pose": "dokter-11-bingung-bertanya", "size": 800, "y": 1130, "at": 0.1, "bubble": "Lalu, apa penyebab\nsebenarnya?"}
+   ]
+  },
+  {
+   "vo": "Yang berperan justru faktor keturunan, gangguan sistem kekebalan tubuh, serta pertambahan usia dan gaya hidup.",
+   "elements": [
+    {"type": "text", "lines": ["Yang *berperan* justru:"], "size": 80, "y": 470, "at": 0.1},
+    {"type": "card", "icon": "check", "text": "Faktor\nketurunan", "y": 780, "h": 210, "at": 1.8, "from": -1, "accent": [240, 150, 60]},
+    {"type": "card", "icon": "shield", "text": "Gangguan sistem\nkekebalan tubuh", "y": 1030, "h": 210, "at": 3.4, "from": 1, "accent": [31, 111, 209]},
+    {"type": "card", "icon": "walk", "text": "Pertambahan usia\n& gaya hidup", "y": 1280, "h": 210, "at": 5.6, "from": -1},
+    {"type": "source", "text": "Sumber: Cenderawasih Pos, 28/11/2026", "at": 0.5}
+   ]
+  },
+  {
+   "vo": "Jadi, mandi malam bukan penyebab rematik.",
+   "min": 3.6,
+   "elements": [
+    {"type": "mascot", "pose": "dokter-09-oke-mengedip", "size": 800, "y": 1130, "at": 0.1, "bubble": "Mandi malam bukan\npenyebab rematik"}
+   ]
+  },
+  {
+   "vo": "Jaga sendimu: aktif bergerak, jaga berat badan ideal, hindari beban berlebihan pada sendi, dan periksa ke dokter bila sendi nyeri, kaku, atau bengkak.",
+   "elements": [
+    {"type": "text", "lines": ["Jaga *sendimu:*"], "size": 92, "y": 420, "at": 0.1},
+    {"type": "card", "icon": "walk", "text": "Aktif bergerak\n& rutin olahraga", "y": 650, "h": 190, "size": 50, "at": 1.2, "from": -1, "accent": [31, 111, 209]},
+    {"type": "card", "icon": "scale", "text": "Jaga berat\nbadan ideal", "y": 870, "h": 190, "size": 50, "at": 2.6, "from": 1, "accent": [240, 150, 60]},
+    {"type": "card", "icon": "shield", "text": "Hindari beban\nsendi berlebihan", "y": 1090, "h": 190, "size": 50, "at": 4.4, "from": -1},
+    {"type": "card", "icon": "clinic", "text": "Nyeri, kaku, bengkak?\nPeriksa ke dokter", "y": 1310, "h": 190, "size": 46, "at": 7.2, "from": 1, "accent": [18, 48, 94]},
+    {"type": "source", "text": "Sumber: WHO, fact sheet Osteoarthritis (2023)", "at": 0.6}
+   ]
+  },
+  {
+   "vo": "Mitos apa lagi yang sering kamu dengar soal rematik? Tulis di kolom komentar, ya.",
+   "tail": 2.5,
+   "elements": [
+    {"type": "text", "lines": ["Mitos *rematik* apa lagi", "yang sering kamu dengar?"], "size": 80, "y": 560, "at": 0.1},
+    {"type": "text", "lines": ["Tulis di kolom komentar"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 800, "at": 1.0},
+    {"type": "logo", "w": 780, "y": 1120, "at": 1.6}
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "MITOS VS FAKTA",
+  "lines": ["Mandi malam", "bikin *rematik?*"],
+  "pose": "dokter-11-bingung-bertanya",
+  "accent": [31, 111, 209],
+  "badge": ["MITOS", "kata dokter reumatologi"]
+ },
+ "caption": "Mandi malam bikin rematik? Kata dokter spesialis reumatologi: itu mitos 🛁 Tidak ada kaitan antara mandi malam dengan risiko penyakit rematik apa pun.\n\nRematik adalah istilah umum untuk gangguan sendi, otot, dan jaringan di sekitarnya, misalnya osteoartritis, rheumatoid arthritis, dan asam urat. Yang berperan justru:\n🧬 Faktor keturunan\n🛡️ Gangguan sistem kekebalan tubuh\n⏳ Pertambahan usia & gaya hidup\n\nJaga sendimu:\n✅ Aktif bergerak & rutin olahraga\n✅ Jaga berat badan ideal\n✅ Hindari beban berlebihan pada sendi\n✅ Sendi nyeri, kaku, atau bengkak? Periksa ke dokter\n\nMitos apa lagi yang sering kamu dengar soal rematik? Tulis di komentar 👇 Bagikan ke keluarga yang masih takut mandi malam.\n\nSumber: dr. Rudy Hidayat, Sp.PD-KR (dikutip Cenderawasih Pos, 28/11/2026); WHO, fact sheet Osteoarthritis (2023).\n\n#Rematik #MitosKesehatan #MandiMalam #KesehatanSendi #HidupSehat #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+ "threads": "Siapa yang dari kecil dilarang mandi malam karena katanya nanti rematik? 🙋\n\nKata dokter spesialis reumatologi, itu mitos.\n\nDulu di rumahmu, larangan apa lagi yang \"katanya\" bikin sakit? Ceritain di komentar, penasaran yang paling unik 👇\n"
+}

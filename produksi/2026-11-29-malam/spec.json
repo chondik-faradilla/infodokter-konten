@@ -4,11 +4,12 @@
  "accent": [31, 111, 209],
  "scenes": [
   {
-   "vo": "Mandi malam bikin rematik? Padahal, tiga jenis rematik yang paling sering kita dengar tidak disebabkan oleh mandi malam.",
+   "vo": "Mandi malam bikin rematik? Padahal, beberapa jenis rematik yang sering kita dengar tidak disebabkan oleh mandi malam.",
    "elements": [
-    {"type": "text", "lines": ["Mandi malam bikin rematik?", "Faktanya, ada"], "size": 66, "y": 520, "at": 0.1},
-    {"type": "number", "value": 3, "size": 300, "y": 790, "color": [226, 76, 75], "at": 2.2, "count": 0.8, "dots": false},
-    {"type": "text", "lines": ["*jenis_rematik* umum"], "size": 86, "y": 1040, "at": 3.0},
+    {"type": "text", "lines": ["Mandi malam bikin rematik?", "Itu *mitos*"], "size": 66, "y": 520, "at": 0.1},
+    {"type": "text", "lines": ["Tidak berkaitan dengan risiko", "rematik apa pun"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 790, "at": 2.2},
+    {"type": "icon", "icon": "tub", "size": 220, "x": 540, "y": 1060, "at": 3.0, "rot": 4},
+    {"type": "text", "lines": ["bukan karena mandi malam"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1310, "at": 5.0},
     {"type": "text", "lines": ["bukan karena mandi malam"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1190, "at": 5.0},
     {"type": "icon", "icon": "tub", "size": 180, "x": 540, "y": 1380, "at": 5.6, "rot": 4},
     {"type": "source", "text": "Sumber: dr. Rudy Hidayat, Sp.PD-KR via Cenderawasih Pos, 28/11/2026", "at": 0.6}
@@ -33,16 +34,16 @@
    ]
   },
   {
-   "vo": "Lalu, apa penyebab sebenarnya?",
+   "vo": "Lalu, apa yang berperan?",
    "min": 3.6,
    "elements": [
-    {"type": "mascot", "pose": "dokter-11-bingung-bertanya", "size": 800, "y": 1130, "at": 0.1, "bubble": "Lalu, apa penyebab\nsebenarnya?"}
+    {"type": "mascot", "pose": "dokter-11-bingung-bertanya", "size": 800, "y": 1130, "at": 0.1, "bubble": "Lalu, apa yang\nberperan?"}
    ]
   },
   {
-   "vo": "Yang berperan justru faktor keturunan, gangguan sistem kekebalan tubuh, serta pertambahan usia dan gaya hidup.",
+   "vo": "Penyebabnya berbeda-beda. Namun, faktor keturunan, gangguan sistem kekebalan tubuh, pertambahan usia, serta gaya hidup dapat berperan dalam meningkatkan risiko.",
    "elements": [
-    {"type": "text", "lines": ["Yang *berperan* justru:"], "size": 80, "y": 470, "at": 0.1},
+    {"type": "text", "lines": ["Faktor yang *dapat berperan*", "dalam meningkatkan risiko:"], "size": 80, "y": 470, "at": 0.1},
     {"type": "card", "icon": "check", "text": "Faktor\nketurunan", "y": 780, "h": 210, "at": 1.8, "from": -1, "accent": [240, 150, 60]},
     {"type": "card", "icon": "shield", "text": "Gangguan sistem\nkekebalan tubuh", "y": 1030, "h": 210, "at": 3.4, "from": 1, "accent": [31, 111, 209]},
     {"type": "card", "icon": "walk", "text": "Pertambahan usia\n& gaya hidup", "y": 1280, "h": 210, "at": 5.6, "from": -1},
@@ -57,9 +58,9 @@
    ]
   },
   {
-   "vo": "Jaga sendimu: aktif bergerak, jaga berat badan ideal, hindari beban berlebihan pada sendi, dan periksa ke dokter bila sendi nyeri, kaku, atau bengkak.",
+   "vo": "Cegah osteoartritis: aktif bergerak, jaga berat badan ideal, hindari beban berlebihan pada sendi, dan periksa ke dokter bila sendi nyeri, kaku, atau bengkak.",
    "elements": [
-    {"type": "text", "lines": ["Jaga *sendimu:*"], "size": 92, "y": 420, "at": 0.1},
+    {"type": "text", "lines": ["Cegah osteoartritis:"], "size": 92, "y": 420, "at": 0.1},
     {"type": "card", "icon": "walk", "text": "Aktif bergerak\n& rutin olahraga", "y": 650, "h": 190, "size": 50, "at": 1.2, "from": -1, "accent": [31, 111, 209]},
     {"type": "card", "icon": "scale", "text": "Jaga berat\nbadan ideal", "y": 870, "h": 190, "size": 50, "at": 2.6, "from": 1, "accent": [240, 150, 60]},
     {"type": "card", "icon": "shield", "text": "Hindari beban\nsendi berlebihan", "y": 1090, "h": 190, "size": 50, "at": 4.4, "from": -1},
@@ -84,6 +85,6 @@
   "accent": [31, 111, 209],
   "badge": ["MITOS", "kata dokter reumatologi"]
  },
- "caption": "Mandi malam bikin rematik? Kata dokter spesialis reumatologi: itu mitos 🛁 Tidak ada kaitan antara mandi malam dengan risiko penyakit rematik apa pun.\n\nRematik adalah istilah umum untuk gangguan sendi, otot, dan jaringan di sekitarnya, misalnya osteoartritis, rheumatoid arthritis, dan asam urat. Yang berperan justru:\n🧬 Faktor keturunan\n🛡️ Gangguan sistem kekebalan tubuh\n⏳ Pertambahan usia & gaya hidup\n\nJaga sendimu:\n✅ Aktif bergerak & rutin olahraga\n✅ Jaga berat badan ideal\n✅ Hindari beban berlebihan pada sendi\n✅ Sendi nyeri, kaku, atau bengkak? Periksa ke dokter\n\nMitos apa lagi yang sering kamu dengar soal rematik? Tulis di komentar 👇 Bagikan ke keluarga yang masih takut mandi malam.\n\nSumber: dr. Rudy Hidayat, Sp.PD-KR (dikutip Cenderawasih Pos, 28/11/2026); WHO, fact sheet Osteoarthritis (2023).\n\n#Rematik #MitosKesehatan #MandiMalam #KesehatanSendi #HidupSehat #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+ "caption": "Mandi malam bikin rematik? Kata dokter spesialis reumatologi: itu mitos 🛁 Tidak ada kaitan antara mandi malam dengan risiko penyakit rematik apa pun.\n\nRematik adalah istilah umum untuk gangguan sendi, otot, dan jaringan di sekitarnya, misalnya osteoartritis, rheumatoid arthritis, dan asam urat. Faktor yang dapat berperan dalam meningkatkan risiko:\n🧬 Faktor keturunan\n🛡️ Gangguan sistem kekebalan tubuh\n⏳ Pertambahan usia & gaya hidup\n\nCegah osteoartritis:\n✅ Aktif bergerak & rutin olahraga\n✅ Jaga berat badan ideal\n✅ Hindari beban berlebihan pada sendi\n✅ Sendi nyeri, kaku, atau bengkak? Periksa ke dokter\n\nMitos apa lagi yang sering kamu dengar soal rematik? Tulis di komentar 👇 Bagikan ke keluarga yang masih takut mandi malam.\n\nSumber: dr. Rudy Hidayat, Sp.PD-KR (dikutip Cenderawasih Pos, 28/11/2026); WHO, fact sheet Osteoarthritis (2023).\n\n#Rematik #MitosKesehatan #MandiMalam #KesehatanSendi #HidupSehat #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
  "threads": "Siapa yang dari kecil dilarang mandi malam karena katanya nanti rematik? 🙋\n\nKata dokter spesialis reumatologi, itu mitos.\n\nDulu di rumahmu, larangan apa lagi yang \"katanya\" bikin sakit? Ceritain di komentar, penasaran yang paling unik 👇\n"
 }

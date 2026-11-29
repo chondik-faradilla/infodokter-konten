@@ -14,10 +14,10 @@
    ]
   },
   {
-   "vo": "Kemenkes mengingatkan, diare termasuk penyakit yang rawan muncul di musim hujan. Apalagi saat ada banjir dan genangan.",
+   "vo": "Kemenkes mengingatkan, diare termasuk penyakit di musim hujan. Masyarakat diminta melakukan pencegahan sesuai karakteristik penyakit, terutama ketika menghadapi genangan air dan banjir.",
    "elements": [
-    {"type": "text", "lines": ["Diare termasuk penyakit", "rawan *musim_hujan*"], "size": 86, "y": 700, "at": 0.1},
-    {"type": "text", "lines": ["Apalagi saat ada banjir"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1050, "at": 5.6},
+    {"type": "text", "lines": ["Diare termasuk penyakit", "*musim_hujan*"], "size": 86, "y": 700, "at": 0.1},
+    {"type": "text", "lines": ["Pencegahan saat", "genangan & banjir"], "size": 58, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1050, "at": 5.6},
     {"type": "source", "text": "Sumber: Kemenkes via Jawa Pos, 27/11/2026", "at": 0.3}
    ]
   },
@@ -28,7 +28,7 @@
     {"type": "icon", "icon": "food", "size": 260, "x": 740, "y": 640, "at": 0.4, "rot": -4},
     {"type": "text", "lines": ["Kuman masuk lewat", "*air_&_makanan* tercemar"], "size": 84, "y": 1000, "at": 0.6},
     {"type": "text", "lines": ["juga dari tangan yang kotor"], "size": 56, "kind": "body", "weight": 800, "color": [31, 111, 209], "y": 1230, "at": 5.2},
-    {"type": "source", "text": "Sumber: WHO, fact sheet Diarrhoeal disease (2024)", "at": 0.4}
+    {"type": "source", "text": "Sumber: WHO, fact sheet Diarrhoeal disease (2024); Kemenkes RI", "at": 0.4}
    ]
   },
   {
@@ -39,10 +39,10 @@
    ]
   },
   {
-   "vo": "Waspadai tanda dehidrasi berat: lemas atau sulit dibangunkan, mata tampak cekung, dan tidak bisa atau malas minum.",
+   "vo": "Waspadai tanda dehidrasi berat (minimal dua tanda): sangat lesu atau tidak sadar, mata tampak cekung, dan tidak bisa atau malas minum.",
    "elements": [
-    {"type": "text", "lines": ["Tanda *dehidrasi_berat:*"], "size": 80, "y": 420, "at": 0.1},
-    {"type": "card", "icon": "meter", "text": "Lemas atau\nsulit dibangunkan", "y": 690, "h": 220, "at": 2.6, "from": -1},
+    {"type": "text", "lines": ["Tanda *dehidrasi_berat:*", "minimal dua tanda"], "size": 80, "y": 420, "at": 0.1},
+    {"type": "card", "icon": "meter", "text": "Sangat lesu atau\ntidak sadar", "y": 690, "h": 220, "at": 2.6, "from": -1},
     {"type": "card", "icon": "check", "text": "Mata tampak\ncekung", "y": 960, "h": 220, "at": 4.4, "from": 1, "accent": [31, 111, 209]},
     {"type": "card", "icon": "drop", "text": "Tidak bisa atau\nmalas minum", "y": 1230, "h": 220, "at": 6.0, "from": -1},
     {"type": "source", "text": "Sumber: WHO, fact sheet Diarrhoeal disease (2024)", "at": 0.5}
@@ -83,6 +83,6 @@
   "accent": [226, 76, 75],
   "badge": ["3,9 juta", "kasus diare akut 2026"]
  },
- "caption": "Sekitar 3,9 juta kasus diare akut tercatat Kemenkes sepanjang 2026, hingga pekan ke-46 😟 Dan diare termasuk penyakit yang rawan muncul di musim hujan, apalagi saat banjir dan genangan.\n\nKuman penyebab diare bisa masuk lewat air dan makanan yang tercemar, juga dari tangan yang kotor. Bahaya utamanya: dehidrasi.\n\n⚠️ Waspadai tanda dehidrasi berat:\n• Lemas atau sulit dibangunkan\n• Mata tampak cekung\n• Tidak bisa atau malas minum\nKalau muncul tanda ini, atau ada darah di tinja, segera ke puskesmas atau fasilitas kesehatan terdekat.\n\nCegah dari rumah:\n✅ Cuci tangan pakai sabun dengan air mengalir\n✅ Pastikan air minum aman\n✅ Jaga kebersihan makanan\n✅ Gunakan jamban yang bersih\n\nSimpan video ini dan bagikan ke grup keluarga, biar semua tahu tanda bahayanya 👇\n\nSumber: Kementerian Kesehatan RI (dikutip Jawa Pos, 27/11/2026, data kumulatif hingga minggu ke-46 2026); WHO, fact sheet Diarrhoeal disease (2024).\n\n#Diare #MusimHujan #Dehidrasi #CuciTanganPakaiSabun #HidupBersih #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+ "caption": "Sekitar 3,9 juta kasus diare akut tercatat Kemenkes sepanjang 2026, hingga pekan ke-46 😟 Dan diare termasuk penyakit di musim hujan. Masyarakat diminta melakukan pencegahan sesuai karakteristik penyakit, terutama saat ada genangan air dan banjir.\n\nKuman penyebab diare bisa masuk lewat air dan makanan yang tercemar, juga dari tangan yang kotor. Bahaya utamanya: dehidrasi.\n\n⚠️ Waspadai tanda dehidrasi berat (minimal dua tanda):\n• Sangat lesu atau tidak sadar\n• Mata tampak cekung\n• Tidak bisa atau malas minum\nKalau muncul tanda ini, atau ada darah di tinja, segera ke puskesmas atau fasilitas kesehatan terdekat.\n\nCegah dari rumah:\n✅ Cuci tangan pakai sabun dengan air mengalir\n✅ Pastikan air minum aman\n✅ Jaga kebersihan makanan\n✅ Gunakan jamban yang bersih\n\nSimpan video ini dan bagikan ke grup keluarga, biar semua tahu tanda bahayanya 👇\n\nSumber: Kementerian Kesehatan RI (dikutip Jawa Pos, 27/11/2026, data kumulatif hingga minggu ke-46 2026); WHO, fact sheet Diarrhoeal disease (2024).\n\n#Diare #MusimHujan #Dehidrasi #CuciTanganPakaiSabun #HidupBersih #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
  "threads": "Musim hujan gini, siapa yang di rumahnya paling sering kena diare? 🙋\n\na) Anak-anak\nb) Orang dewasa\nc) Alhamdulillah aman sejauh ini\n\nJawab pakai huruf di komentar. Terus, kebiasaan apa yang paling susah dijaga di rumahmu: cuci tangan pakai sabun atau jaga kebersihan makanan? 👇\n"
 }

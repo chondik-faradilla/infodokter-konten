@@ -1,0 +1,340 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "BPOM mengamankan obat bahan alam ilegal yang diduga mengandung bahan kimia obat di Jawa Barat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "BPOM amankan OBA ilegal,",
+            "*diduga* mengandung BKO"
+          ],
+          "size": 64,
+          "y": 490,
+          "at": 0.1
+        },
+        {
+          "type": "number",
+          "value": 218,
+          "size": 260,
+          "y": 790,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 0.4,
+          "count": 1.8,
+          "dots": false
+        },
+        {
+          "type": "text",
+          "lines": [
+            "item barang bukti"
+          ],
+          "size": 72,
+          "y": 980,
+          "at": 1.2
+        },
+        {
+          "type": "icon",
+          "icon": "drop",
+          "size": 220,
+          "x": 540,
+          "y": 1250,
+          "at": 1.6
+        },
+        {
+          "type": "source",
+          "text": "Sumber: BPOM, 7 Oktober 2024",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Barang bukti obat bahan alam ilegal yang disita: dua ratus delapan belas item, dengan nilai keekonomian sekitar delapan koma satu miliar rupiah.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Barang bukti disita:",
+            "218 item"
+          ],
+          "size": 80,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Nilai keekonomian",
+            "sekitar *Rp8,1_miliar*"
+          ],
+          "size": 84,
+          "y": 1050,
+          "at": 3.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: BPOM, 7 Oktober 2024",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Bahan kimia obat yang ditemukan antara lain sildenafil sitrat, fenilbutazon, metampiron, piroksikam, parasetamol, dan deksametason.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "BKO yang ditemukan,",
+            "*antara_lain:*"
+          ],
+          "size": 78,
+          "y": 500,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "sildenafil sitrat",
+            "fenilbutazon",
+            "metampiron",
+            "piroksikam",
+            "parasetamol",
+            "deksametason"
+          ],
+          "size": 66,
+          "y": 950,
+          "at": 1.8
+        },
+        {
+          "type": "source",
+          "text": "Sumber: BPOM, 7 Oktober 2024",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Produk seperti Cobra X, Spider, Tawon Liar, Tongkat arab, Xian Ling sudah dalam public warning BPOM.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Produk public warning\nperlu diwaspadai!"
+        }
+      ]
+    },
+    {
+      "vo": "Konsumsi obat bahan alam tanpa izin edar dan atau mengandung bahan kimia obat sangat berisiko bagi kesehatan, bisa mengakibatkan kerusakan organ tubuh, seperti gagal ginjal, kerusakan hati, dan gangguan kesehatan lainnya, bahkan kematian.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "OBA tanpa izin edar",
+            "dan/atau mengandung BKO",
+            "*bisa* mengakibatkan",
+            "kerusakan organ, seperti:"
+          ],
+          "size": 64,
+          "y": 560,
+          "at": 0.09
+        },
+        {
+          "type": "card",
+          "icon": "drop",
+          "text": "Gagal ginjal",
+          "y": 840,
+          "h": 200,
+          "size": 48,
+          "at": 7.49,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Kerusakan hati, dan\ngangguan lainnya",
+          "y": 1070,
+          "h": 200,
+          "size": 48,
+          "at": 8.81,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Bahkan kematian",
+          "y": 1300,
+          "h": 200,
+          "size": 48,
+          "at": 11.9,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: BPOM, 7 Oktober 2024",
+          "at": 0.44
+        }
+      ]
+    },
+    {
+      "vo": "Penindakan ini kerja sama PPNS Balai Besar POM di Bandung, Polda Jabar, dan Kejaksaan Tinggi Jabar.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-07-menjelaskan-presentasi",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "PPNS BBPOM Bandung,\nPolda Jabar, dan\nKejaksaan Tinggi Jabar"
+        }
+      ]
+    },
+    {
+      "vo": "Kepala BPOM mendorong semua pelaku usaha obat bahan alam agar dapat berperan aktif memastikan jaminan keamanan, khasiat atau manfaat, dan mutu obat bahan alam yang diproduksi atau diedarkan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kepala BPOM mendorong",
+            "pelaku usaha OBA agar",
+            "*dapat* berperan aktif:"
+          ],
+          "size": 68,
+          "y": 540,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Produsen",
+          "y": 800,
+          "h": 210,
+          "size": 48,
+          "at": 1.5,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Distributor/agen",
+          "y": 1050,
+          "h": 210,
+          "size": 48,
+          "at": 3,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Retailer",
+          "y": 1300,
+          "h": 210,
+          "size": 48,
+          "at": 4.5,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: BPOM, 7 Oktober 2024",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Sudah tahu soal temuan BPOM ini? Jawab di kolom komentar.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Sudah tahu soal",
+            "*temuan_BPOM* ini?"
+          ],
+          "size": 86,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Jawab di kolom komentar"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        },
+        {
+          "type": "source",
+          "text": "Sumber: BPOM, 7 Oktober 2024",
+          "at": 0.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "TEMUAN BPOM",
+    "lines": [
+      "OBA ilegal",
+      "*diduga*",
+      "mengandung *BKO*"
+    ],
+    "pose": "dokter-01-jempol-semangat",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "218",
+      "item disita"
+    ]
+  },
+  "caption": "BPOM mengamankan obat bahan alam (OBA) ilegal yang diduga mengandung bahan kimia obat (BKO) di Jawa Barat 😱\n\nBarang bukti OBA ilegal yang disita: 218 item, dengan nilai keekonomian sekitar Rp8,1 miliar.\n\nProduk ilegal ini diedarkan ke toko jamu seduh di wilayah Jawa Barat, antara lain Bandung, Cimahi, Purwakarta, Depok, dan Subang.\n\nBKO yang ditemukan antara lain sildenafil sitrat, fenilbutazon, metampiron, piroksikam, parasetamol, dan deksametason. Beberapa produk yang ditemukan sudah masuk public warning BPOM, seperti Cobra X, Spider, Tawon Liar, Tongkat arab, dan Xian Ling.\n\nKonsumsi obat bahan alam tanpa izin edar dan/atau mengandung BKO sangat berisiko bagi kesehatan, bisa mengakibatkan kerusakan organ tubuh, seperti gagal ginjal, kerusakan hati, dan gangguan kesehatan lainnya, bahkan kematian.\n\nPenindakan ini kerja sama PPNS Balai Besar POM di Bandung bersama Polda Jabar dan Kejaksaan Tinggi Jabar.\n\nSimpan dan bagikan info ini 💬\n\nSumber: Badan Pengawas Obat dan Makanan (BPOM), 7 Oktober 2024.\n\n#BPOM #BKO #ObatBahanAlam #KeamananObat #Kesehatan #InfoKesehatan #infodokter #inidokterku",
+  "threads": "Pernah beli jamu di toko jamu seduh?\n\nA) Pernah\nB) Belum pernah\n\nJawab pakai huruf di komentar! 💬"
+}

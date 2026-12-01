@@ -1,0 +1,301 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Kunyit tidak hanya dikenal sebagai bumbu dapur. Simak artikel di situs Kementerian Kesehatan, dua Agustus dua ribu dua puluh dua.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kunyit bukan cuma",
+            "*bumbu_dapur*"
+          ],
+          "size": 84,
+          "y": 650,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "check",
+          "size": 220,
+          "x": 540,
+          "y": 1050,
+          "at": 1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2 Agustus 2022",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "vo": "Sejak dulu kunyit dimanfaatkan dalam pengobatan tradisional. Selain membantu mengatasi masalah kewanitaan, khasiat lainnya mulai dari mengurangi peradangan, mengatasi masalah pencernaan, hingga meningkatkan daya tahan tubuh.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Dalam pengobatan",
+            "tradisional"
+          ],
+          "size": 72,
+          "y": 560,
+          "weight": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Peradangan, pencernaan,",
+            "daya tahan tubuh"
+          ],
+          "size": 56,
+          "y": 800,
+          "kind": "body",
+          "at": 4
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2 Agustus 2022",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "vo": "Senyawa kurkumin di kunyit baik untuk membantu meredakan peradangan. Kandungan ini menutup kerja sitokin dan enzim penyebab inflamasi.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 180,
+          "x": 540,
+          "y": 480,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Kurkumin bantu",
+            "redakan peradangan"
+          ],
+          "size": 60,
+          "y": 760,
+          "weight": 600,
+          "at": 0.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2 Agustus 2022",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "vo": "Kurkumin juga dipercaya bisa mengendalikan produksi asam lambung yang berlebih.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "bubble": "Kurkumin dipercaya\nbisa kendalikan\nasam lambung berlebih",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "vo": "Beberapa penelitian menunjukkan bahwa mengonsumsi ekstrak kunyit dapat mengurangi rasa nyeri osteoarthritis. Pada perut kembung, kurkumin bisa membuat pergerakan di organ pencernaan lebih lancar, sehingga tekanan gas di dalam perut dapat dikurangi. Kunyit bisa menurunkan glukosa di darah.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Manfaat kunyit"
+          ],
+          "size": 80,
+          "y": 420,
+          "weight": 700,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 0.08
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Beberapa penelitian:\nekstrak kunyit dapat\nkurangi rasa nyeri\nosteoarthritis",
+          "y": 690,
+          "h": 220,
+          "size": 44,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ],
+          "at": 0.4
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Perut kembung:\ntekanan gas di perut\ndapat dikurangi",
+          "y": 960,
+          "h": 220,
+          "size": 44,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ],
+          "at": 6.42
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Kunyit bisa\nturunkan glukosa\ndi darah",
+          "y": 1230,
+          "h": 220,
+          "size": 44,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ],
+          "at": 14.45
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2 Agustus 2022",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "vo": "Masih dibutuhkan penelitian lebih lanjut untuk memastikan efektivitas kunyit dalam menurunkan risiko penyakit jantung.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-07-menjelaskan-presentasi",
+          "size": 800,
+          "y": 1130,
+          "bubble": "Untuk jantung,\nmasih dibutuhkan\npenelitian lanjut",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "vo": "Bila ingin memakai ekstrak kunyit untuk mengobati osteoarthritis, konsultasikan lebih dulu ke dokter untuk mengetahui dosis yang tepat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Sebelum *pakai*"
+          ],
+          "size": 72,
+          "y": 480,
+          "weight": 700,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 0.09
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Ingin pakai\nekstrak kunyit untuk\nosteoarthritis?",
+          "y": 780,
+          "h": 220,
+          "size": 46,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ],
+          "at": 0.45
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Konsultasikan lebih dulu\nke dokter untuk\nmengetahui dosis yang tepat",
+          "y": 1030,
+          "h": 220,
+          "size": 42,
+          "from": 1,
+          "accent": [
+            226,
+            76,
+            75
+          ],
+          "at": 4.05
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2 Agustus 2022",
+          "at": 1.35
+        }
+      ]
+    },
+    {
+      "vo": "Pernah minum jamu kunyit asam? Ceritakan di komentar, dan bagikan ke keluarga.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pernah minum",
+            "*jamu_kunyit_asam?*"
+          ],
+          "size": 76,
+          "y": 560,
+          "weight": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan ke keluarga"
+          ],
+          "size": 56,
+          "y": 800,
+          "kind": "body",
+          "at": 0.8
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "ARTIKEL KEMENKES",
+    "lines": [
+      "Manfaat *kunyit*",
+      "untuk kesehatan"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ]
+  },
+  "caption": "Kunyit bukan cuma bumbu dapur! 🌿\n\nDari artikel di situs Ditjen Keslan Kemenkes:\n• Osteoarthritis: beberapa penelitian menunjukkan konsumsi ekstrak kunyit dapat mengurangi rasa nyeri\n• Peradangan: senyawa kurkumin baik untuk membantu meredakan peradangan\n• Maag: kurkumin dipercaya bisa mengendalikan produksi asam lambung yang berlebih\n• Perut kembung: kurkumin bisa membuat pergerakan di organ pencernaan lebih lancar, sehingga tekanan gas di dalam perut dapat dikurangi\n• Diabetes: kunyit bisa menurunkan glukosa di darah, dan ekstrak kunir dapat meningkatkan fungsi insulin\n• Jantung: kurkumin mampu meningkatkan fungsi endotelium (lapisan pembuluh darah), namun masih dibutuhkan penelitian lebih lanjut untuk memastikan efektivitas kunyit dalam menurunkan risiko penyakit jantung\n\n⚠️ Bila ingin memakai ekstrak kunyit untuk mengobati osteoarthritis, konsultasikan lebih dulu ke dokter untuk mengetahui dosis yang tepat.\n\nSimpan & bagikan ke keluarga!\n\nSumber: Ditjen Keslan Kemenkes, \"Sederet Manfaat Kunyit untuk Kesehatan\", 2 Agustus 2022\n\n#infodokter #inidokterku #kunyit #kunyitasam #jamu #kesehatan #edukasikesehatan",
+  "threads": "Jamu kunyit asam, yang sering diminum ibu-ibu 🌿\n\nKamu pernah minum juga? Suka atau nggak?\n\nCerita di komentar, ya!"
+}

@@ -1,0 +1,353 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Menurut WHO, TBC masih menjadi salah satu penyakit infeksi yang menyebabkan beban kesehatan besar di dunia. Indonesia juga termasuk negara dengan beban TBC yang tinggi.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "WHO: TBC masih salah satu",
+            "penyakit infeksi dengan",
+            "beban kesehatan besar"
+          ],
+          "size": 62,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Indonesia termasuk negara",
+            "dengan *beban_TBC* tinggi"
+          ],
+          "size": 60,
+          "y": 880,
+          "at": 7.8
+        },
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 240,
+          "x": 540,
+          "y": 1250,
+          "at": 8.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: WHO 2025; keslan.kemkes.go.id, 05/10/2026",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "TBC masih menjadi masalah kesehatan masyarakat yang memerlukan perhatian bersama. TBC dapat menular melalui udara.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "TBC masih menjadi",
+            "*masalah_kesehatan*",
+            "masyarakat"
+          ],
+          "size": 62,
+          "y": 680,
+          "at": 0.09
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Dapat menular lewat udara",
+            "saat penderita TBC paru",
+            "yang menular batuk, bersin,",
+            "bicara, atau bernyanyi"
+          ],
+          "size": 62,
+          "y": 1100,
+          "at": 5.7
+        }
+      ]
+    },
+    {
+      "vo": "Ketika penderita TBC paru yang menular batuk atau bersin, bakteri dapat keluar ke udara, lalu terhirup orang lain. Di dalam tubuh, bakteri dapat bertahan dalam kondisi tertentu tanpa langsung menimbulkan gejala. Ini disebut infeksi TBC laten.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "drop",
+          "size": 280,
+          "x": 340,
+          "y": 580,
+          "at": 0.1,
+          "rot": 6
+        },
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 220,
+          "x": 740,
+          "y": 620,
+          "at": 0.5
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bakteri dapat keluar saat",
+            "penderita TBC paru yang",
+            "menular batuk & bersin"
+          ],
+          "size": 62,
+          "y": 960,
+          "at": 1.2
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Dalam kondisi tertentu",
+            "dapat bertahan, tanpa",
+            "langsung menimbulkan",
+            "gejala: *TBC_laten*"
+          ],
+          "size": 60,
+          "y": 1250,
+          "at": 9
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes via keslan.kemkes.go.id, 05/10/2026",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Pada sebagian orang, terutama yang daya tahan tubuhnya rendah, infeksi dapat berkembang menjadi TBC aktif.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Pada sebagian orang\ndapat jadi TBC aktif"
+        }
+      ]
+    },
+    {
+      "vo": "Beberapa langkah pencegahan yang dapat dilakukan antara lain imunisasi BCG, terutama untuk melindungi anak dari bentuk TBC yang berat. Lalu menjaga ventilasi rumah yang baik, serta menerapkan etika batuk dan bersin.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Langkah yang dapat",
+            "dilakukan, *antara_lain:*"
+          ],
+          "size": 62,
+          "y": 440,
+          "at": 0.08
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "BCG: terutama anak dari\nbentuk TBC yang berat",
+          "y": 690,
+          "h": 220,
+          "at": 3.66,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ],
+          "size": 46
+        },
+        {
+          "type": "card",
+          "icon": "recycle",
+          "text": "Ventilasi yang baik:\npertukaran udara",
+          "y": 960,
+          "h": 220,
+          "at": 8.55,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ],
+          "size": 48
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Tutup mulut & hidung:\ntisu / siku dalam",
+          "y": 1230,
+          "h": 220,
+          "at": 10.75,
+          "from": -1,
+          "size": 48
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes via keslan.kemkes.go.id, 05/10/2026",
+          "at": 0.41
+        }
+      ]
+    },
+    {
+      "vo": "Menggunakan masker sesuai anjuran, terutama ketika mengalami gejala infeksi saluran pernapasan atau dalam situasi berisiko menularkan maupun tertular TBC.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-13-masker-jempol",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Pakai masker\nsesuai anjuran"
+        }
+      ]
+    },
+    {
+      "vo": "Segera konsultasikan ke tenaga kesehatan bila batuk dua minggu atau lebih, batuk berdarah, demam yang lama atau berulang, berat badan turun tanpa sebab yang jelas, atau ada riwayat kontak erat dengan penderita TBC.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Segera konsultasi bila:"
+          ],
+          "size": 62,
+          "y": 400,
+          "at": 0.08
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Batuk ≥ 2 minggu\n/ batuk berdarah",
+          "y": 650,
+          "h": 190,
+          "size": 48,
+          "at": 2.63,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Demam yang lama\natau berulang",
+          "y": 870,
+          "h": 190,
+          "size": 48,
+          "at": 5.76,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "scale",
+          "text": "Berat badan turun\ntanpa sebab yang jelas",
+          "y": 1090,
+          "h": 190,
+          "size": 48,
+          "at": 7.9,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Riwayat kontak erat\ndengan penderita TBC",
+          "y": 1310,
+          "h": 190,
+          "size": 48,
+          "at": 10.7,
+          "from": 1,
+          "accent": [
+            18,
+            48,
+            94
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes via keslan.kemkes.go.id, 05/10/2026",
+          "at": 0.41
+        }
+      ]
+    },
+    {
+      "vo": "Jangan takut memeriksakan diri, TBC dapat disembuhkan. Bagikan info ini ke keluarga, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Jangan takut periksa,",
+            "TBC dapat *disembuhkan*"
+          ],
+          "size": 62,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan info ini",
+            "ke keluarga"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 3.9
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 4.4
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "KENALI GEJALA TBC",
+    "lines": [
+      "Batuk lama?",
+      "*Konsultasikan*"
+    ],
+    "pose": "dokter-11-bingung-bertanya",
+    "accent": [
+      31,
+      111,
+      209
+    ],
+    "badge": [
+      "WHO",
+      "Indonesia beban TBC tinggi"
+    ]
+  },
+  "caption": "WHO: TBC masih menjadi salah satu penyakit infeksi yang menyebabkan beban kesehatan besar di dunia. Indonesia juga termasuk negara dengan beban TBC yang tinggi 😟\n\nTBC dapat menular melalui udara. Ketika seseorang dengan TBC paru yang menular batuk, bersin, berbicara, atau bernyanyi, bakteri dapat keluar ke udara dan terhirup orang lain.\n\nDi dalam tubuh, bakteri TBC dapat bertahan dalam kondisi tertentu tanpa langsung menimbulkan gejala (infeksi TBC laten). Pada sebagian orang, terutama yang daya tahan tubuhnya rendah, infeksi dapat berkembang menjadi TBC aktif.\n\nBeberapa langkah pencegahan yang dapat dilakukan, antara lain:\n✅ Imunisasi BCG, terutama untuk melindungi anak dari bentuk TBC yang berat\n✅ Ventilasi rumah yang baik, sehingga terjadi pertukaran udara dan sinar matahari dapat masuk secara optimal\n✅ Etika batuk & bersin: tutup mulut dan hidung dengan tisu atau bagian dalam siku, segera buang tisu, cuci tangan\n✅ Pakai masker sesuai anjuran, terutama saat mengalami gejala infeksi saluran pernapasan atau dalam situasi berisiko menularkan maupun tertular TBC\n\nRisiko berkembang menjadi TBC aktif lebih tinggi pada kelompok tertentu, antara lain: orang yang serumah atau kontak erat dengan penderita TBC menular, daya tahan tubuh lemah, penderita HIV, penderita diabetes melitus, anak-anak (terutama yang memiliki faktor risiko tertentu), lanjut usia, perokok, dan orang yang pernah menderita TBC.\n\n⚠️ Segera konsultasikan ke tenaga kesehatan bila mengalami: batuk 2 minggu atau lebih, batuk berdarah, demam yang lama atau berulang, berat badan turun tanpa sebab yang jelas, berkeringat pada malam hari, sesak atau nyeri dada, tubuh mudah lelah dan lemas, atau ada riwayat kontak erat dengan penderita TBC.\n\nTBC dapat dicegah dan disembuhkan apabila ditemukan dan ditangani dengan tepat serta pengobatan dijalani secara teratur hingga selesai.\n\nSimpan & bagikan ke grup keluarga 👇\n\nSumber: WHO Fact Sheet 2025; Kemenkes RI (keslan.kemkes.go.id, 05/10/2026).\n\n#TBC #Tuberkulosis #CegahTBC #ImunisasiBCG #EtikaBatuk #InfoKesehatan #infodokter #inidokterku",
+  "threads": "Pertanyaan jujur: di rumahmu, sinar matahari biasanya masuk ke ruangan mana? ☀️\n\na) Hampir semua ruangan\nb) Sebagian saja\nc) Hampir tidak ada 😅\n\nJawab pakai huruf aja.\n"
+}

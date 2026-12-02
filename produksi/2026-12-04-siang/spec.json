@@ -1,0 +1,381 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Pada dua ribu delapan belas, tiga puluh tiga koma lima persen penduduk Indonesia usia lebih dari sepuluh tahun kurang melakukan aktivitas fisik.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penduduk Indonesia usia",
+            "lebih dari 10 tahun yang",
+            "kurang melakukan aktivitas fisik"
+          ],
+          "size": 58,
+          "y": 500,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "*33,5%*"
+          ],
+          "size": 250,
+          "y": 820,
+          "at": 0.8,
+          "color": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            "pada *2018*"
+          ],
+          "size": 84,
+          "y": 1080,
+          "at": 2.4
+        },
+        {
+          "type": "icon",
+          "icon": "walk",
+          "size": 240,
+          "x": 540,
+          "y": 1320,
+          "at": 3
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 4 September 2019",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Angka itu meningkat dari dua puluh enam koma satu persen pada dua ribu tiga belas.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Meningkat dari"
+          ],
+          "size": 70,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "*26,1%*"
+          ],
+          "size": 220,
+          "y": 820,
+          "at": 0.5,
+          "color": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            "pada 2013 menjadi 33,5% pada 2018"
+          ],
+          "size": 56,
+          "y": 1080,
+          "at": 2.2,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 4 September 2019",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Penyebab kematian terbanyak di Indonesia saat ini disebabkan penyakit tidak menular, seperti stroke, penyakit ginjal kronis, diabetes melitus, dan hipertensi. Kurang aktivitas fisik berpotensi mengalami penyakit tersebut.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 240,
+          "x": 540,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Penyebab kematian terbanyak",
+            "adalah *penyakit_tidak_menular*"
+          ],
+          "size": 62,
+          "y": 900,
+          "at": 0.4
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Seperti stroke, penyakit ginjal kronis,",
+            "diabetes melitus, dan hipertensi"
+          ],
+          "size": 52,
+          "y": 1120,
+          "at": 3.5,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Kurang aktivitas fisik",
+            "berpotensi mengalami penyakit tersebut"
+          ],
+          "size": 52,
+          "y": 1320,
+          "at": 8,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 4 September 2019",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Jalan kaki murah dan mudah dilakukan.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-01-jempol-semangat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jalan kaki murah\ndan mudah dilakukan"
+        }
+      ]
+    },
+    {
+      "vo": "Olahraga yang benar dilakukan bertahap. Mulai dengan pemanasan termasuk peregangan lima sampai sepuluh menit. Lanjutkan latihan inti dua puluh sampai enam puluh menit. Akhiri dengan pendinginan lima sampai sepuluh menit.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Olahraga yang benar",
+            "dilakukan *bertahap:*"
+          ],
+          "size": 76,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "Pemanasan, termasuk\nperegangan 5-10 menit",
+          "y": 690,
+          "h": 220,
+          "at": 3,
+          "from": -1,
+          "size": 46
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Latihan inti\n20-60 menit",
+          "y": 960,
+          "h": 220,
+          "at": 7,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Pendinginan\n5-10 menit",
+          "y": 1230,
+          "h": 220,
+          "at": 10.5,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 4 September 2019",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Kalau ingin hasilnya baik, harus teratur.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-09-oke-mengedip",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Ingin hasilnya baik?\nHarus teratur"
+        }
+      ]
+    },
+    {
+      "vo": "Untuk menjaga kebugaran tubuh secara optimal, aktivitas fisik minimal tiga puluh menit per hari. Bagi anak-anak, minimal enam puluh menit per hari. Olahraga teratur dilakukan tiga sampai lima kali seminggu, selang sehari istirahat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Panduan aktivitas fisik:"
+          ],
+          "size": 80,
+          "y": 420,
+          "at": 0.09
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Minimal 30 menit\nper hari",
+          "y": 650,
+          "h": 190,
+          "at": 1.71,
+          "from": -1,
+          "size": 50
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "Anak-anak: minimal\n60 menit per hari",
+          "y": 870,
+          "h": 190,
+          "at": 4.71,
+          "from": 1,
+          "size": 50,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Olahraga teratur 3-5\nkali seminggu",
+          "y": 1090,
+          "h": 190,
+          "at": 8.56,
+          "from": -1,
+          "size": 50
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Selang sehari\nistirahat",
+          "y": 1310,
+          "h": 190,
+          "at": 11.55,
+          "from": 1,
+          "size": 50,
+          "accent": [
+            18,
+            48,
+            94
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 4 September 2019",
+          "at": 0.51
+        }
+      ]
+    },
+    {
+      "vo": "Sudah berapa menit kamu bergerak hari ini? Bagikan ke keluarga, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Sudah berapa menit",
+            "kamu *bergerak* hari ini?"
+          ],
+          "size": 80,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan ke keluarga"
+          ],
+          "size": 58,
+          "y": 800,
+          "at": 2,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 2.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AKTIVITAS FISIK",
+    "lines": [
+      "Olahraga yang benar",
+      "*itu_bertahap*"
+    ],
+    "pose": "dokter-01-jempol-semangat",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "33,5%",
+      "kurang aktivitas fisik, 2018"
+    ]
+  },
+  "caption": "Pada 2018, 33,5% penduduk Indonesia usia lebih dari 10 tahun kurang melakukan aktivitas fisik 🚶 Angka itu meningkat dari 26,1% pada 2013.\n\nPenyebab kematian terbanyak di Indonesia saat ini disebabkan penyakit tidak menular seperti stroke, penyakit ginjal kronis, diabetes melitus, dan hipertensi. Kurang aktivitas fisik berpotensi mengalami penyakit tersebut.\n\nOlahraga yang benar dilakukan bertahap:\n✅ Pemanasan, termasuk peregangan, 5-10 menit\n✅ Latihan inti 20-60 menit\n✅ Pendinginan 5-10 menit\n\nUntuk menjaga kebugaran tubuh secara optimal, aktivitas fisik minimal 30 menit per hari. Bagi anak-anak, minimal 60 menit per hari. Olahraga teratur dilakukan 3-5 kali seminggu, selang sehari istirahat.\n\nSimpan video ini dan bagikan ke keluarga 👇\n\nSumber: Kementerian Kesehatan RI, 4 September 2019 (Riskesdas 2018).\n\n#AktivitasFisik #Olahraga #PenyakitTidakMenular #KemenkesRI #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+  "threads": "Jujur deh, hari ini kamu sudah bergerak berapa menit? 🚶\n\nMenurut Kemenkes, untuk menjaga kebugaran tubuh secara optimal, aktivitas fisik minimal 30 menit per hari.\n\nKamu lebih suka jalan kaki atau olahraga lain? Ceritakan di komentar 👇\n"
+}

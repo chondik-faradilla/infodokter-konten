@@ -1,0 +1,253 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Masih ada beberapa mitos imunisasi yang sering beredar di masyarakat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Masih ada *beberapa_mitos*",
+            "imunisasi yang sering",
+            "beredar di masyarakat"
+          ],
+          "size": 72,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 260,
+          "x": 540,
+          "y": 1000,
+          "at": 0.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 2026",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Padahal imunisasi adalah investasi kesehatan di masa depan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Padahal imunisasi adalah",
+            "*investasi kesehatan*",
+            "di masa depan"
+          ],
+          "size": 84,
+          "y": 800,
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "vo": "Vaksin tidak menyebabkan penyakit yang dicegah, tetapi tetap merangsang kekebalan tubuh.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Vaksin *tidak*",
+            "menyebabkan penyakit",
+            "yang dicegah, tetapi",
+            "tetap merangsang",
+            "kekebalan tubuh"
+          ],
+          "size": 82,
+          "y": 760,
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "vo": "Imunisasi juga diperlukan sepanjang siklus hidup.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Imunisasi diperlukan\nsepanjang siklus hidup"
+        }
+      ]
+    },
+    {
+      "vo": "Fakta imunisasi: Pertama, diberikan saat sehat untuk mencegah penyakit. Kedua, sebagian besar efek samping ringan dan sementara.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Fakta",
+            "*Imunisasi*"
+          ],
+          "size": 90,
+          "y": 300,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Diberikan saat sehat\nuntuk mencegah penyakit",
+          "y": 690,
+          "h": 220,
+          "at": 1.2,
+          "from": -1,
+          "size": 40
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Sebagian besar efek samping\nringan dan sementara",
+          "y": 960,
+          "h": 220,
+          "at": 5.5,
+          "from": 1,
+          "accent": [
+            22,
+            179,
+            163
+          ],
+          "size": 44
+        }
+      ]
+    },
+    {
+      "vo": "Jangan tunggu sakit untuk bertindak.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-01-jempol-semangat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jangan tunggu sakit\nuntuk bertindak"
+        }
+      ]
+    },
+    {
+      "vo": "Langkah investasi: pertama, konsultasikan dengan tenaga kesehatan. Kedua, pastikan imunisasi sesuai jadwal. Ketiga, dapatkan informasi yang benar dari tenaga kesehatan terpercaya.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Langkah *Investasi*",
+            "Kesehatan"
+          ],
+          "size": 90,
+          "y": 300,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Konsultasi dengan\ntenaga kesehatan",
+          "y": 650,
+          "h": 190,
+          "at": 0.5,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Imunisasi sesuai\njadwal",
+          "y": 870,
+          "h": 190,
+          "at": 5,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Info benar dari tenaga\nkesehatan terpercaya",
+          "y": 1090,
+          "h": 190,
+          "at": 7.8,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Apa mitos imunisasi yang paling sering kamu dengar? Ceritakan di kolom komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Apa mitos imunisasi",
+            "yang paling sering",
+            "*kamu_dengar?*"
+          ],
+          "size": 80,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Ceritakan di komentar"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 980,
+          "y": 1120,
+          "at": 1
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "JANGAN TUNGGU SAKIT",
+    "lines": [
+      "Imunisasi:",
+      "*mitos_keliru*",
+      "yang harus diluruskan"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "Penting!",
+      "Investasi masa depan"
+    ]
+  },
+  "caption": "Masih sering dengar mitos tentang imunisasi? 🤨 Padahal imunisasi adalah investasi kesehatan di masa depan!\n\nJangan sampai salah paham, ini faktanya:\n1️⃣ Imunisasi diperlukan sepanjang siklus hidup.\n2️⃣ Vaksin tidak menyebabkan penyakit yang dicegah, tetapi tetap merangsang kekebalan tubuh.\n3️⃣ Sebagian besar efek samping ringan dan bersifat sementara.\n\nJangan menunggu sakit baru bertindak. Biaya pencegahan melalui vaksinasi jauh lebih rendah dibandingkan biaya pengobatan ketika kita sudah sakit.\n\nLangkah investasi:\n✅ Konsultasikan dengan tenaga kesehatan.\n✅ Pastikan imunisasi sesuai jadwal.\n✅ Dapatkan informasi yang benar dari tenaga kesehatan terpercaya.\n\nApa mitos imunisasi yang paling sering kamu dengar? Ceritakan di kolom komentar, ya 👇\n\nSumber: Kemenkes RI (keslan.kemkes.go.id), artikel \"Jangan Tunggu Sakit Ayo Imunisasi Untuk Investasi Kesehatan di Masa Depan\"\n\n#Imunisasi #InfoKesehatan #EdukasiKesehatan #InvestasiKesehatan #CegahPenyakit #infodokter #inidokterku",
+  "threads": "Paling sering dengar mitos imunisasi apa sih di lingkunganmu?\n\na) Imunisasi menyebabkan autisme (sudah dibantah oleh berbagai penelitian ilmiah)\nb) Kalau sudah sehat, tidak perlu imunisasi\nc) Lebih baik terkena penyakit alami agar kebal\n\nJawab di bawah ya, nanti kita bahas faktanya! 👇"
+}

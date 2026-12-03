@@ -1,0 +1,312 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Sejak awal kemunculannya, rokok elektrik digadang-gadang sebagai alternatif rokok yang lebih sehat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Rokok elektrik sejak awal",
+            "digadang-gadang sebagai",
+            "alternatif rokok",
+            "yang *lebih_sehat*"
+          ],
+          "size": 80,
+          "y": 640,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 260,
+          "x": 540,
+          "y": 1230,
+          "at": 2.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Keslan)",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "vo": "Namun Ikatan Dokter Indonesia menyatakan dengan tegas melarang penggunaan rokok elektrik.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Ikatan Dokter Indonesia",
+            "melarang dengan tegas"
+          ],
+          "size": 78,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "penggunaan rokok elektrik"
+          ],
+          "size": 64,
+          "y": 820,
+          "at": 2.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Keslan)",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "vo": "Cairan rokok elektrik mengandung nikotin, bahan karsinogenik, dan toksik.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "drop",
+          "size": 260,
+          "x": 540,
+          "y": 620,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Cairan rokok elektrik",
+            "mengandung *nikotin*,"
+          ],
+          "size": 84,
+          "y": 960,
+          "at": 0.6
+        },
+        {
+          "type": "text",
+          "lines": [
+            "bahan karsinogenik, dan toksik"
+          ],
+          "size": 56,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 1200,
+          "at": 3
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Keslan)",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "vo": "Apa saja yang perlu diwaspadai?",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Apa saja yang perlu\ndiwaspadai?"
+        }
+      ]
+    },
+    {
+      "vo": "Bahan kimia di dalamnya dapat mengiritasi paru-paru. Nikotin menyebabkan ketergantungan. Dan jika baterai rusak atau digunakan secara tidak tepat, ada risiko potensial ledakan dan kebakaran.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Yang perlu diwaspadai:"
+          ],
+          "size": 80,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Bahan kimia dapat\nmengiritasi paru-paru",
+          "y": 690,
+          "h": 220,
+          "size": 50,
+          "at": 0.5,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Nikotin menyebabkan\nketergantungan",
+          "y": 960,
+          "h": 220,
+          "size": 50,
+          "at": 3.2,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Baterai rusak berisiko\nledakan dan kebakaran",
+          "y": 1230,
+          "h": 220,
+          "size": 50,
+          "at": 5.8,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Keslan)",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Meskipun dinilai lebih sedikit berbahaya daripada rokok tembakau, rokok elektrik tetap memiliki potensi risiko dan bahaya kesehatan.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-02-tangan-bersedekap",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Tetap memiliki potensi\nrisiko dan bahaya"
+        }
+      ]
+    },
+    {
+      "vo": "Jika ada masalah kesehatan terkait rokok elektrik, segera konsultasikan dengan profesional kesehatan. Jika memungkinkan, langkah terbaik adalah menghindari rokok elektrik dan produk tembakau lainnya sama sekali. Risikonya masih menjadi bidang penelitian aktif.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Yang perlu diingat:"
+          ],
+          "size": 84,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "text": "Ada masalah kesehatan?\nSegera konsultasikan dengan\nprofesional kesehatan",
+          "y": 690,
+          "h": 220,
+          "size": 44,
+          "at": 0.8,
+          "from": -1,
+          "icon": "clinic"
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Jika memungkinkan,\nhindari rokok elektrik",
+          "y": 960,
+          "h": 220,
+          "size": 50,
+          "at": 5.5,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Risikonya masih menjadi\nbidang penelitian aktif",
+          "y": 1230,
+          "h": 220,
+          "size": 50,
+          "at": 12,
+          "from": -1,
+          "accent": [
+            18,
+            48,
+            94
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Keslan)",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Menurutmu, rokok elektrik itu gaya atau bahaya? Tulis di komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "*Rokok_elektrik:*",
+            "gaya atau bahaya?"
+          ],
+          "size": 88,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tulis pendapatmu di komentar"
+          ],
+          "size": 56,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1.5
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 2.2
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA ROKOK ELEKTRIK",
+    "lines": [
+      "*Rokok_elektrik:*",
+      "gaya atau bahaya?"
+    ],
+    "pose": "dokter-11-bingung-bertanya",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "IDI",
+      "melarang rokok elektrik"
+    ]
+  },
+  "caption": "Rokok elektrik: gaya atau bahaya? 🤔\n\nSejak awal kemunculannya, rokok elektrik digadang-gadang sebagai alternatif rokok yang lebih sehat. Namun Ikatan Dokter Indonesia menyatakan dengan tegas melarang penggunaan rokok elektrik.\n\nYang perlu diwaspadai:\n⚠️ Cairan rokok elektrik mengandung nikotin, bahan karsinogenik, dan toksik\n⚠️ Bahan kimia di dalamnya dapat mengiritasi paru-paru\n⚠️ Nikotin menyebabkan ketergantungan\n⚠️ Jika baterai rusak atau digunakan secara tidak tepat, ada risiko potensial ledakan dan kebakaran\n\nJika ada masalah kesehatan terkait rokok elektrik, segera konsultasikan dengan profesional kesehatan. Jika memungkinkan, langkah terbaik adalah menghindari rokok elektrik dan produk tembakau lainnya sama sekali.\n\nMenurutmu, rokok elektrik itu gaya atau bahaya? Tulis di komentar 👇\n\nSumber: Kementerian Kesehatan RI, Ditjen Kesehatan Lanjutan.\n\n#RokokElektrik #Vape #BahayaRokok #KesehatanParu #StopMerokok #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+  "threads": "Rokok elektrik sejak awal digadang-gadang sebagai alternatif rokok yang lebih sehat. 🤔\n\nTapi Ikatan Dokter Indonesia menyatakan dengan tegas melarang penggunaan rokok elektrik.\n\nMenurutmu, rokok elektrik itu gaya atau bahaya?\nTulis pendapatmu di komentar 👇\n"
+}

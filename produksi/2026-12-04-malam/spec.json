@@ -1,0 +1,307 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Kanker payudara adalah salah satu jenis kanker yang paling banyak menyerang perempuan di Indonesia dan dunia.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kanker payudara adalah",
+            "*salah_satu* jenis kanker",
+            "yang paling banyak",
+            "menyerang perempuan",
+            "di Indonesia dan dunia"
+          ],
+          "size": 64,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 260,
+          "x": 540,
+          "y": 1000,
+          "at": 1.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2025",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "Jika dideteksi sejak dini, peluang untuk sembuh dan menjalani hidup yang sehat akan jauh lebih besar.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "*Deteksi_dini,*",
+            "peluang sembuh",
+            "lebih besar"
+          ],
+          "size": 84,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2025",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "Gejala awal yang sering muncul antara lain benjolan di payudara atau ketiak, serta perubahan bentuk payudara.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Gejala awal,",
+            "*antara_lain:*"
+          ],
+          "size": 78,
+          "y": 450,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Benjolan di payudara",
+            "atau ketiak",
+            "Perubahan bentuk",
+            "payudara"
+          ],
+          "size": 66,
+          "y": 850,
+          "at": 1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2025",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "Segera konsultasikan ke tenaga medis bila ditemukan benjolan yang tidak wajar.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Segera konsultasikan\nke tenaga medis!"
+        }
+      ]
+    },
+    {
+      "vo": "Tiga cara utama deteksi dini: SADARI, SADANIS, dan mammografi.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Tiga cara utama",
+            "*deteksi_dini:*"
+          ],
+          "size": 80,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "SADARI: Periksa\npayudara sendiri",
+          "y": 690,
+          "h": 220,
+          "at": 0.5,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "SADANIS: Pemeriksaan\npayudara klinis",
+          "y": 960,
+          "h": 220,
+          "at": 1.5,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Mammografi:\nSkrining sinar-X",
+          "y": 1230,
+          "h": 220,
+          "at": 2.5,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2025",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "Pahami kondisi payudaramu secara rutin.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-06-peluk-hati-sehat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Pahami kondisi\npayudaramu!"
+        }
+      ]
+    },
+    {
+      "vo": "Cara pencegahan: pola hidup sehat, hindari rokok dan alkohol, perbanyak makanan antioksidan, rutin deteksi dini.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "*Cara* pencegahan:"
+          ],
+          "size": 92,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Pola hidup sehat\n& berat badan ideal",
+          "y": 650,
+          "h": 190,
+          "size": 50,
+          "at": 0.5,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Hindari rokok\n& alkohol",
+          "y": 870,
+          "h": 190,
+          "size": 50,
+          "at": 1.2,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Perbanyak makanan\nantioksidan",
+          "y": 1090,
+          "h": 190,
+          "size": 50,
+          "at": 1.9,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Rutin deteksi dini\n(SADARI & SADANIS)",
+          "y": 1310,
+          "h": 190,
+          "size": 50,
+          "at": 2.6,
+          "from": 1,
+          "accent": [
+            18,
+            48,
+            94
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes, 2025",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "Apakah Anda sudah melakukan SADARI bulan ini? Tulis di kolom komentar.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Apakah Anda sudah",
+            "melakukan *SADARI*",
+            "bulan ini?"
+          ],
+          "size": 76,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tulis di kolom komentar"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA KANKER",
+    "lines": [
+      "*Deteksi_dini*",
+      "kanker payudara"
+    ],
+    "pose": "dokter-07-menjelaskan-presentasi",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "SADARI",
+      "& SADANIS"
+    ]
+  },
+  "caption": "Kanker payudara adalah salah satu jenis kanker yang paling banyak menyerang perempuan. Namun, sebagian besar kasus dapat dicegah atau dikendalikan apabila dideteksi sejak dini.\n\nGejala awal yang harus diwaspadai antara lain benjolan di payudara atau ketiak, serta perubahan bentuk atau ukuran payudara.\n\nTiga cara utama deteksi dini:\n✅ SADARI (Periksa Payudara Sendiri)\n✅ SADANIS (Pemeriksaan Payudara Klinis)\n✅ Mammografi\n\nPencegahan:\n1️⃣ Jalani pola hidup sehat\n2️⃣ Jaga berat badan ideal\n3️⃣ Hindari rokok & alkohol\n4️⃣ Perbanyak makanan antioksidan\n5️⃣ Rutin deteksi dini\n\nJangan menunda, segera konsultasikan ke tenaga medis bila menemukan kejanggalan.\n\nSimpan video ini dan bagikan ke orang tersayang! 💬\n\nSumber: Direktorat Jenderal Kesehatan Lanjutan Kemenkes, 2025.\n\n#KankerPayudara #DeteksiDini #SADARI #SADANIS #Kanker #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Apakah Anda sudah melakukan SADARI bulan ini? 🙋\n\nSebutkan satu kebiasaan sehatmu untuk mencegah kanker di komentar 👇"
+}

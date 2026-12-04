@@ -1,0 +1,350 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Pada tahun dua ribu dua puluh satu di Indonesia, diperkirakan tiga puluh enam ribu lima ratus kematian disebabkan oleh resistansi bakteri terhadap obat antimikroba.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pada tahun 2021 di Indonesia,",
+            "*diperkirakan*"
+          ],
+          "size": 64,
+          "y": 500,
+          "at": 0.1
+        },
+        {
+          "type": "number",
+          "value": 36500,
+          "size": 240,
+          "y": 790,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 1.8,
+          "count": 1.5
+        },
+        {
+          "type": "text",
+          "lines": [
+            "kematian disebabkan oleh",
+            "resistansi bakteri terhadap",
+            "obat antimikroba"
+          ],
+          "size": 64,
+          "y": 1100,
+          "at": 4.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: WHO Indonesia, 9 November 2026",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Dan diperkirakan seratus empat puluh tujuh ribu kematian dikaitkan dengan resistansi antimikroba, karena infeksi-infeksi umum menjadi lebih sulit diobati.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Diperkirakan",
+            "*147.000_kematian*",
+            "dikaitkan dengan",
+            "resistansi antimikroba,"
+          ],
+          "size": 70,
+          "y": 620,
+          "at": 0.5
+        },
+        {
+          "type": "text",
+          "lines": [
+            "karena infeksi-infeksi umum",
+            "menjadi lebih sulit diobati"
+          ],
+          "size": 62,
+          "y": 1080,
+          "at": 4.8,
+          "color": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: WHO Indonesia, 9 November 2026",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Di rumah sakit, organisme yang kebal terhadap berbagai obat dapat menyebar di antara pasien-pasien rentan dan semakin mempersempit pilihan pengobatan.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 240,
+          "x": 540,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Di rumah sakit, organisme",
+            "yang kebal terhadap",
+            "berbagai obat *dapat_menyebar*",
+            "di antara pasien-pasien rentan"
+          ],
+          "size": 60,
+          "y": 940,
+          "at": 0.4
+        },
+        {
+          "type": "text",
+          "lines": [
+            "dan semakin mempersempit",
+            "pilihan pengobatan"
+          ],
+          "size": 60,
+          "y": 1300,
+          "at": 4,
+          "color": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: WHO Indonesia, 9 November 2026",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Deteksi di laboratorium atas organisme yang kebal terhadap antimikroba hanyalah langkah awal.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-04-mencatat-clipboard",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Deteksi di laboratorium\nhanyalah langkah awal"
+        }
+      ]
+    },
+    {
+      "vo": "Dengan mengadaptasi panduan regional ke dalam konteks Indonesia dan melatihkannya bersama, rumah sakit dapat lebih cepat mendeteksi sumber ancaman, menghentikan penularan, dan segera membendung penyebaran sebelum semakin meluas.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Dengan mengadaptasi panduan",
+            "dan melatihkannya bersama,",
+            "rumah sakit *dapat_lebih_cepat:*"
+          ],
+          "size": 60,
+          "y": 470,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "text": "Mendeteksi sumber\nancaman",
+          "y": 780,
+          "h": 210,
+          "at": 7.53,
+          "size": 48,
+          "from": -1,
+          "icon": "meter"
+        },
+        {
+          "type": "card",
+          "text": "Menghentikan\npenularan",
+          "y": 1030,
+          "h": 210,
+          "at": 9.71,
+          "size": 48,
+          "from": 1,
+          "icon": "shield",
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "text": "Segera membendung penyebaran\nsebelum semakin meluas",
+          "y": 1280,
+          "h": 210,
+          "at": 10.5,
+          "size": 44,
+          "from": -1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: WHO Indonesia, 9 November 2026",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Dengan demikian, obat-obatan tetap efektif.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-07-menjelaskan-presentasi",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Dengan demikian,\nobat-obatan\ntetap efektif"
+        }
+      ]
+    },
+    {
+      "vo": "Para peserta pelatihan di Bandung mempelajari langkah-langkah utama dalam merespons penyebaran resistansi antimikroba: konfirmasi kejadian penyebaran, identifikasi dan pelacakan kasus, investigasi cara penyebarannya, dan bertindak menghentikan infeksi lanjutan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Langkah-langkah utama",
+            "merespons *penyebaran_AMR:*"
+          ],
+          "size": 66,
+          "y": 430,
+          "at": 0.09
+        },
+        {
+          "type": "card",
+          "text": "Konfirmasi kejadian\npenyebaran",
+          "y": 650,
+          "h": 190,
+          "at": 7.01,
+          "size": 44,
+          "from": -1,
+          "icon": "check"
+        },
+        {
+          "type": "card",
+          "text": "Identifikasi dan\npelacakan kasus",
+          "y": 870,
+          "h": 190,
+          "at": 9.11,
+          "size": 44,
+          "from": 1,
+          "icon": "clinic",
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "text": "Investigasi cara\npenyebarannya",
+          "y": 1090,
+          "h": 190,
+          "at": 11.21,
+          "size": 44,
+          "from": -1,
+          "icon": "meter",
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "text": "Bertindak menghentikan\ninfeksi lanjutan",
+          "y": 1310,
+          "h": 190,
+          "at": 12.2,
+          "size": 44,
+          "from": 1,
+          "icon": "shield"
+        },
+        {
+          "type": "source",
+          "text": "Sumber: WHO Indonesia, 9 November 2026",
+          "at": 0.44
+        }
+      ]
+    },
+    {
+      "vo": "Apa yang ingin kamu tanyakan tentang resistansi antimikroba? Tulis di komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Apa yang ingin kamu",
+            "tanyakan tentang",
+            "*resistansi_antimikroba?*"
+          ],
+          "size": 70,
+          "y": 580,
+          "at": 0.08
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tulis di komentar"
+          ],
+          "size": 58,
+          "y": 880,
+          "at": 3.74,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1150,
+          "at": 4.15
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "INDONESIA, 2021",
+    "lines": [
+      "DIPERKIRAKAN",
+      "*36.500_KEMATIAN*",
+      "DISEBABKAN OLEH AMR"
+    ],
+    "pose": "dokter-04-mencatat-clipboard",
+    "accent": [
+      31,
+      111,
+      209
+    ]
+  },
+  "caption": "Pada tahun 2021 di Indonesia, diperkirakan 36.500 kematian disebabkan oleh resistansi bakteri terhadap obat antimikroba (AMR), dan diperkirakan 147.000 kematian dikaitkan dengan AMR, karena infeksi-infeksi umum menjadi lebih sulit diobati 🏥\n\nDi rumah sakit, organisme yang kebal terhadap berbagai obat dapat menyebar di antara pasien-pasien rentan dan semakin mempersempit pilihan pengobatan.\n\nPada 26-28 Agustus 2026 di Bandung, Kementerian Kesehatan, dengan dukungan WHO, mengadakan pelatihan pelatih tentang kesiapan dan respons penyebaran organisme resistan obat berganda. Para peserta mempelajari langkah-langkah utama dalam merespons penyebaran AMR:\n🔹 Konfirmasi kejadian penyebaran\n🔹 Identifikasi dan pelacakan kasus\n🔹 Investigasi cara penyebarannya\n🔹 Bertindak menghentikan infeksi lanjutan\n\nSimpan dan bagikan video ini. Apa yang ingin kamu tanyakan tentang resistansi antimikroba? Tulis di komentar 👇\n\nSumber: WHO Indonesia, 9 November 2026.\n\n#ResistansiAntimikroba #AMR #RumahSakit #PencegahanInfeksi #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+  "threads": "Deteksi di laboratorium atas organisme yang kebal terhadap antimikroba hanyalah langkah awal.\n\nApa yang ingin kamu tanyakan tentang resistansi antimikroba?\n\nTulis di komentar 👇\n"
+}

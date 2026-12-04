@@ -1,0 +1,327 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Berdasarkan data Riskesdas dua ribu tujuh, prevalensi nasional asma adalah empat koma nol persen.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Data Riskesdas 2007:",
+            "prevalensi nasional asma"
+          ],
+          "size": 68,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "*4,0%*"
+          ],
+          "size": 96,
+          "y": 880,
+          "at": 1.6,
+          "color": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "icon",
+          "icon": "meter",
+          "size": 240,
+          "x": 540,
+          "y": 1230,
+          "at": 2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 15 Mei 2012",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Asma merupakan penyakit peradangan kronik saluran napas. Ditandai adanya mengi episodik, batuk, dan rasa sesak di dada akibat penyumbatan saluran napas.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Asma merupakan penyakit",
+            "peradangan kronik",
+            "*saluran_napas*"
+          ],
+          "size": 72,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Ditandai adanya mengi episodik,",
+            "batuk, dan rasa",
+            "sesak di dada"
+          ],
+          "size": 72,
+          "y": 1080,
+          "at": 4
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 15 Mei 2012",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Tingkat fatalitasnya rendah, namun jumlah kasusnya cukup banyak di masyarakat.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 260,
+          "x": 540,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tingkat fatalitasnya rendah,",
+            "namun jumlah kasusnya",
+            "*cukup_banyak*",
+            "di masyarakat"
+          ],
+          "size": 68,
+          "y": 1040,
+          "at": 0.4
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 15 Mei 2012",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Pemicu serangan asma amat beragam.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Pemicu serangan asma\namat beragam"
+        }
+      ]
+    },
+    {
+      "vo": "Contohnya polusi, seperti asap rokok, debu rumah, dan asap kendaraan terutama diesel. Ada juga makanan dan minuman tertentu, serta perubahan cuaca.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pemicu serangan asma",
+            "amat beragam, *seperti:*"
+          ],
+          "size": 76,
+          "y": 430,
+          "at": 0.08
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Polusi, seperti asap\nrokok dan debu rumah",
+          "y": 690,
+          "h": 220,
+          "size": 44,
+          "at": 0.84,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Makanan dan minuman\ntertentu",
+          "y": 960,
+          "h": 220,
+          "size": 46,
+          "at": 5.43,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Perubahan cuaca",
+          "y": 1230,
+          "h": 220,
+          "size": 48,
+          "at": 7.35,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 15 Mei 2012",
+          "at": 0.42
+        }
+      ]
+    },
+    {
+      "vo": "Faktor pencetus dapat juga dari diri sendiri, misalnya infeksi virus, emosi, dan aktivitas yang berlebihan.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-07-menjelaskan-presentasi",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Faktor pencetus dapat\njuga dari diri sendiri"
+        }
+      ]
+    },
+    {
+      "vo": "Program Pengendalian Asma mencakup penerapan hunian bebas rokok, kawasan tanpa rokok di tempat kerja dan sarana pendidikan, serta upaya menurunkan polusi udara.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "*Program_Pengendalian_Asma*",
+            "mencakup:"
+          ],
+          "size": 60,
+          "y": 450,
+          "at": 0.09
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Penerapan hunian\nbebas rokok",
+          "y": 690,
+          "h": 220,
+          "size": 48,
+          "at": 2.05,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Kawasan tanpa\nrokok",
+          "y": 960,
+          "h": 220,
+          "size": 44,
+          "at": 4.28,
+          "from": 1,
+          "accent": [
+            18,
+            48,
+            94
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "recycle",
+          "text": "Upaya menurunkan\npolusi udara",
+          "y": 1230,
+          "h": 220,
+          "size": 48,
+          "at": 8,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 15 Mei 2012",
+          "at": 0.47
+        }
+      ]
+    },
+    {
+      "vo": "Pemicu mana yang paling ingin kamu bahas? Tulis di kolom komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pemicu mana yang paling",
+            "ingin kamu *bahas?*"
+          ],
+          "size": 74,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tulis di kolom komentar"
+          ],
+          "size": 58,
+          "y": 820,
+          "at": 2.4,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 3
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "KENALAN DENGAN ASMA",
+    "lines": [
+      "Pemicu serangan",
+      "*asma*",
+      "amat beragam"
+    ],
+    "pose": "dokter-11-bingung-bertanya",
+    "accent": [
+      31,
+      111,
+      209
+    ]
+  },
+  "caption": "Pemicu serangan asma amat beragam 🌬️\n\nBerdasarkan data Riskesdas 2007, prevalensi nasional asma adalah 4,0%. Asma merupakan penyakit peradangan kronik saluran napas yang ditandai adanya mengi episodik, batuk, dan rasa sesak di dada akibat penyumbatan saluran napas.\n\nPemicu serangan asma amat beragam, seperti:\n🔸 Polusi, seperti asap rokok, debu rumah, dan asap kendaraan terutama diesel\n🔸 Makanan dan minuman tertentu\n🔸 Perubahan cuaca\n🔸 Faktor pencetus dapat juga dari diri sendiri, misalnya infeksi virus, emosi, dan aktivitas yang berlebihan\n\nProgram Pengendalian Asma mencakup:\n✅ Penerapan hunian bebas rokok\n✅ Kawasan tanpa rokok di tempat kerja dan sarana pendidikan\n✅ Upaya menurunkan polusi udara\n\nPemicu mana yang paling ingin kamu bahas? Tulis di komentar 👇\n\nSumber: Kementerian Kesehatan RI, \"Pengendalian Asma di Indonesia\", 15 Mei 2012.\n\n#Asma #PemicuAsma #SaluranNapas #AsapRokok #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+  "threads": "Pemicu serangan asma amat beragam.\n\nPolusi, makanan dan minuman tertentu, atau perubahan cuaca: mana yang paling ingin kamu bahas?\n\nTulis di komentar 👇\n"
+}

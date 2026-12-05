@@ -1,0 +1,305 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Hampir sembilan puluh persen persalinan di Indonesia berlangsung di fasilitas kesehatan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "HAMPIR",
+            "*90%*"
+          ],
+          "size": 96,
+          "y": 650,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "persalinan di Indonesia",
+            "berlangsung di",
+            "*fasilitas_kesehatan*"
+          ],
+          "size": 70,
+          "y": 1060,
+          "at": 1.5
+        },
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 220,
+          "x": 540,
+          "y": 1300,
+          "at": 2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Survei Kesehatan Indonesia 2023, dikutip UNICEF & WHO",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Namun, hanya sekitar satu dari empat bayi baru lahir yang disusui dalam satu jam pertama setelah lahir.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Namun, hanya sekitar",
+            "*1_dari_4* bayi baru lahir"
+          ],
+          "size": 72,
+          "y": 660,
+          "at": 0.2
+        },
+        {
+          "type": "text",
+          "lines": [
+            "yang disusui dalam",
+            "satu jam pertama setelah lahir"
+          ],
+          "size": 62,
+          "y": 1060,
+          "at": 2.6,
+          "color": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Survei Kesehatan Indonesia 2023, dikutip UNICEF & WHO",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Bayi yang tidak disusui hingga empat belas kali lebih mungkin meninggal sebelum ulang tahun pertamanya, dibandingkan bayi yang mendapat ASI eksklusif selama enam bulan pertama.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Bayi yang tidak disusui"
+          ],
+          "size": 70,
+          "y": 430,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "*hingga_14_kali*",
+            "lebih mungkin meninggal",
+            "sebelum ulang tahun pertamanya"
+          ],
+          "size": 60,
+          "y": 720,
+          "at": 1.5
+        },
+        {
+          "type": "text",
+          "lines": [
+            "dibandingkan bayi yang mendapat",
+            "ASI eksklusif selama",
+            "enam bulan pertama"
+          ],
+          "size": 52,
+          "y": 1140,
+          "at": 6,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: UNICEF & WHO Indonesia, 3 Agustus 2026",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Setiap ibu layak mendapat dukungan tepercaya.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-06-peluk-hati-sehat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Setiap ibu layak mendapat\ndukungan tepercaya"
+        }
+      ]
+    },
+    {
+      "vo": "Menyusui juga bermanfaat bagi ibu, yaitu menurunkan risiko kanker payudara dan kanker ovarium.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Menyusui menurunkan risiko",
+            "*kanker_berikut* pada ibu:"
+          ],
+          "size": 72,
+          "y": 430,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Kanker payudara",
+          "y": 690,
+          "h": 220,
+          "at": 3.04,
+          "size": 48,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Kanker ovarium",
+          "y": 960,
+          "h": 220,
+          "at": 4.37,
+          "size": 48,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: UNICEF & WHO Indonesia, 3 Agustus 2026",
+          "at": 0.48
+        }
+      ]
+    },
+    {
+      "vo": "Menyusui adalah tanggung jawab bersama.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-07-menjelaskan-presentasi",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Menyusui adalah\ntanggung jawab bersama"
+        }
+      ]
+    },
+    {
+      "vo": "ASI eksklusif pada anak usia nol sampai lima bulan di Indonesia naik dari lima puluh dua persen pada dua ribu tujuh belas menjadi enam puluh enam koma empat persen pada dua ribu dua puluh empat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "ASI eksklusif anak usia",
+            "0–5 bulan di Indonesia *naik*"
+          ],
+          "size": 62,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "52% pada 2017",
+          "y": 650,
+          "h": 190,
+          "at": 3.5,
+          "size": 48,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "66,4% pada 2024",
+          "y": 870,
+          "h": 190,
+          "at": 7,
+          "size": 48,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: UNICEF & WHO Indonesia, 3 Agustus 2026",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Menurutmu, dukungan apa yang paling dibutuhkan ibu menyusui? Tulis di komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Dukungan apa yang paling",
+            "dibutuhkan *ibu_menyusui?*"
+          ],
+          "size": 70,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tulis di komentar"
+          ],
+          "size": 58,
+          "y": 820,
+          "at": 3.5,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 4
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "ASI DAN BAYI BARU LAHIR",
+    "lines": [
+      "MENYUSUI DALAM",
+      "*SATU_JAM_PERTAMA*",
+      "SETELAH LAHIR"
+    ],
+    "pose": "dokter-06-peluk-hati-sehat",
+    "accent": [
+      226,
+      76,
+      75
+    ]
+  },
+  "caption": "Hampir 90% persalinan di Indonesia berlangsung di fasilitas kesehatan. Namun, hanya sekitar 1 dari 4 bayi baru lahir yang disusui dalam satu jam pertama setelah lahir (Survei Kesehatan Indonesia 2023) 🤱\n\nBayi yang tidak disusui hingga 14 kali lebih mungkin meninggal sebelum ulang tahun pertamanya, dibandingkan bayi yang mendapat ASI eksklusif selama enam bulan pertama.\n\nMenyusui juga bermanfaat bagi ibu, yaitu menurunkan risiko:\n🔸 Kanker payudara\n🔸 Kanker ovarium\n\nASI eksklusif pada anak usia 0–5 bulan di Indonesia naik dari 52% pada 2017 menjadi 66,4% pada 2024.\n\nMenyusui adalah tanggung jawab bersama. Simpan video ini, bagikan ke keluarga, dan tulis di komentar: dukungan apa yang paling dibutuhkan ibu menyusui? 👇\n\nSumber: Siaran pers UNICEF & WHO Indonesia, 3 Agustus 2026.\n\n#ASIEksklusif #Menyusui #IbuMenyusui #KesehatanIbu #KesehatanAnak #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+  "threads": "Menyusui adalah tanggung jawab bersama.\n\nMenurutmu, dukungan apa yang paling dibutuhkan ibu menyusui?\n\nCeritakan di komentar 👇\n"
+}

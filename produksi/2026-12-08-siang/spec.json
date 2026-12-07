@@ -1,0 +1,392 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Menurut para ahli kesehatan, mencuci tangan dengan sabun bisa berdampak besar mengurangi angka kematian terkait diare, hingga hampir lima puluh persen.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Cuci tangan pakai sabun bisa",
+            "berdampak besar mengurangi",
+            "angka kematian terkait diare"
+          ],
+          "size": 64,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "number",
+          "value": 50,
+          "suffix": "%",
+          "size": 300,
+          "y": 930,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 2.5,
+          "count": 1.2,
+          "dots": false
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Hingga hampir 50 persen,",
+            "menurut para ahli kesehatan"
+          ],
+          "size": 56,
+          "y": 1230,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "at": 4
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 15 Okt 2010",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "vo": "Menurut WHO, kedua tangan adalah salah satu jalur utama masuknya kuman penyakit ke dalam tubuh. Sebab, tangan paling sering berhubungan langsung dengan mulut dan hidung.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Menurut WHO, kedua tangan",
+            "adalah salah satu jalur utama",
+            "masuknya kuman penyakit"
+          ],
+          "size": 60,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tangan paling sering berhubungan",
+            "langsung dengan mulut dan hidung"
+          ],
+          "size": 54,
+          "y": 1000,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "at": 4.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 15 Okt 2010",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "vo": "Penyakit yang umumnya timbul karena tangan berkuman, antara lain diare, kolera, i-es-pe-a, cacingan, flu, dan Hepatitis A.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 260,
+          "x": 540,
+          "y": 620,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Penyakit yang umumnya timbul",
+            "karena tangan berkuman,",
+            "*antara_lain:*"
+          ],
+          "size": 70,
+          "y": 900,
+          "at": 0.5
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Diare, kolera, ISPA, cacingan,",
+            "flu, dan Hepatitis A"
+          ],
+          "size": 56,
+          "y": 1260,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 3.5
+        }
+      ]
+    },
+    {
+      "vo": "Kapan cuci tangan pakai sabun penting dilakukan?",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Kapan cuci tangan\npakai sabun penting?"
+        }
+      ]
+    },
+    {
+      "vo": "Penting dilakukan, khususnya sebelum menyiapkan makanan dan sebelum makan, sesudah buang air besar dan kecil, serta setelah bersin, batuk, dan membuang ingus.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penting dilakukan, khususnya:"
+          ],
+          "size": 54,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Sebelum menyiapkan\nmakanan",
+          "y": 620,
+          "h": 190,
+          "size": 44,
+          "at": 0.5,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Sebelum makan",
+          "y": 840,
+          "h": 190,
+          "size": 44,
+          "at": 2.5,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Sesudah buang air\nbesar dan kecil",
+          "y": 1060,
+          "h": 190,
+          "size": 44,
+          "at": 4.5,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Setelah bersin, batuk,\ndan membuang ingus",
+          "y": 1280,
+          "h": 190,
+          "size": 44,
+          "at": 6.5,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, 15 Okt 2010",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Gosok tangan setidaknya selama lima belas sampai dua puluh detik.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-09-oke-mengedip",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Gosok tangan\nsetidaknya 15-20 detik"
+        }
+      ]
+    },
+    {
+      "vo": "Cuci tangan dengan air yang mengalir dan gunakan sabun. Gosok tangan setidaknya selama lima belas sampai dua puluh detik. Bersihkan pergelangan tangan, punggung tangan, sela-sela jari, dan kuku. Basuh sampai bersih dengan air yang mengalir, lalu keringkan dengan handuk bersih atau alat pengering lain.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Cara yang tepat:"
+          ],
+          "size": 70,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "drop",
+          "text": "Cuci dengan air\nyang mengalir dan sabun",
+          "y": 520,
+          "h": 140,
+          "size": 42,
+          "at": 0.6,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Gosok tangan setidaknya\nselama 15-20 detik",
+          "y": 670,
+          "h": 140,
+          "size": 42,
+          "at": 2,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Bersihkan pergelangan\ntangan, punggung tangan",
+          "y": 820,
+          "h": 140,
+          "size": 42,
+          "at": 3.4,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Bersihkan sela-sela\njari dan kuku",
+          "y": 970,
+          "h": 140,
+          "size": 42,
+          "at": 4.8,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "drop",
+          "text": "Basuh sampai bersih\ndengan air yang mengalir",
+          "y": 1120,
+          "h": 140,
+          "size": 42,
+          "at": 6.2,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "tub",
+          "text": "Keringkan dengan\nhanduk bersih",
+          "y": 1270,
+          "h": 140,
+          "size": 42,
+          "at": 7.6,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Atau dengan alat\npengering lain",
+          "y": 1420,
+          "h": 140,
+          "size": 42,
+          "at": 8.6,
+          "from": -1
+        }
+      ]
+    },
+    {
+      "vo": "Jadi, kapan terakhir kamu cuci tangan pakai sabun? Bagikan ke grup keluarga, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kapan terakhir kamu",
+            "cuci tangan pakai sabun?"
+          ],
+          "size": 64,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan ke grup keluarga"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 820,
+          "at": 2.2
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 2.8
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "CUCI TANGAN PAKAI SABUN",
+    "lines": [
+      "Kapan cuci tangan",
+      "pakai sabun?"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ]
+  },
+  "caption": "Kapan cuci tangan pakai sabun penting dilakukan? 🧼\n\nMenurut WHO, kedua tangan adalah salah satu jalur utama masuknya kuman penyakit ke dalam tubuh, sebab tangan paling sering berhubungan langsung dengan mulut dan hidung. Penyakit yang umumnya timbul karena tangan berkuman, antara lain diare, kolera, ISPA, cacingan, flu, dan Hepatitis A.\n\nCuci tangan pakai sabun penting dilakukan, khususnya:\n✅ Sebelum menyiapkan makanan dan sebelum makan\n✅ Sesudah buang air besar dan kecil\n✅ Setelah bersin, batuk, dan membuang ingus\n\nCara yang tepat:\n1️⃣ Cuci tangan dengan air yang mengalir dan gunakan sabun\n2️⃣ Gosok tangan setidaknya selama 15-20 detik\n3️⃣ Bersihkan pergelangan tangan, punggung tangan, sela-sela jari, dan kuku\n4️⃣ Basuh sampai bersih dengan air yang mengalir\n5️⃣ Keringkan dengan handuk bersih atau alat pengering lain\n\nMenurut para ahli kesehatan, perilaku kecil seperti mencuci tangan dengan sabun bisa berdampak besar mengurangi angka kematian yang terkait dengan penyakit diare, hingga hampir 50 persen.\n\nSimpan video ini dan bagikan ke grup keluarga 👇\n\nSumber: Kementerian Kesehatan RI, 15 Oktober 2010 (kemkes.go.id).\n\n#CuciTanganPakaiSabun #CTPS #PHBS #HidupBersih #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+  "threads": "Kapan terakhir kamu cuci tangan pakai sabun? 🧼\n\nSebelum makan, setelah bersin, atau setelah pulang dari bepergian?\n\nMomen mana yang paling sering kamu lewatkan? Ceritakan di komentar 👇\n"
+}

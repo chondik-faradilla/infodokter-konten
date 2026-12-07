@@ -1,0 +1,342 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Tidak semua obat dapat digunakan secara bebas.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Tidak semua obat",
+            "*dapat_digunakan*",
+            "secara bebas"
+          ],
+          "size": 86,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 260,
+          "x": 540,
+          "y": 1180,
+          "at": 1.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Kesehatan Lanjutan Kemenkes, 06/11/2026",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Setiap obat memiliki aturan penggunaan serta tingkat risiko yang berbeda-beda.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Setiap obat memiliki",
+            "aturan penggunaan serta",
+            "*tingkat_risiko*",
+            "yang berbeda-beda"
+          ],
+          "size": 82,
+          "y": 560,
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "vo": "Obat keras hanya boleh diserahkan berdasarkan resep dokter, dan risikonya lebih tinggi apabila digunakan secara tidak tepat.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 240,
+          "x": 540,
+          "y": 590,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Obat keras hanya boleh",
+            "diserahkan berdasarkan",
+            "*resep_dokter*"
+          ],
+          "size": 74,
+          "y": 930,
+          "at": 0.4
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Risikonya lebih tinggi apabila",
+            "digunakan secara tidak tepat"
+          ],
+          "size": 50,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 1240,
+          "at": 4.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Kesehatan Lanjutan Kemenkes, 06/11/2026",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Pastikan keamanannya sebelum digunakan.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-04-mencatat-clipboard",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Pastikan dulu\nkeamanannya!"
+        }
+      ]
+    },
+    {
+      "vo": "Kenali ciri pada kemasan: lingkaran hijau untuk obat bebas, lingkaran biru untuk obat bebas terbatas, dan lingkaran merah dengan huruf K untuk obat keras.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kenali ciri pada *kemasan*"
+          ],
+          "size": 76,
+          "y": 470,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Obat bebas:\nlingkaran hijau",
+          "y": 780,
+          "h": 210,
+          "size": 50,
+          "at": 2,
+          "from": -1,
+          "accent": [
+            22,
+            179,
+            163
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Obat bebas terbatas:\nlingkaran biru",
+          "y": 1030,
+          "h": 210,
+          "size": 48,
+          "at": 4.6,
+          "from": 1,
+          "accent": [
+            80,
+            165,
+            255
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "lid",
+          "text": "Obat keras: lingkaran\nmerah dan huruf K",
+          "y": 1280,
+          "h": 210,
+          "size": 48,
+          "at": 7.4,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Kesehatan Lanjutan Kemenkes, 06/11/2026",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Cek KLIK dulu, ya.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-09-oke-mengedip",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Cek KLIK dulu, ya!"
+        }
+      ]
+    },
+    {
+      "vo": "Cek KLIK dari BPOM: empat hal yang perlu diperhatikan, yaitu kemasan, label, izin edar, dan kedaluwarsa.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "*Cek_KLIK* dari BPOM:",
+            "empat hal yang perlu",
+            "diperhatikan"
+          ],
+          "size": 60,
+          "y": 400,
+          "at": 0.07
+        },
+        {
+          "type": "card",
+          "icon": "bucket",
+          "text": "Kemasan: kondisi baik,\ntidak rusak",
+          "y": 650,
+          "h": 190,
+          "size": 44,
+          "at": 2.53,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Label: periksa informasi\npada label",
+          "y": 870,
+          "h": 190,
+          "size": 44,
+          "at": 3.57,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Izin edar: nomor izin\nedar resmi BPOM",
+          "y": 1090,
+          "h": 190,
+          "size": 44,
+          "at": 4.38,
+          "from": -1,
+          "accent": [
+            22,
+            179,
+            163
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Kedaluwarsa: periksa\ntanggal kedaluwarsa",
+          "y": 1310,
+          "h": 190,
+          "size": 44,
+          "at": 5.2,
+          "from": 1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Selalu baca aturan pakai dan konsultasikan kepada dokter atau apoteker apabila terdapat keraguan. Kapan terakhir kamu memeriksa tanggal kedaluwarsa obat? Jawab di kolom komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kapan *terakhir* kamu",
+            "memeriksa tanggal",
+            "kedaluwarsa obat?"
+          ],
+          "size": 80,
+          "y": 470,
+          "at": 3
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Jawab di kolom komentar"
+          ],
+          "size": 54,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 820,
+          "at": 6.5
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Selalu baca aturan pakai dan konsultasikan",
+            "kepada dokter atau apoteker apabila",
+            "terdapat keraguan."
+          ],
+          "size": 42,
+          "kind": "body",
+          "y": 930,
+          "at": 0.1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1220,
+          "at": 7.2
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "CEK DULU OBATNYA",
+    "lines": [
+      "Tidak semua obat",
+      "*dapat_digunakan*",
+      "secara bebas"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      31,
+      111,
+      209
+    ],
+    "badge": [
+      "Cek KLIK",
+      "dari BPOM"
+    ]
+  },
+  "caption": "Tidak semua obat dapat digunakan secara bebas 💊\n\nSetiap obat memiliki aturan penggunaan serta tingkat risiko yang berbeda-beda. Obat keras hanya boleh diserahkan berdasarkan resep dokter, dan risikonya lebih tinggi apabila digunakan secara tidak tepat. Ada pengecualian berupa Obat Wajib Apotek (OWA), yaitu golongan obat keras tertentu yang dapat diserahkan langsung oleh apoteker kepada pasien tanpa resep dokter sesuai ketentuan yang berlaku, disertai edukasi oleh apoteker.\n\nKenali ciri pada kemasan:\n🟢 Obat bebas: lingkaran hijau\n🔵 Obat bebas terbatas: lingkaran biru\n🔴 Obat keras: lingkaran merah dan huruf K\n\nPrinsip Cek KLIK dari BPOM, empat hal yang perlu diperhatikan:\n✅ Kemasan: kondisi baik, tidak rusak\n✅ Label: periksa informasi pada label\n✅ Izin edar: nomor izin edar resmi BPOM\n✅ Kedaluwarsa: periksa tanggal kedaluwarsa\n\nSelalu baca aturan pakai dan konsultasikan kepada dokter atau apoteker apabila terdapat keraguan.\n\nKapan terakhir kamu memeriksa tanggal kedaluwarsa obat? Jawab di komentar 👇\n\nSumber: Ditjen Kesehatan Lanjutan Kemenkes RI, 06/11/2026 (Erni Bachran, S.Si., Apt., RSUP Fatmawati Jakarta).\n\n#CekKLIK #BPOM #GolonganObat #ObatBijak #ApotekerBicara #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku\n",
+  "threads": "Sebelum membeli obat, kamu paling sering memeriksa yang mana? 💊\n\na) Kemasan\nb) Label\nc) Izin edar\nd) Kedaluwarsa\n\nJawab pakai huruf aja di komentar. Penasaran mayoritas di sini yang mana.\n"
+}

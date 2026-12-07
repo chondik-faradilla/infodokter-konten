@@ -1,0 +1,371 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Jari terasa kaku, berbunyi klik, atau terkunci dalam posisi menekuk? Ini dikenal sebagai trigger finger.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Jari terasa *kaku*, berbunyi *klik*,",
+            "atau terkunci dalam posisi menekuk?"
+          ],
+          "size": 62,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Kondisi ini dikenal sebagai",
+            "*trigger_finger*"
+          ],
+          "size": 92,
+          "y": 900,
+          "at": 4.8
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Kesehatan Lanjutan)",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Gejalanya umumnya tidak muncul mendadak, melainkan berkembang perlahan. Pada tahap paling awal, keluhan biasanya berupa rasa kaku atau pegal di area jari, terutama saat baru bangun tidur.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Gejala *umumnya* tidak",
+            "muncul mendadak, melainkan",
+            "berkembang perlahan"
+          ],
+          "size": 70,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Pada tahap paling awal, keluhan",
+            "biasanya berupa rasa kaku atau",
+            "pegal di area jari, *terutama*",
+            "saat baru bangun tidur"
+          ],
+          "size": 56,
+          "y": 1030,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "at": 5.4
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Kesehatan Lanjutan)",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Peradangan pada selubung tendon membuat pergerakan jari terganggu. Jari mungkin terasa tersangkut disertai bunyi klik. Di pangkal jari, sering kali terasa benjolan kecil yang nyeri saat ditekan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Peradangan pada",
+            "*selubung_tendon*",
+            "membuat pergerakan jari terganggu"
+          ],
+          "size": 70,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Jari *mungkin* terasa tersangkut",
+            "disertai bunyi klik"
+          ],
+          "size": 54,
+          "y": 1000,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "at": 4.6
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Di pangkal jari, sering kali terasa",
+            "benjolan kecil yang nyeri saat ditekan"
+          ],
+          "size": 50,
+          "y": 1200,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 8.4
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Kesehatan Lanjutan)",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Jika dibiarkan tanpa penanganan, jari bisa terkunci.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-02-tangan-bersedekap",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jari bisa terkunci jika\ndibiarkan tanpa\npenanganan"
+        }
+      ]
+    },
+    {
+      "vo": "Disarankan segera memeriksakan diri ke dokter spesialis ortopedi apabila sakit dan kaku tidak membaik setelah lebih dari seminggu, jari terkunci dan sulit diluruskan kembali, atau pangkal jari bengkak, merah, atau rasa sakit mengganggu aktivitas sehari-hari.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Disarankan segera",
+            "memeriksakan diri ke dokter",
+            "spesialis *ortopedi* bila:"
+          ],
+          "size": 62,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Sakit dan kaku tidak membaik",
+            "setelah lebih dari seminggu"
+          ],
+          "size": 50,
+          "y": 800,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 5.28
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Jari terkunci dan sulit",
+            "diluruskan kembali"
+          ],
+          "size": 50,
+          "y": 1030,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "at": 9.38
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Pangkal jari bengkak, merah,",
+            "atau rasa sakit mengganggu",
+            "aktivitas sehari-hari"
+          ],
+          "size": 46,
+          "y": 1230,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 12.9
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Kesehatan Lanjutan)",
+          "at": 0.49
+        }
+      ]
+    },
+    {
+      "vo": "Hindari memaksakan menarik atau mengurut keras jari yang tersangkut.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-04-mencatat-clipboard",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Hindari memaksakan\nmenarik atau\nmengurut keras jari"
+        }
+      ]
+    },
+    {
+      "vo": "Langkah sederhana ini dapat membantu meredakan keluhan. Istirahatkan tangan. Kompres dingin jika bengkak. Rendam tangan sebentar di air hangat jika kaku di pagi hari. Pakai penyangga ringan saat tidur malam.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Langkah awal di rumah yang",
+            "*dapat_membantu*"
+          ],
+          "size": 64,
+          "y": 420,
+          "at": 0.08
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Istirahatkan\ntangan",
+          "y": 650,
+          "h": 190,
+          "size": 48,
+          "at": 3.48,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "drop",
+          "text": "Kompres dingin\njika bengkak",
+          "y": 870,
+          "h": 190,
+          "size": 48,
+          "at": 4.77,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Rendam tangan sebentar di air",
+            "hangat jika kaku di pagi hari"
+          ],
+          "size": 46,
+          "y": 1090,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 6.47
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Pakai penyangga ringan\nsaat tidur malam",
+          "y": 1310,
+          "h": 190,
+          "size": 48,
+          "at": 10.35,
+          "from": 1,
+          "accent": [
+            18,
+            48,
+            94
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes (Ditjen Kesehatan Lanjutan)",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Pernah merasakan jari kaku saat bangun tidur? Ceritakan di komentar.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pernah merasakan jari *kaku*",
+            "saat bangun tidur?"
+          ],
+          "size": 70,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Ceritakan di komentar"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 2.2
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 2.8
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA JARI KAKU",
+    "lines": [
+      "Jari berbunyi klik,",
+      "*bisa_terkunci?*"
+    ],
+    "pose": "dokter-11-bingung-bertanya",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "klik",
+      "jari kaku atau terkunci"
+    ]
+  },
+  "caption": "Jari terasa kaku, berbunyi klik, atau terkunci dalam posisi menekuk? 😮 Kondisi ini dikenal sebagai trigger finger.\n\nGejalanya umumnya tidak muncul mendadak, melainkan berkembang perlahan:\n✅ Pada tahap paling awal, keluhan biasanya berupa rasa kaku atau pegal di area jari, terutama saat baru bangun tidur\n✅ Jari mungkin terasa tersangkut disertai bunyi klik\n✅ Di pangkal jari, sering kali terasa benjolan kecil yang nyeri saat ditekan\n\nJika dibiarkan tanpa penanganan, jari bisa terkunci. Hindari memaksakan menarik atau mengurut keras jari yang tersangkut.\n\nLangkah sederhana ini dapat membantu meredakan keluhan:\n1️⃣ Istirahatkan tangan\n2️⃣ Kompres dingin jika bengkak\n3️⃣ Rendam tangan sebentar di air hangat jika kaku di pagi hari\n4️⃣ Pakai penyangga ringan saat tidur malam\n\nDisarankan segera memeriksakan diri ke dokter spesialis ortopedi apabila sakit dan kaku tidak membaik setelah lebih dari seminggu, jari terkunci dan sulit diluruskan kembali, atau pangkal jari bengkak, merah, atau rasa sakit mengganggu aktivitas sehari-hari.\n\nPernah merasakan jari kaku saat bangun tidur? Ceritakan di komentar 👇\n\nSumber: Kemenkes, Ditjen Kesehatan Lanjutan, 21 Oktober 2026, https://keslan.kemkes.go.id/view_artikel/4474/mengenal-trigger-finger\n\n#TriggerFinger #JariKaku #KesehatanTangan #Ortopedi #InfoKesehatan #EdukasiKesehatan #Kemenkes #infodokter #inidokterku\n",
+  "threads": "Pernah merasakan jari kaku saat baru bangun tidur? 🙋\n\nMenurut Kemenkes, keluhan trigger finger pada tahap paling awal biasanya berupa rasa kaku atau pegal di area jari, terutama saat baru bangun tidur.\n\nKamu pernah mengalaminya? Ceritakan di komentar 👇\n"
+}

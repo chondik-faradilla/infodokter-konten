@@ -1,0 +1,288 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Sembilan dari sepuluh pengidap hepatitis B dan C tidak menyadari dirinya sakit.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Sembilan dari sepuluh",
+            "pengidap *hepatitis B dan C*",
+            "tidak menyadari dirinya sakit"
+          ],
+          "size": 76,
+          "y": 600,
+          "at": 0.3
+        },
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 240,
+          "x": 540,
+          "y": 1250,
+          "at": 1.8
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Perjalanan hepatitis: hati sehat, akut, kronik, lalu sirosis yang sekitar sepertiganya dialami penderita.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "calendar",
+          "size": 260,
+          "x": 540,
+          "y": 580,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Hati sehat → akut → kronik",
+            "*sirosis*: sekitar 1/3 penderita"
+          ],
+          "size": 78,
+          "y": 980,
+          "at": 0.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Hepatitis ini silent killer, tapi bisa dicegah dan diobati.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Silent killer,\ntapi bisa dicegah &\ndiobati!"
+        }
+      ]
+    },
+    {
+      "vo": "Tiga poin pencegahan dan pengobatan untuk hepatitis A, B, dan C.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pencegahan & pengobatan:",
+            "A, B, C berbeda-beda"
+          ],
+          "size": 76,
+          "y": 460,
+          "at": 0.06
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Hepatitis B:\nimunisasi aktif\n& pasif",
+          "y": 690,
+          "h": 220,
+          "size": 48,
+          "at": 0.96,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Hepatitis C:\nobat DAA target\nsampai sembuh",
+          "y": 960,
+          "h": 220,
+          "size": 48,
+          "at": 2.05,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Hepatitis A:\nPHBS & bisa\nsembuh sendiri",
+          "y": 1230,
+          "h": 220,
+          "size": 48,
+          "at": 3.2,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan",
+          "at": 0.32
+        }
+      ]
+    },
+    {
+      "vo": "Cek faktor risikonya sejak sekarang.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-04-mencatat-clipboard",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Cek faktor risiko\nsekarang juga!"
+        }
+      ]
+    },
+    {
+      "vo": "Tindakan konkret: vaksin hepatitis B, hindari jarum tato narkotika untuk C, dan PHBS untuk A.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Aksi nyata hari ini:"
+          ],
+          "size": 92,
+          "y": 420,
+          "at": 0.08
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Vaksin\nhepatitis B",
+          "y": 650,
+          "h": 190,
+          "size": 50,
+          "at": 1.25,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Hindari jarum tato\nnarkotika & tindik",
+          "y": 870,
+          "h": 190,
+          "size": 50,
+          "at": 2.33,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Perilaku hidup\nbersih sehat (PHBS)",
+          "y": 1090,
+          "h": 190,
+          "size": 50,
+          "at": 3.49,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Gejala? Segera\nkonsultasikan ke dokter",
+          "y": 1310,
+          "h": 190,
+          "size": 50,
+          "at": 4.65,
+          "from": 1,
+          "accent": [
+            18,
+            48,
+            94
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan",
+          "at": 0.42
+        }
+      ]
+    },
+    {
+      "vo": "Sudah cek status hepatitismu? Jawab di komentar dan bagikan ke kerabat, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Sudah cek status",
+            "*hepatitismu*?"
+          ],
+          "size": 86,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Jawab di komentar & bagikan",
+            "ke kerabat"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "SILENT KILLER",
+    "lines": [
+      "9 dari 10 tidak sadar",
+      "*hepatitis B & C*"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "9 dari 10",
+      "tidak menyadari"
+    ]
+  },
+  "caption": "9 dari 10 pengidap hepatitis B dan C tidak menyadari dirinya sakit 😱 Disebut 'silent killer' karena umumnya tanpa gejala, 1 dari 4 bisa meninggal akibat kanker/gagal hati.\n\nPerjalanan: hati sehat → akut → kronik → sirosis (sekitar 1/3 penderita) → 10-15% jadi kanker, 23% gagal hati 5 tahun.\n\nTapi hepatitis BISA dicegah & diobati:\n💉 Hepatitis B: imunisasi aktif & pasif, terapi jangka panjang (seumur hidup jika sirosis)\n💊 Hepatitis C: obat DAA target sampai sembuh, kesembuhan tinggi, minum oral, efek samping rendah\n🧼 Hepatitis A: PHBS, bisa sembuh sendiri tapi bisa KLB\n\nAksi hari ini:\n✅ Vaksin hepatitis B\n✅ Hindari jarum tato, narkotika, tindik\n✅ Perilaku hidup bersih sehat\n✅ Gejala? Segera konsultasikan ke dokter\n\nSudah cek status hepatitismu? Komentar & bagikan ke kerabat 👇\n\nSumber: Kementerian Kesehatan.\n\n#Hepatitis #SilentKiller #HepatitisB #HepatitisC #HepatitisA #Vaksinasi #DAA #PHBS #CekKesehatan #InfoKesehatan #infodokter #inidokterku",
+  "threads": "Sudah pernah cek hepatitis B & C? 🩸\n\na) Pernah, hasil normal\nb) Pernah, ada yang positif\nc) Belum pernah / lupa\n\nJawab pakai huruf aja. Banyak yang nggak sadar kena 'silent killer' ini.\n"
+}

@@ -9,3 +9,8 @@ Sekarang punya antrean sendiri: `threads/queue/<YYYY-MM-DD>-<n>.json`, n = 1..3 
   `pemicu-autopost.py`; tidak ada cron GitHub baru). Terposting -> pindah ke `threads/posted/`.
 - Secret: `THREADS_TOKEN` (wajib), `THREADS_USER_ID` (opsional). Tanpa token, antrean dibiarkan utuh.
 - Tahan semua: hapus/kosongkan `threads/queue/`.
+
+## Rotasi tema (wajib, 9 Des 2026)
+Sebelum memilih topik, jalankan:
+`python scripts/tema.py infodokter-threads <YYYY-MM-DD>`
+Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, misalnya `tema 5 dilema: ...`. Aturan isi, cek fakta, dan ACC tetap berlaku.

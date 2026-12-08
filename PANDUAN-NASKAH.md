@@ -11,6 +11,11 @@ Contoh lengkap yang sudah lolos QA: `produksi/2026-11-23-siang/spec.json` dan `p
 - Dilarang: dosis obat, diagnosis, klaim "menyembuhkan", testimoni, before-after, promosi produk/merek, "terbaik", topik bunuh diri/menyakiti diri, konten yang menakut-nakuti berlebihan. Selalu arahkan ke tenaga kesehatan bila ada gejala.
 - Catat sumber (judul, tanggal, URL) di `sumber/<YYYY-MM-DD>.md`.
 
+## Rotasi tema (wajib, 9 Des 2026)
+Sebelum memilih topik, jalankan:
+`python scripts/tema.py infodokter-reels <YYYY-MM-DD>`
+Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, misalnya `tema 5 dilema: ...`. Aturan isi, cek fakta, dan ACC tetap berlaku. Alur ke 8 scene: 1 hook, 2-3 masalah, 4-5 cerita atau penjelasan, 6-7 jawaban, 8 penutup. Maskot tetap di scene 4 dan 6.
+
 ## 2. Struktur 8 scene (wajib)
 | # | Isi | Catatan |
 |---|---|---|

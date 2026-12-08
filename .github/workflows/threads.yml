@@ -1,0 +1,36 @@
+name: Infodokter threads
+# Posting teks Threads dari antrean sendiri (threads/queue), 3x sehari: 11:00, 16:00, 19:00 WIB.
+# TANPA jadwal cron di GitHub (aturan Satu Pintu): hanya workflow_dispatch, dipicu Paperclip
+# lewat pemicu-autopost.py (11:15/11:45, 16:15/16:45, 19:15/19:45) bila ada item jatuh tempo.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = uji tanpa memposting"
+        required: false
+        default: "0"
+concurrency:
+  group: threads
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Post next due Threads text
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: python3 scripts/threads_post.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "infodokter-bot"
+          git config user.email "infodokter-bot@users.noreply.github.com"
+          git add -A threads
+          git diff --cached --quiet || (git commit -m "threads: $(date -u +%FT%TZ)" && git pull --rebase -q && git push)

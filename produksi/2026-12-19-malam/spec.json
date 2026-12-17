@@ -1,0 +1,285 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    18,
+    48,
+    94
+  ],
+  "scenes": [
+    {
+      "vo": "Musim hujan tiba, genangan air di mana-mana. Waspada, genangan air bisa jadi sumber penularan leptospirosis.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Musim hujan tiba,",
+            "genangan air di mana-mana."
+          ],
+          "size": 72,
+          "y": 500,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Waspada, genangan air",
+            "bisa jadi sumber",
+            "penularan leptospirosis."
+          ],
+          "size": 72,
+          "y": 850,
+          "at": 2
+        },
+        {
+          "type": "icon",
+          "icon": "drop",
+          "size": 200,
+          "x": 540,
+          "y": 1250,
+          "at": 3
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Leptospirosis adalah penyakit yang disebabkan oleh bakteri Leptospira, yang menyebar lewat urin atau darah hewan yang terinfeksi.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Leptospirosis adalah",
+            "penyakit yang disebabkan",
+            "oleh bakteri Leptospira."
+          ],
+          "size": 70,
+          "y": 500,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bakteri menyebar lewat urin",
+            "atau darah hewan terinfeksi."
+          ],
+          "size": 65,
+          "y": 900,
+          "at": 2
+        }
+      ]
+    },
+    {
+      "vo": "Hewan perantaranya antara lain tikus, sapi, anjing, dan babi. Bakteri ini bisa hidup di ginjal hewan tersebut selama beberapa tahun tanpa menimbulkan gejala.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Hewan perantaranya,",
+            "antara lain:"
+          ],
+          "size": 70,
+          "y": 450,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "bucket",
+          "text": "Tikus, sapi,\nanjing, babi",
+          "y": 700,
+          "h": 200,
+          "size": 48,
+          "at": 1,
+          "from": -1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bakteri bisa hidup di ginjal",
+            "hewan selama beberapa tahun."
+          ],
+          "size": 60,
+          "y": 1000,
+          "at": 3
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Bayangkan, bakteri ini bisa mencemari air dan tanah di sekitar kita.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Bayangkan, bakteri ini\nbisa mencemari air\ndan tanah sekitar kita"
+        }
+      ]
+    },
+    {
+      "vo": "Bakteri dapat masuk ke dalam tubuh melalui luka terbuka, juga bisa masuk melalui mata, hidung, mulut, dan saluran pencernaan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Bakteri masuk melalui",
+            "luka terbuka."
+          ],
+          "size": 70,
+          "y": 450,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Luka kecil seperti\nluka lecet",
+          "y": 700,
+          "h": 200,
+          "size": 48,
+          "at": 1,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Mata, hidung, mulut,\ndan saluran pencernaan",
+          "y": 970,
+          "h": 200,
+          "size": 48,
+          "at": 2,
+          "from": 1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Gejala dapat muncul dua hari sampai empat minggu setelah terinfeksi bakteri Leptospira.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-01-jempol-semangat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Gejala dapat muncul\ndua hari sampai\nempat minggu"
+        }
+      ]
+    },
+    {
+      "vo": "Pencegahannya antara lain: kenakan pakaian pelindung saat di area berisiko, tutup luka dengan plester tahan air, dan cuci tangan sebelum makan serta sesudah kontak hewan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pencegahan, antara lain:"
+          ],
+          "size": 80,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "Kenakan sepatu bot\ndi area berisiko",
+          "y": 650,
+          "h": 200,
+          "size": 46,
+          "at": 1,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Tutup luka dengan\nplester tahan air",
+          "y": 900,
+          "h": 200,
+          "size": 46,
+          "at": 2,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Cuci tangan\nsebelum makan",
+          "y": 1150,
+          "h": 200,
+          "size": 46,
+          "at": 3,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Yuk, bagikan info ini ke teman dan keluarga. Apakah lingkunganmu rawan banjir? Ceritakan di komentar ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan info ini ke",
+            "teman dan keluarga!"
+          ],
+          "size": 70,
+          "y": 500,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Apakah lingkunganmu",
+            "rawan banjir?"
+          ],
+          "size": 65,
+          "y": 800,
+          "at": 2
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 3
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA",
+    "lines": [
+      "Leptospirosis",
+      "di *genangan*",
+      "*air*"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      18,
+      48,
+      94
+    ],
+    "badge": [
+      "Genangan air",
+      "musim hujan"
+    ]
+  },
+  "caption": "Musim hujan, waktunya waspada Leptospirosis! 🌧️ Bakteri Leptospira dapat menyebar melalui urin atau darah hewan yang terinfeksi. Beberapa hewan yang bisa menjadi perantara penyebaran Leptospirosis adalah tikus, sapi, anjing, dan babi.\n\nLeptospirosis dapat menyebar melalui air dan tanah yang terkontaminasi urin hewan pembawa bakteri Leptospira. ⚠️\n\nPencegahannya:\n👢 Mengenakan pakaian pelindung, sarung tangan, sepatu bot, dan pelindung mata saat bekerja di area yang berisiko menularkan bakteri Leptospira.\n🩹 Menutup luka dengan plester tahan air, terutama sebelum kontak dengan air di alam bebas.\n🧼 Cuci tangan sebelum makan dan setelah kontak hewan.\n\nYuk, bagikan info ini ke teman dan keluarga agar lebih waspada! Apakah lingkunganmu rawan banjir? Ceritakan di komentar ya. 👇\n\nSumber: Direktorat Jenderal Kesehatan Lanjutan\n\n#Leptospirosis #WaspadaBanjir #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Musim hujan gini, genangan air di sekitar lingkungan bisa jadi sumber penularan Leptospirosis. 🐀\n\nSiapa di sini yang lingkungannya rawan banjir kalau hujan deras? Ceritakan dong. 👇"
+}

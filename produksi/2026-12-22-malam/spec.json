@@ -1,0 +1,319 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Infeksi Saluran Kemih lebih sering terjadi pada perempuan karena uretra lebih pendek.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Infeksi Saluran Kemih",
+            "lebih sering pada *perempuan*"
+          ],
+          "size": 70,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Karena uretra lebih pendek",
+            "dibandingkan laki-laki"
+          ],
+          "size": 70,
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "icon",
+          "icon": "drop",
+          "size": 240,
+          "x": 540,
+          "y": 1150,
+          "at": 1.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "ISK adalah gangguan akibat patogen yang masuk ke saluran perkemihan, dari ginjal hingga uretra.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "ISK adalah gangguan akibat",
+            "*patogen* yang masuk"
+          ],
+          "size": 75,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Ke saluran perkemihan:",
+            "ginjal hingga uretra"
+          ],
+          "size": 75,
+          "y": 900,
+          "at": 1.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Penyebabnya meliputi kurang kebersihan area genital, hubungan seksual tidak higienis, menahan buang air kecil terlalu lama, penggunaan kateter Urine, sistem imun yang lemah, dan gangguan pada saluran kemih.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 260,
+          "x": 540,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Penyebab: kurang kebersihan, seksual",
+            "tidak higienis, menahan BAK lama,",
+            "kateter Urine, imun lemah, gangguan saluran"
+          ],
+          "size": 60,
+          "y": 950,
+          "at": 0.4
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "vo": "Kenali gejalanya sejak dini, ya!",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Kenali gejala\nsejak dini, ya!"
+        }
+      ]
+    },
+    {
+      "vo": "Gejala ISK: nyeri saat buang air kecil, sering ingin buang air kecil meskipun sedikit, urine keruh atau berbau atau bercampur darah, tidak nyaman perut bawah, nyeri punggung atau pinggang, demam tinggi, mual dan muntah, menggigil.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kenali *gejalanya:*"
+          ],
+          "size": 80,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Nyeri saat\nbuang air kecil",
+          "y": 690,
+          "h": 220,
+          "at": 0.5,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "bucket",
+          "text": "Urine keruh atau berbau\natau bercampur darah",
+          "y": 960,
+          "h": 220,
+          "at": 2.2,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Demam tinggi,\nmual dan muntah,\nmenggigil",
+          "y": 1230,
+          "h": 220,
+          "at": 3.9,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Jangan menunggu parah, segera periksa ke dokter.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-13-masker-jempol",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jangan tunggu parah,\nsegera periksa"
+        }
+      ]
+    },
+    {
+      "vo": "Cegah dengan minum air cukup, jangan menahan BAK, jaga kebersihan intim, pakai pakaian dalam longgar, berkemih setelah seks, hindari makanan dan minuman yang mengiritasi.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Cegah dengan *cara_ini:*"
+          ],
+          "size": 92,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "drop",
+          "text": "Minum air putih\ncukup",
+          "y": 650,
+          "h": 190,
+          "size": 50,
+          "at": 1,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Jangan menahan\nbuang air kecil",
+          "y": 870,
+          "h": 190,
+          "size": 50,
+          "at": 2.4,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Jaga kebersihan\norgan intim",
+          "y": 1090,
+          "h": 190,
+          "size": 50,
+          "at": 3.8,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Pakaian dalam longgar\ndan menyerap keringat",
+          "y": 1310,
+          "h": 190,
+          "size": 46,
+          "at": 5.2,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Sudah minum air cukup hari ini? Jawab di komentar ya, dan bagikan agar keluarga sehat.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Sudah minum air *cukup*",
+            "hari ini?"
+          ],
+          "size": 80,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan ke keluarga"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADAI ISK",
+    "lines": [
+      "Sering menahan",
+      "buang air kecil?",
+      "*bisa_memicu_ISK*"
+    ],
+    "pose": "dokter-11-bingung-bertanya",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "Info",
+      "Kesehatan"
+    ]
+  },
+  "caption": "Sering menahan buang air kecil? Hati-hati, ini bisa memicu Infeksi Saluran Kemih atau ISK. \n\nISK adalah gangguan akibat adanya infeksi patogen yang masuk pada saluran perkemihan. Umumnya terjadi pada perempuan karena anatomi uretra perempuan lebih pendek dibandingkan laki-laki.\n\nKenali gejalanya:\n✅ Nyeri saat buang air kecil\n✅ Sering ingin buang air kecil meskipun sedikit yang keluar\n✅ Urine keruh, berbau menyengat, atau bercampur darah\n✅ Rasa tidak nyaman di perut bagian bawah\n✅ Nyeri di punggung atau pinggang\n✅ Demam tinggi\n✅ Mual dan muntah\n✅ Menggigil\n\nCegah dengan cara ini:\n1️⃣ Minum air putih yang cukup\n2️⃣ Jangan menahan buang air kecil\n3️⃣ Menjaga kebersihan organ intim\n4️⃣ Gunakan pakaian dalam yang longgar dan menyerap keringat\n5️⃣ Berkemih setelah berhubungan seks\n6️⃣ Hindari makanan dan minuman yang mengiritasi\n\nJangan menunggu parah, segera periksa ke dokter jika merasakan gejala.\n\nSudah minum air cukup hari ini? Jawab di komentar ya, dan bagikan video ini agar keluarga tetap sehat.\n\nSumber: Kemenkes RI.\n\n#ISK #InfeksiSaluranKemih #KesehatanWanita #CegahISK #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Jujur deh, masih sering nahan buang air kecil nggak nih? 🙋\n\nKadang karena sibuk kerjaan atau malas, kita jadi sering nahan. Padahal itu bisa memicu Infeksi Saluran Kemih (ISK) lho.\n\nDi rumahmu, siapa yang paling hobi nahan buang air kecil? Tag orangnya di sini buat diingetin! 👇"
+}

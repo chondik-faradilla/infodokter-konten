@@ -1,0 +1,271 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Indonesia merupakan salah satu negara dengan beban penyakit demam berdarah dengue tertinggi di dunia.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Indonesia salah satu negara",
+            "dengan beban *DBD* tertinggi"
+          ],
+          "size": 84,
+          "y": 620,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "mosquito",
+          "size": 300,
+          "x": 540,
+          "y": 1000,
+          "at": 1.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: IDAI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Penyakit ini disebabkan oleh virus Dengue yang memiliki empat serotipe. Infeksi ini dapat menyerang siapa saja.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Disebabkan *virus_Dengue*",
+            "dengan 4 serotipe"
+          ],
+          "size": 80,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Dapat menyerang",
+            "siapa saja"
+          ],
+          "size": 70,
+          "y": 920,
+          "kind": "body",
+          "at": 2.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: IDAI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Vaksin Dengue untuk mencegah infeksi Dengue atau mengurangi risiko infeksi berat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Vaksin Dengue untuk",
+            "mencegah infeksi Dengue",
+            "atau mengurangi risiko",
+            "infeksi berat"
+          ],
+          "size": 80,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 300,
+          "x": 540,
+          "y": 1000,
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "vo": "Vaksin ini dapat diberikan pada anak usia empat sampai enam puluh tahun.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Vaksin untuk anak\nusia 4-60 tahun"
+        }
+      ]
+    },
+    {
+      "vo": "Penelitian menunjukkan kemanfaatan secara umum vaksin TAK-003 80,2 persen, menurunkan risiko perawatan rumah sakit sebesar 90,4 persen, dan mengurangi risiko demam berdarah dengue sebesar 85,9 persen.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Hasil *uji_klinis* fase 3:"
+          ],
+          "size": 70,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Kemanfaatan\nsecara umum 80,2%",
+          "y": 690,
+          "h": 220,
+          "size": 50,
+          "at": 0.5,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Turunkan risiko\nrawat inap 90,4%",
+          "y": 960,
+          "h": 220,
+          "size": 50,
+          "at": 2.2,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Kurangi risiko\nDBD 85,9%",
+          "y": 1230,
+          "h": 220,
+          "size": 50,
+          "at": 3.9,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: IDAI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Vaksin diberikan sebanyak dua kali dengan jarak pemberian tiga bulan.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-07-menjelaskan-presentasi",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Diberikan 2 kali\njarak 3 bulan"
+        }
+      ]
+    },
+    {
+      "vo": "Vaksinasi adalah salah satu upaya. Kombinasikan dengan perilaku hidup yang bersih dan sehat dan pengendalian nyamuk.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "*Pencegahan DBD*"
+          ],
+          "size": 72,
+          "y": 410,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Vaksinasi\nDengue",
+          "y": 690,
+          "h": 220,
+          "at": 1.2,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "Perilaku hidup\nbersih dan sehat",
+          "y": 960,
+          "h": 220,
+          "at": 2.5,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "mosquito",
+          "text": "Pengendalian\nvektor nyamuk",
+          "y": 1230,
+          "h": 220,
+          "at": 3.8,
+          "from": -1
+        }
+      ]
+    },
+    {
+      "vo": "Sudahkah si kecil mendapatkan perlindungan optimal? Konsultasikan ke dokter anak. Bagikan video ini ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Konsultasikan ke",
+            "*dokter_anak* ya"
+          ],
+          "size": 80,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Perlindungan optimal"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "VAKSIN DENGUE",
+    "lines": [
+      "Vaksin Dengue",
+      "untuk mencegah",
+      "infeksi Dengue"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "80,2%",
+      "kemanfaatan secara umum"
+    ]
+  },
+  "caption": "Vaksin Dengue TAK-003, untuk mencegah infeksi Dengue atau mengurangi risiko infeksi berat! 💉\n\nBerdasarkan penelitian fase 3, vaksin ini:\n✅ Kemanfaatan secara umum 80,2%\n✅ Turunkan risiko rawat inap 90,4%\n✅ Kurangi risiko DBD 85,9%\n\nSiapa yang boleh vaksin?\nAnak usia 4 sampai 60 tahun. Diberikan sebanyak 2 kali dengan jarak pemberian 3 bulan.\n\nIngat, vaksinasi hanya salah satu upaya. Kombinasikan dengan perilaku hidup bersih dan sehat, serta pengendalian nyamuk.\n\nYuk, konsultasikan ke dokter anak untuk perlindungan optimal bagi si kecil.\n\nSimpan video ini dan bagikan ke grup keluarga, semoga bermanfaat!\n\nSumber: IDAI\n\n#VaksinDengue #DBD #DemamBerdarah #KesehatanAnak #Vaksinasi #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Ada yang sudah divaksin Dengue untuk si kecil? 🙋\n\nVaksin Dengue TAK-003 mengandung 4 serotipe virus yang membantu membentuk kekebalan yang lebih lengkap.\n\nApa yang membuat kamu ragu untuk divaksin Dengue? Bagikan di komentar 👇"
+}

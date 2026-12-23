@@ -1,0 +1,228 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Flu Singapura, penyakit tangan kaki dan mulut, paling sering terjadi pada anak usia kurang dari sepuluh tahun.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Flu Singapura",
+            "penyakit tangan kaki dan mulut",
+            "paling sering terjadi pada anak",
+            "usia kurang dari sepuluh tahun"
+          ],
+          "size": 60,
+          "y": 1000
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan"
+        }
+      ]
+    },
+    {
+      "vo": "Bayangkan sejenak, sudahkah kita memperhatikan kesehatan buah hati kita?",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Bayangkan sejenak,"
+          ],
+          "size": 60,
+          "y": 800
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Sudahkah kita memperhatikan",
+            "kesehatan buah hati kita?"
+          ],
+          "size": 60,
+          "y": 1000
+        }
+      ]
+    },
+    {
+      "vo": "Penyakit ini disebabkan oleh infeksi virus enterovirus terutama coxsackievirus A16 dan enterovirus 71, dapat juga disebabkan oleh coxsackievirus A6.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penyakit ini disebabkan oleh infeksi virus enterovirus",
+            "terutama coxsackievirus A16",
+            "dan enterovirus 71,",
+            "dapat juga disebabkan oleh coxsackievirus A6"
+          ],
+          "size": 60,
+          "y": 1100
+        }
+      ]
+    },
+    {
+      "vo": "Berhenti sejenak dan perhatikan gejalanya.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "bubble": "Berhenti sejenak\ndan lihat gejalanya"
+        }
+      ]
+    },
+    {
+      "vo": "Gejala awal adalah demam, tidak enak badan, dan kadang-kadang disertai nyeri perut dan batuk. Sering terjadi nyeri tenggorokan atau nyeri mulut. Setelahnya, dapat muncul lepuh pada telapak tangan dan telapak kaki.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Gejala yang perlu diketahui"
+          ],
+          "size": 60,
+          "y": 600
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Demam",
+          "y": 800,
+          "h": 200,
+          "size": 50,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Tidak enak badan",
+          "y": 1050,
+          "h": 200,
+          "size": 50,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Kadang-kadang nyeri\nperut dan batuk",
+          "y": 1300,
+          "h": 200,
+          "size": 50,
+          "from": -1
+        }
+      ]
+    },
+    {
+      "vo": "Apa langkah pencegahan yang sudah kita lakukan?",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "bubble": "Apa langkah\npencegahan kita?"
+        }
+      ]
+    },
+    {
+      "vo": "Pisahkan anak yang sakit, jangan ke sekolah, cuci tangan dengan sabun dan air mengalir, dan jangan pakai alat makan minum serta sikat gigi bersama-sama.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Langkah pencegahan"
+          ],
+          "size": 60,
+          "y": 600
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Pisahkan anak yang\nsakit, jangan ke sekolah",
+          "y": 800,
+          "h": 200,
+          "size": 50,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Cuci tangan dengan\nsabun dan air mengalir",
+          "y": 1050,
+          "h": 200,
+          "size": 50,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Jangan pakai alat makan\nminum serta sikat gigi\nbersama-sama",
+          "y": 1300,
+          "h": 200,
+          "size": 50,
+          "from": -1
+        }
+      ]
+    },
+    {
+      "vo": "Bila anak menunjukkan gejala, periksakan segera ke dokter untuk mencegah komplikasi lebih lanjut. Bagikan video ini untuk membantu sesama orang tua.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Periksakan segera ke dokter",
+            "untuk mencegah komplikasi"
+          ],
+          "size": 60,
+          "y": 800
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan video ini",
+            "untuk membantu sesama orang tua"
+          ],
+          "size": 50,
+          "y": 1050
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1250
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "KENALI GEJALA",
+    "lines": [
+      "Flu",
+      "Singapura",
+      "Pada Anak"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "Penting",
+      "Refleksi"
+    ]
+  },
+  "caption": "Flu Singapura, penyakit tangan kaki dan mulut, paling sering terjadi pada anak usia kurang dari sepuluh tahun. Gejala awal adalah demam, tidak enak badan, dan kadang-kadang disertai nyeri perut dan batuk. Sering terjadi nyeri tenggorokan atau nyeri mulut. Setelahnya, dapat muncul lepuh pada telapak tangan dan telapak kaki.\n\nBayangkan sejenak, sudahkah kita memperhatikan kesehatan buah hati kita? Pencegahan: pisahkan anak yang sakit, jangan ke sekolah, cuci tangan dengan sabun dan air mengalir, dan jangan pakai alat makan minum serta sikat gigi bersama-sama.\n\nBila anak menunjukkan gejala, periksakan segera ke dokter untuk mencegah komplikasi lebih lanjut.\n\nSumber: Direktorat Jenderal Kesehatan Lanjutan\n\n#infodokter #inidokterku #flusingapura #kesehatan #anaksehat #cegahpenularan #edukasikesehatan",
+  "threads": "Mari berhenti sejenak dan renungkan, apa langkah pencegahan Flu Singapura yang sudah rutin dilakukan di rumah? Ceritakan di kolom komentar, ya."
+}

@@ -16,17 +16,34 @@ Sebelum memilih topik, jalankan:
 `python scripts/tema.py infodokter-reels <YYYY-MM-DD>`
 Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, misalnya `tema 5 dilema: ...`. Aturan isi, cek fakta, dan ACC tetap berlaku. Alur ke 8 scene: 1 hook, 2-3 masalah, 4-5 cerita atau penjelasan, 6-7 jawaban, 8 penutup. Maskot tetap di scene 4 dan 6.
 
+## Storytelling (wajib, 23 Des 2026)
+Chondik minta strategi konten diubah ke storytelling. Audit views 23 Des: hook gejala yang dikenali menang
+("Sering menahan buang air kecil?" 25 views, "Jari terasa kaku, berbunyi klik" 21), pembuka nama vaksin atau
+definisi kalah ("Vaksin Dengue TAK-003...", "Stres merupakan bagian alami..." 0 views).
+Isi 8 scene dibawakan sebagai cerita satu tokoh ILUSTRASI (bukan pasien nyata, bukan testimoni):
+| # | Ketukan cerita |
+|---|---|
+| 1 | Adegan: tokoh + momen + gejala/kebiasaan, maks 12 kata, teks besar di frame 0. Angka bersumber boleh menyusul di scene 2-3. Contoh: "Rapat tiga jam, Bu Sari menahan pipis. Malamnya terasa perih." |
+| 2-3 | Taruhan + penjelasan: kenapa itu bisa terjadi, dengan `source` untuk setiap angka/klaim. |
+| 4, 6 | Maskot tetap seperti aturan di bawah (1 kalimat pendek). |
+| 5 | Titik balik: 3 hal yang perlu diketahui tokoh. |
+| 7 | Perubahan: langkah yang tokoh lakukan, termasuk periksa ke dokter bila ada gejala. |
+| 8 | Pelajaran 1 kalimat + ajakan KIRIM ke orang tertentu ("Kirim ke rekan kerja yang sering menahan pipis"). |
+Hook tanpa sapaan, tanpa "Tahukah kamu", tanpa definisi. Tidak menakut-nakuti, tanpa janji sembuh, tanpa diagnosis.
+Caption: kalimat pertama = adegan yang sama, tulis "ilustrasi" bila tokoh rekaan, tutup dengan ajakan kirim.
+Contoh lengkap pola dan per brand lain: `docs/STORYTELLING.md` di repo chondik-faradilla/siapnikah-media.
+
 ## 2. Struktur 8 scene (wajib)
 | # | Isi | Catatan |
 |---|---|---|
-| 1 | Hook: angka/fakta mengejutkan | `number` + `text` + `icon` + `source` |
+| 1 | Hook: adegan tokoh + gejala/kebiasaan (lihat Storytelling); angka mengejutkan boleh bila tetap ada tokohnya | `number` + `text` + `icon` + `source` |
 | 2 | Konteks/artinya | 2 elemen `text` |
 | 3 | Penyebab/mekanisme singkat | `icon` + `text` |
 | 4 | **Maskot pertama** | hanya 1 elemen `mascot`, VO 1 kalimat pendek, `"min": 3.6` |
 | 5 | 3 poin inti | `text` judul + 3 `card` |
 | 6 | **Maskot kedua** (pose berbeda) | hanya 1 elemen `mascot`, VO 1 kalimat pendek, `"min": 3.6` |
 | 7 | Langkah aksi | `text` judul + 3–4 `card` |
-| 8 | CTA (pertanyaan pancingan komentar / ajakan bagikan) + logo | `text`, `text` kecil, `logo`, `"tail": 2.5` |
+| 8 | CTA ajakan kirim ke orang tertentu (pertanyaan komentar opsional) + logo | `text`, `text` kecil, `logo`, `"tail": 2.5` |
 
 Maskot **tepat 2 kali** (scene 4 dan 6), tidak di tempat lain.
 

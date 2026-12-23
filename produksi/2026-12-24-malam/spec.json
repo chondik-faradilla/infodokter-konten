@@ -1,0 +1,312 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "PPOK berkembang perlahan selama bertahun-tahun. Gejalanya umumnya muncul pada usia 40 tahun ke atas.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "PPOK berkembang perlahan",
+            "selama bertahun-tahun.",
+            "Gejalanya umumnya muncul",
+            "pada usia 40 tahun ke atas."
+          ],
+          "size": 60,
+          "y": 460,
+          "at": 0.1
+        },
+        {
+          "type": "number",
+          "value": 40,
+          "size": 260,
+          "y": 820,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 1,
+          "dots": false
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Asap rokok merupakan faktor utama penyebab PPOK, ada juga polusi dan asap dapur.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Asap rokok merupakan",
+            "faktor utama penyebab",
+            "PPOK, ada juga polusi",
+            "dan asap dapur."
+          ],
+          "size": 70,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Keterbatasan aliran udara pada paru bersifat progresif, nonreversibel atau reversibel parsial.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 260,
+          "x": 540,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Keterbatasan aliran udara",
+            "pada paru bersifat",
+            "progresif, nonreversibel",
+            "atau reversibel parsial."
+          ],
+          "size": 74,
+          "y": 820,
+          "at": 0.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Bayangkan, paru-paru menghadapi hambatan pernapasan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Bayangkan, paru-paru",
+            "menghadapi hambatan",
+            "pernapasan."
+          ],
+          "size": 68,
+          "y": 460,
+          "at": 0.1
+        },
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1
+        }
+      ],
+      "min": 3.6
+    },
+    {
+      "vo": "Dampak sistemik PPOK: penurunan berat badan, osteoporosis, dan depresi.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Dampak sistemik PPOK:"
+          ],
+          "size": 86,
+          "y": 420,
+          "at": 0.09
+        },
+        {
+          "type": "card",
+          "icon": "scale",
+          "text": "penurunan\nberat badan",
+          "y": 690,
+          "h": 220,
+          "size": 48,
+          "at": 0.71,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "osteoporosis",
+          "y": 960,
+          "h": 220,
+          "size": 50,
+          "at": 2.13,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "depresi",
+          "y": 1230,
+          "h": 220,
+          "size": 50,
+          "at": 3.55,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.53
+        }
+      ]
+    },
+    {
+      "vo": "PPOK merupakan penyakit sistemik.",
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-01-jempol-semangat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "PPOK merupakan\npenyakit sistemik"
+        }
+      ],
+      "min": 3.6
+    },
+    {
+      "vo": "Mulai hari ini: berhenti merokok, pola hidup sehat, dan alat pelindung diri.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Mulai hari ini:"
+          ],
+          "size": 92,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "berhenti\nmerokok",
+          "y": 650,
+          "h": 190,
+          "size": 50,
+          "at": 0.76,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "pola hidup\nsehat",
+          "y": 870,
+          "h": 190,
+          "size": 50,
+          "at": 2.28,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "alat pelindung\ndiri",
+          "y": 1090,
+          "h": 190,
+          "size": 46,
+          "at": 3.8,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.57
+        }
+      ]
+    },
+    {
+      "vo": "Apakah kamu sering berada di tempat berasap? Ceritakan di komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Apakah kamu sering",
+            "berada di tempat berasap?"
+          ],
+          "size": 80,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Ceritakan di komentar, ya."
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA PARU",
+    "lines": [
+      "Penyakit Paru",
+      "Obstruktif",
+      "Kronik PPOK"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "Gejala",
+      "muncul 40+"
+    ]
+  },
+  "caption": "PPOK berkembang perlahan selama bertahun-tahun. Gejalanya umumnya muncul pada usia 40 tahun ke atas.\n\nAsap rokok merupakan faktor utama penyebab PPOK, ada juga polusi dan asap dapur.\n\nKeterbatasan aliran udara pada paru bersifat progresif, nonreversibel atau reversibel parsial.\n\nDampak sistemik PPOK: penurunan berat badan, osteoporosis, dan depresi.\n\nPPOK merupakan penyakit sistemik.\n\nMulai hari ini: berhenti merokok, pola hidup sehat, dan alat pelindung diri.\n\nApakah kamu sering berada di tempat berasap? Ceritakan di komentar, ya. Simpan dan bagikan video ini untuk keluarga.\n\nSumber: Kementerian Kesehatan RI\n\n#PPOK #PenyakitParu #AsapRokok #PolusiUdara #AsapDapur #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "PPOK berkembang perlahan selama bertahun-tahun. Gejalanya umumnya muncul pada usia 40 tahun ke atas.\n\nAsap rokok merupakan faktor utama penyebab PPOK, ada juga polusi dan asap dapur.\n\nYang paling sering kamu temui di lingkunganmu: asap rokok, polusi, atau asap dapur? Ceritakan di komentar 👇"
+}

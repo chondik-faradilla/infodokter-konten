@@ -19,6 +19,7 @@ Secrets yang dibaca dari environment (tidak pernah dicetak):
 Status posting dicatat di status.json di folder konten, supaya tidak ada posting ganda.
 """
 import json
+import re
 import os
 import sys
 import time
@@ -58,14 +59,40 @@ def public_url(path: pathlib.Path) -> str:
     return f"{CONFIG['public_base_url'].rstrip('/')}/{urllib.parse.quote(rel)}"
 
 
+SLOT_JAM = {"siang": (11, 30), "malam": (19, 0)}
+MUNDUR_HARI = 2  # konten bertanggal yang terlewat maks 2 hari ke belakang masih diposting
+
+
+def jadwal(folder: pathlib.Path):
+    """Waktu tayang folder <YYYY-MM-DD>-<slot> (WIB), atau None bila namanya bukan format itu."""
+    m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})-(siang|malam)", folder.name)
+    if not m:
+        return None
+    tgl = datetime.date.fromisoformat(m.group(1))
+    jam, menit = SLOT_JAM[m.group(2)]
+    return datetime.datetime(tgl.year, tgl.month, tgl.day, jam, menit, tzinfo=WIB)
+
+
 def pick_folder(slot: str) -> pathlib.Path | None:
-    today = datetime.datetime.now(WIB).strftime("%Y-%m-%d")
-    main = QUEUE / f"{today}-{slot}"
-    if main.is_dir() and not done(main):
+    now = datetime.datetime.now(WIB)
+    terjadwal = os.environ.get("EVENT_NAME") == "schedule"
+    main = QUEUE / f"{now:%Y-%m-%d}-{slot}"
+    # Jadwal GitHub bisa telat berjam-jam: run terjadwal hanya memakai folder hari ini
+    # bila jam tayangnya sudah lewat, supaya konten tidak naik lebih awal.
+    if main.is_dir() and (not terjadwal or jadwal(main) <= now):
+        if done(main):
+            print(f"{main.name} sudah terposting lebih awal. Tidak ada yang perlu diposting.")
+            return "SELESAI"
         return main
-    if main.is_dir() and done(main):
-        print(f"{main.name} sudah terposting lebih awal. Tidak ada yang perlu diposting.")
-        return "SELESAI"
+    # Konten bertanggal yang terlewat (run telat/tidak jalan), yang tertua dulu.
+    batas = now - datetime.timedelta(days=MUNDUR_HARI)
+    terlewat = sorted(
+        (p for p in QUEUE.iterdir() if p.is_dir() and jadwal(p) and batas <= jadwal(p) <= now and not done(p)),
+        key=jadwal,
+    )
+    if terlewat:
+        print(f"Konten {main.name} tidak ada atau belum jadwalnya, memakai konten terlewat {terlewat[0].name}")
+        return terlewat[0]
     spares = sorted(p for p in QUEUE.glob("cadangan-*") if p.is_dir() and not done(p))
     if spares:
         print(f"Konten {main.name} tidak ada, memakai cadangan {spares[0].name}")
@@ -137,8 +164,9 @@ def main():
     if forced and not folder.is_dir():
         print(f"Folder {forced} tidak ditemukan."); sys.exit(1)
     if not folder:
-        print("Antrean kosong: tidak ada konten untuk diposting.")
-        sys.exit(1)
+        # Bukan error: cukup peringatan, supaya tidak muncul email "Run failed".
+        print("::warning::Antrean kosong: tidak ada konten untuk diposting.")
+        return
 
     caption = (folder / "caption.txt").read_text(encoding="utf-8").strip()
     status = load_status(folder)

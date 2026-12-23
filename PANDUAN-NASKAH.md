@@ -32,6 +32,7 @@ Isi 8 scene dibawakan sebagai cerita satu tokoh ILUSTRASI (bukan pasien nyata, b
 Hook tanpa sapaan, tanpa "Tahukah kamu", tanpa definisi. Tidak menakut-nakuti, tanpa janji sembuh, tanpa diagnosis.
 Caption: kalimat pertama = adegan yang sama, tulis "ilustrasi" bila tokoh rekaan, tutup dengan ajakan kirim.
 Referensi viral (23 Des): dokter bicara ke kamera soal keluhan umum jauh di atas animasi brand (dr. Alip Hildan, nyeri pinggang 5,4x median); di akun brand Halodoc (1 jt followers, median 3,6 rb) yang paling naik adalah monolog batin ("Kayaknya masalahku sepele deh...", "Jangan buru-buru nyalahin diri sendiri kalau berat badan..."). Jadi: bila ada klip dokter member berizin, pakai sebagai narator; kalau tidak, scene 1 boleh berupa monolog batin tokoh ilustrasi dalam tanda kutip.
+Format kedua "Intro + Klip" (Chondik, 24 Des): 0-4 dtk intro kita (teks + VO, satu kalimat yang membingkai), transisi, potongan klip dokter maks 30 dtk dengan kredit tampil, transisi, lalu pelajaran + ajakan kirim. Bagian kita minimal 40% durasi. Klip hanya dari dokter member yang setuju, footage berlisensi, atau sumber berizin tertulis yang tercatat di `docs/izin-klip.md` repo siapnikah-media. Pasien tidak pernah tampil.
 Contoh lengkap pola dan per brand lain: `docs/STORYTELLING.md` di repo chondik-faradilla/siapnikah-media.
 
 ## 2. Struktur 8 scene (wajib)

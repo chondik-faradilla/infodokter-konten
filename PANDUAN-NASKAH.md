@@ -31,6 +31,7 @@ Isi 8 scene dibawakan sebagai cerita satu tokoh ILUSTRASI (bukan pasien nyata, b
 | 8 | Pelajaran 1 kalimat + ajakan KIRIM ke orang tertentu ("Kirim ke rekan kerja yang sering menahan pipis"). |
 Hook tanpa sapaan, tanpa "Tahukah kamu", tanpa definisi. Tidak menakut-nakuti, tanpa janji sembuh, tanpa diagnosis.
 Caption: kalimat pertama = adegan yang sama, tulis "ilustrasi" bila tokoh rekaan, tutup dengan ajakan kirim.
+Referensi viral (23 Des): dokter bicara ke kamera soal keluhan umum jauh di atas animasi brand (dr. Alip Hildan, nyeri pinggang 5,4x median); di akun brand Halodoc (1 jt followers, median 3,6 rb) yang paling naik adalah monolog batin ("Kayaknya masalahku sepele deh...", "Jangan buru-buru nyalahin diri sendiri kalau berat badan..."). Jadi: bila ada klip dokter member berizin, pakai sebagai narator; kalau tidak, scene 1 boleh berupa monolog batin tokoh ilustrasi dalam tanda kutip.
 Contoh lengkap pola dan per brand lain: `docs/STORYTELLING.md` di repo chondik-faradilla/siapnikah-media.
 
 ## 2. Struktur 8 scene (wajib)

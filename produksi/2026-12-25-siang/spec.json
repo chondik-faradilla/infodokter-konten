@@ -1,0 +1,320 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Enam sampai sepuluh dari seratus orang di Indonesia membawa gen thalassemia.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Enam sampai sepuluh",
+            "dari seratus orang",
+            "di Indonesia"
+          ],
+          "size": 68,
+          "y": 480,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "membawa *gen thalassemia*"
+          ],
+          "size": 92,
+          "y": 740,
+          "at": 0.8
+        },
+        {
+          "type": "icon",
+          "icon": "meter",
+          "size": 260,
+          "x": 540,
+          "y": 1100,
+          "at": 1.4,
+          "rot": 5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Thalassemia diturunkan oleh orang tua yang carrier kepada anaknya.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 280,
+          "x": 540,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Diturunkan oleh orang tua",
+            "yang carrier kepada anaknya"
+          ],
+          "size": 76,
+          "y": 880,
+          "at": 0.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Jika kedua orang tua carrier, anak berkemungkinan menderita thalassemia mayor.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Jika kedua orang tua carrier,",
+            "anak berkemungkinan",
+            "thalassemia mayor"
+          ],
+          "size": 72,
+          "y": 540,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Gejala khas: bentuk muka mongoloid, kulit kuning pucat, dan jika sering transfusi kulit menjadi kelabu karena penimbunan zat besi.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Gejala khas thalassemia"
+        }
+      ]
+    },
+    {
+      "vo": "Tiga jenis thalassemia: Mayor butuh transfusi, Minor mungkin anemia ringan, Intermedia di antaranya.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Tiga jenis thalassemia:"
+          ],
+          "size": 84,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Thalassemia Mayor\nbutuh transfusi",
+          "y": 690,
+          "h": 220,
+          "size": 48,
+          "at": 1.2,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Thalassemia Minor\nmungkin anemia ringan",
+          "y": 960,
+          "h": 220,
+          "size": 48,
+          "at": 3,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Thalassemia Intermedia\ndi antara Mayor\ndan Minor",
+          "y": 1230,
+          "h": 220,
+          "size": 48,
+          "at": 4.8,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Deteksi dini sebelum menikah dan saat hamil sangat penting.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-04-mencatat-clipboard",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Deteksi dini sebelum\nmenikah & saat hamil"
+        }
+      ]
+    },
+    {
+      "vo": "Lakukan skrining: hematologi lengkap, Hb elektroforesis, dan analisis DNA. Pasangan carrier konsultasikan ke dokter genetika.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Lakukan skrining:"
+          ],
+          "size": 88,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Hematologi lengkap\n(MCV, MCH, Hb)",
+          "y": 650,
+          "h": 190,
+          "size": 50,
+          "at": 1,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Hb Elektroforesis\njenis hemoglobin",
+          "y": 870,
+          "h": 190,
+          "size": 50,
+          "at": 2.6,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Analisis DNA\nmutasi gen alpha/beta",
+          "y": 1090,
+          "h": 190,
+          "size": 50,
+          "at": 4.2,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Pasangan carrier\nkonsultasikan ke\ndokter genetika",
+          "y": 1310,
+          "h": 190,
+          "size": 46,
+          "at": 5.8,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Kamu atau pasanganmu pernah cek gen thalassemia? Ceritakan di kolom komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kamu atau pasanganmu",
+            "pernah cek gen",
+            "thalassemia?"
+          ],
+          "size": 80,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Ceritakan di kolom",
+            "komentar"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WAJIB TAHU SEBELUM MENIKAH",
+    "lines": [
+      "6-10 dari 100",
+      "orang bawa gen",
+      "*thalassemia*"
+    ],
+    "pose": "dokter-11-bingung-bertanya",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "6-10%",
+      "carrier thalassemia"
+    ]
+  },
+  "caption": "6-10 dari 100 orang di Indonesia membawa gen thalassemia.\n\nThalassemia diturunkan oleh orang tua yang carrier kepada anaknya. Jika kedua orang tua carrier, anak berkemungkinan menderita thalassemia mayor yang butuh transfusi darah.\n\nGejala khas: bentuk wajah khas, kulit kuning pucat, jika sering transfusi kulit kelabu karena penimbunan zat besi.\n\nTiga jenis thalassemia:\n- Mayor: butuh transfusi\n- Minor: mungkin anemia ringan\n- Intermedia: di antara Mayor dan Minor\n\nDeteksi dini sangat penting sebelum menikah dan saat hamil:\n- Hematologi lengkap (MCV, MCH, Hb)\n- Hb Elektroforesis\n- Analisis DNA mutasi gen\n- Pasangan carrier konsultasikan ke dokter genetika\n\nKamu atau pasanganmu pernah cek gen thalassemia? Ceritakan di komentar.\n\nSumber: Direktorat Jenderal Kesehatan Lanjutan, Kementerian Kesehatan RI.\n\n#Thalassemia #CekGenThalassemia #DeteksiDini #SebelumMenikah #KesehatanReproduktif #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Pertanyaan jujur: kamu atau pasanganmu pernah cek gen thalassemia?\n\na) Pernah, hasilnya normal\nb) Pernah, saya/pasangan carrier\nc) Belum pernah / belum sempat\n\nJawab pakai huruf aja di komentar. Biar teman-teman di sini jadi tahu pentingnya skrining sebelum menikah.\n"
+}

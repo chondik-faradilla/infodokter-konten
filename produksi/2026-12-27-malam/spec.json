@@ -1,0 +1,249 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Glaukoma sering disebut pencuri penglihatan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Glaukoma sering",
+            "disebut *pencuri*",
+            "penglihatan"
+          ],
+          "size": 76,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "eye",
+          "size": 260,
+          "x": 540,
+          "y": 1000,
+          "at": 1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan, Kemenkes",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Penyakit ini ditandai dengan kerusakan saraf optik. Kerusakan yang sudah terjadi tidak dapat dipulihkan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kerusakan saraf optik",
+            "tidak dapat",
+            "dipulihkan"
+          ],
+          "size": 76,
+          "y": 620,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan, Kemenkes",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Pada tahap awal, glaukoma sering kali tidak menimbulkan gejala. Banyak penderita baru mengetahui dirinya mengalami glaukoma ketika penyakit sudah memasuki stadium lanjut.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pada tahap awal,",
+            "glaukoma sering kali",
+            "tidak menimbulkan gejala"
+          ],
+          "size": 72,
+          "y": 620,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan, Kemenkes",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Jangan tunggu gejala, ya.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-04-mencatat-clipboard",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jangan tunggu\ngejala, ya!"
+        }
+      ]
+    },
+    {
+      "vo": "Faktor risiko yang perlu diperhatikan antara lain usia, terutama pada kelompok usia di atas 40 tahun, riwayat keluarga dengan glaukoma, dan tekanan intraokular yang tinggi.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Faktor risiko",
+            "antara lain:"
+          ],
+          "size": 86,
+          "y": 430,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Usia di atas\n40 tahun",
+          "y": 690,
+          "h": 210,
+          "size": 46,
+          "at": 0.9,
+          "from": -1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Riwayat keluarga\ndengan glaukoma",
+          "y": 950,
+          "h": 210,
+          "size": 44,
+          "at": 2.6,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Tekanan intraokular\ntinggi",
+          "y": 1210,
+          "h": 210,
+          "size": 46,
+          "at": 4.2,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan, Kemenkes",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Deteksi dini dan pemeriksaan mata secara berkala sangat penting untuk menemukan glaukoma lebih awal.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-01-jempol-semangat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Periksakan mata\nsecara berkala"
+        }
+      ]
+    },
+    {
+      "vo": "Glaukoma yang tidak terdeteksi dapat menyebabkan kebutaan permanen. Kerusakan penglihatan yang telah terjadi akibat glaukoma tidak dapat dikembalikan seperti semula.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kebutaan permanen",
+            "dapat terjadi bila",
+            "glaukoma tidak terdeteksi"
+          ],
+          "size": 72,
+          "y": 620,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan, Kemenkes",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Kapan terakhir kamu periksa mata? Jawab di kolom komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kapan *terakhir* kamu",
+            "periksa mata?"
+          ],
+          "size": 86,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Jawab di kolom komentar"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA",
+    "lines": [
+      "Glaukoma",
+      "*pencuri*",
+      "penglihatan"
+    ],
+    "pose": "dokter-04-mencatat-clipboard",
+    "accent": [
+      31,
+      111,
+      209
+    ],
+    "badge": [
+      "Tidak",
+      "ada gejala awal"
+    ]
+  },
+  "caption": "Glaukoma sering disebut pencuri penglihatan. Penyakit ini ditandai dengan kerusakan saraf optik yang tidak dapat dipulihkan.\n\nPada tahap awal, glaukoma sering kali tidak menimbulkan gejala. Banyak penderita baru mengetahui dirinya mengalami glaukoma ketika penyakit sudah memasuki stadium lanjut.\n\nFaktor risiko yang perlu diperhatikan antara lain:\n• Usia, terutama pada kelompok usia di atas 40 tahun\n• Riwayat keluarga dengan glaukoma\n• Tekanan intraokular yang tinggi\n\nDeteksi dini dan pemeriksaan mata secara berkala sangat penting. Kerusakan penglihatan yang telah terjadi akibat glaukoma tidak dapat dikembalikan seperti semula.\n\nKapan terakhir kamu periksa mata? Jawab di komentar 👇 Tag keluarga yang perlu diingatkan.\n\nSumber: Direktorat Jenderal Kesehatan Lanjutan, Kemenkes RI.\n\n#Glaukoma #PeriksaMata #KesehatanMata #CegahKebutaan #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Glaukoma sering disebut pencuri penglihatan karena pada tahap awal sering kali tidak menimbulkan gejala.\n\nFaktor risiko antara lain usia di atas 40 tahun, riwayat keluarga, dan tekanan intraokular tinggi.\n\nKapan terakhir kamu periksa mata? Jawab di komentar, ya."
+}

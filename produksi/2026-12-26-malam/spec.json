@@ -1,0 +1,297 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Depresi adalah kelainan suasana hati yang memengaruhi pikiran, perasaan, dan perilaku seseorang.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Depresi adalah",
+            "kelainan suasana hati"
+          ],
+          "size": 74,
+          "y": 480,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "yang memengaruhi",
+            "pikiran, perasaan, dan perilaku"
+          ],
+          "size": 74,
+          "y": 780,
+          "at": 1.2
+        },
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 280,
+          "x": 540,
+          "y": 1050,
+          "at": 1.8
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Seseorang yang mengalami depresi mungkin merasa sedih, cemas, kehilangan minat aktivitas yang disukai, merasa tidak berharga, atau memiliki pemikiran negatif berulang.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Mungkin merasa sedih, cemas,",
+            "kehilangan minat aktivitas"
+          ],
+          "size": 70,
+          "y": 480,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Merasa tidak berharga,",
+            "pemikiran negatif berulang"
+          ],
+          "size": 70,
+          "y": 780,
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "vo": "Penyebab depresi belum diketahui pasti, tetapi dipercaya faktor biologis otak, keturunan, kejadian stres, dan kondisi medis tertentu dapat memainkan peran.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 260,
+          "x": 540,
+          "y": 580,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Faktor biologis otak,",
+            "keturunan, kejadian stres,",
+            "kondisi medis tertentu",
+            "dapat memainkan peran"
+          ],
+          "size": 62,
+          "y": 950,
+          "at": 0.6
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Coba perhatikan gejala yang muncul pada dirimu atau orang terdekat.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Perhatikan gejala\nyang muncul"
+        }
+      ]
+    },
+    {
+      "vo": "Gejala umum meliputi perasaan sedih berkelanjutan, kehilangan minat, penurunan energi, gangguan tidur dan nafsu makan, serta pemikiran tentang kematian.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Gejala umum depresi:"
+          ],
+          "size": 80,
+          "y": 380,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Perasaan sedih\nberkelanjutan",
+          "y": 650,
+          "h": 190,
+          "size": 48,
+          "at": 0.8,
+          "from": -1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Kehilangan minat,\npenurunan energi",
+          "y": 870,
+          "h": 190,
+          "size": 48,
+          "at": 2.2,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Gangguan tidur dan\nnafsu makan",
+          "y": 1090,
+          "h": 190,
+          "size": 48,
+          "at": 3.6,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Pemikiran tentang\nkematian atau bunuh diri",
+          "y": 1310,
+          "h": 190,
+          "size": 44,
+          "at": 5,
+          "from": 1
+        }
+      ]
+    },
+    {
+      "vo": "Diagnosis dilakukan oleh profesional medis melalui evaluasi psikologis dan pemeriksaan fisik jika diperlukan.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-15-konsultasi-online",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Diagnosis oleh\nprofesional medis"
+        }
+      ]
+    },
+    {
+      "vo": "Pengobatan mungkin mencakup terapi obat antidepresan yang diresepkan dokter, dan terapi psikologis seperti CBT dan terapi bicara.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pengobatan depresi:"
+          ],
+          "size": 80,
+          "y": 380,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Terapi obat antidepresan\ndiresepkan dokter",
+          "y": 650,
+          "h": 190,
+          "size": 46,
+          "at": 0.8,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Terapi psikologis:\nCBT dan terapi bicara",
+          "y": 900,
+          "h": 190,
+          "size": 46,
+          "at": 2.2,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Konsultasikan ke dokter atau psikiater untuk evaluasi. Kelola stres, bangun dukungan sosial, dan jaga kesehatan fisik dan mental.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Konsultasikan ke dokter",
+            "atau psikiater"
+          ],
+          "size": 80,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Kelola stres, bangun dukungan,",
+            "jaga kesehatan fisik dan mental"
+          ],
+          "size": 64,
+          "y": 780,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "KESEHATAN MENTAL",
+    "lines": [
+      "Depresi adalah",
+      "*kelainan*",
+      "suasana hati"
+    ],
+    "pose": "dokter-11-bingung-bertanya",
+    "accent": [
+      31,
+      111,
+      209
+    ],
+    "badge": [
+      "Depresi",
+      "Edukasi Depresi"
+    ]
+  },
+  "caption": "Depresi adalah kelainan suasana hati yang memengaruhi pikiran, perasaan, dan perilaku seseorang. Seseorang yang mengalami depresi mungkin merasa sedih, cemas, kehilangan minat aktivitas yang disukai, merasa tidak berharga, atau memiliki pemikiran negatif berulang 😟\n\nPenyebab depresi belum diketahui pasti, tetapi dipercaya faktor biologis otak, keturunan, kejadian stres, dan kondisi medis tertentu dapat memainkan peran.\n\nGejala umum:\n✅ Perasaan sedih berkelanjutan\n✅ Kehilangan minat, penurunan energi\n✅ Gangguan tidur dan nafsu makan\n✅ Pemikiran tentang kematian atau bunuh diri\n\nPengobatan mungkin mencakup:\n✅ Terapi obat antidepresan yang diresepkan dokter\n✅ Terapi psikologis (CBT, terapi bicara)\n\nKonsultasikan ke dokter atau psikiater untuk evaluasi. Kelola stres, bangun dukungan sosial, dan jaga kesehatan fisik dan mental secara umum.\n\nSumber: Kementerian Kesehatan RI (ayosehat.kemkes.go.id).\n\n#Depresi #KesehatanMental #PengobatanDepresi #KonsultasiDokter #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Pernahkah Anda atau orang dekat mengalami gejala seperti sedih berkelanjutan, kehilangan minat aktivitas, atau gangguan tidur? 🤔\n\nKapan terakhir Anda membicarakan perasaan dengan orang yang dipercaya? Ceritakan di komentar 👇"
+}

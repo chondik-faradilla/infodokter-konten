@@ -1,0 +1,302 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "HIV menargetkan dan menyerang sistem kekebalan tubuh, yang membuat tubuh sulit melawan infeksi.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "HIV menyerang",
+            "*sistem_kekebalan_tubuh*"
+          ],
+          "size": 80,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tubuh sulit",
+            "melawan infeksi"
+          ],
+          "size": 80,
+          "y": 900,
+          "at": 1.2
+        },
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 260,
+          "x": 540,
+          "y": 1260,
+          "at": 1.6
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, AyoSehat",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Meski belum ada obat yang dapat menyembuhkan, pengobatan dapat memperlambat perkembangan penyakit.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Belum ada obat",
+            "yang dapat *menyembuhkan*"
+          ],
+          "size": 78,
+          "y": 550,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Namun pengobatan dapat",
+            "*memperlambat*",
+            "perkembangan penyakit"
+          ],
+          "size": 78,
+          "y": 950,
+          "at": 2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, AyoSehat",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "Virus HIV menyebar melalui hubungan seksual tanpa pelindung, jarum suntik bersama, atau dari ibu ke anak.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 300,
+          "x": 540,
+          "y": 500,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Cara penularan:",
+            "*hubungan_seksual*,",
+            "*jarum_suntik*,",
+            "dari ibu ke anak"
+          ],
+          "size": 80,
+          "y": 900,
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Diagnosis dini dan pengobatan tepat dapat membantu hidup sehat.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Diagnosis dini dan\npengobatan tepat\nbisa membantu!"
+        }
+      ]
+    },
+    {
+      "vo": "Langkah deteksi yang umum dilakukan:",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Langkah deteksi",
+            "*umum_dilakukan:*"
+          ],
+          "size": 80,
+          "y": 420,
+          "at": 0.05
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Konsultasi dan\npemeriksaan awal",
+          "y": 690,
+          "h": 220,
+          "at": 0.23,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Tes antibodi",
+          "y": 960,
+          "h": 220,
+          "at": 1.02,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Tes konfirmasi",
+          "y": 1230,
+          "h": 220,
+          "at": 1.8,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, AyoSehat",
+          "at": 0.23
+        }
+      ]
+    },
+    {
+      "vo": "Jangan takut periksa.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-13-masker-jempol",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jangan takut\nuntuk periksa, ya!"
+        }
+      ]
+    },
+    {
+      "vo": "Pencegahan meliputi praktik seks aman, hindari berbagi jarum suntik, dan tes HIV rutin jika Anda berisiko.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "*Pencegahan*"
+          ],
+          "size": 84,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Praktik\nseks aman",
+          "y": 650,
+          "h": 190,
+          "size": 50,
+          "at": 1.6,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "drop",
+          "text": "Hindari berbagi\njarum suntik",
+          "y": 870,
+          "h": 190,
+          "size": 50,
+          "at": 2.6,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Tes HIV rutin\njika berisiko",
+          "y": 1090,
+          "h": 190,
+          "size": 50,
+          "at": 4.4,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI, AyoSehat",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Jika Anda merasa terpapar atau memiliki gejala, segera bicarakan dengan dokter. Bagikan info ini.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Merasa terpapar atau",
+            "memiliki *gejala?*",
+            "Segera bicara dokter"
+          ],
+          "size": 75,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan info ini"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "TENTANG HIV",
+    "lines": [
+      "Realita pahit,",
+      "*cara_cegahnya*"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "HIV",
+      "Info Kesehatan"
+    ]
+  },
+  "caption": "HIV (Human Immunodeficiency Virus) adalah virus yang menyerang sistem kekebalan tubuh manusia. Meski belum ada obat yang dapat menyembuhkan, pengobatan dapat membantu memperlambat perkembangan penyakit.\n\nCara penularan HIV:\n✅ Hubungan seksual tanpa pelindung\n✅ Penggunaan bersama jarum suntik\n✅ Dari ibu ke anak\n\nLangkah pencegahan:\n1️⃣ Praktik seks aman\n2️⃣ Hindari berbagi jarum suntik\n3️⃣ Tes HIV rutin jika berisiko\n\nPenting untuk diingat bahwa diagnosis dini dan pengobatan yang tepat dapat membantu menjalani kehidupan yang panjang dan sehat. Jika Anda merasa terpapar atau memiliki gejala, segera bicarakan dengan dokter.\n\nSimpan video ini dan bagikan untuk meningkatkan kesadaran bersama.\n\nSumber: Kemenkes RI, AyoSehat.\n\n#HIV #EdukasiHIV #PencegahanHIV #DeteksiDini #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Pernah kepikiran nggak, kenapa diagnosis dini HIV itu penting?\n\nMenurut Kemenkes, diagnosis dini dan pengobatan yang tepat dapat membantu menjalani kehidupan yang panjang dan sehat.\n\nDi sini ada yang pernah tes HIV? Share pengalamanmu yuk, atau apa yang bikin kamu ragu buat tes? 👇"
+}

@@ -1,0 +1,189 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Kanker paru-paru adalah jenis kanker yang dimulai di paru-paru.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kanker paru-paru",
+            "dimulai di paru-paru"
+          ],
+          "size": 72,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Kanker paru-paru adalah penyebab utama kematian akibat kanker di seluruh dunia.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penyebab utama kematian",
+            "akibat kanker di dunia"
+          ],
+          "size": 72,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Orang yang merokok memiliki risiko terbesar terkena kanker paru-paru.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Perokok memiliki",
+            "risiko terbesar"
+          ],
+          "size": 72,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Kanker paru-paru biasanya tidak menimbulkan tanda dan gejala pada tahap awal.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Gejala awal\nsering tidak ada"
+        }
+      ]
+    },
+    {
+      "vo": "Tanda dan gejala kanker paru-paru mungkin termasuk batuk baru yang tidak kunjung sembuh, batuk darah, sesak napas, dan nyeri dada.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Gejala lanjut:",
+            "batuk darah, sesak,",
+            "nyeri dada"
+          ],
+          "size": 64,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Berhenti merokok dapat secara signifikan mengurangi peluang terkena kanker paru-paru.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-13-masker-jempol",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Berhenti merokok\nmenurunkan risiko"
+        }
+      ]
+    },
+    {
+      "vo": "Faktor risiko lain meliputi paparan asap rokok, gas radon, dan karsinogen di tempat kerja.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Faktor risiko lain:",
+            "asap rokok, radon,",
+            "karsinogen"
+          ],
+          "size": 64,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Bagikan informasi ini agar lebih banyak orang tahu.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Simpan dan bagikan",
+            "video ini, ya"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA",
+    "lines": [
+      "Kanker paru-paru",
+      "faktor risiko"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "merokok",
+      "risiko terbesar"
+    ]
+  },
+  "caption": "Kanker paru-paru adalah jenis kanker yang dimulai di paru-paru dan merupakan penyebab utama kematian akibat kanker di seluruh dunia. Orang yang merokok memiliki risiko terbesar, meski bisa terjadi pada yang tidak merokok.\n\nGejala sering muncul saat penyakit sudah lanjut, seperti batuk baru yang tidak kunjung sembuh, batuk darah, sesak napas, dan nyeri dada.\n\nBerhenti merokok dapat secara signifikan mengurangi peluang terkena kanker paru-paru.\n\nSumber: Keslan Kemkes RI\n\n#KankerParu #Infodokter #Kesehatan",
+  "threads": "Kanker paru-paru adalah penyebab utama kematian akibat kanker di seluruh dunia. Orang yang merokok memiliki risiko terbesar. Sudahkah Anda tahu faktor risikonya? #KankerParu #Infodokter"
+}

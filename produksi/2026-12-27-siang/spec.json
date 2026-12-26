@@ -1,0 +1,326 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Bunda, tahu kalau hepatitis B di Indonesia sebagian besar ditularkan dari ibu ke anak?",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Hepatitis B di Indonesia",
+            "sebagian besar ditularkan",
+            "dari *ibu_ke_anak*"
+          ],
+          "size": 72,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 260,
+          "x": 540,
+          "y": 1000,
+          "at": 1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Penularan dari ibu yang terinfeksi ke anak memungkinkan bayi terkena hepatitis B kronis. Di Indonesia, sekitar delapan belas juta orang menderita hepatitis B.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Di Indonesia, sekitar",
+            "delapan belas juta orang",
+            "menderita hepatitis B"
+          ],
+          "size": 76,
+          "y": 620,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Penularan ibu ke anak",
+            "memungkinkan bayi",
+            "terkena hepatitis B kronis"
+          ],
+          "size": 66,
+          "y": 1050,
+          "at": 1.3
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Transmisi vertikal dari orang tua ke anak berkontribusi sekitar lima puluh persen beban penyakit hepatitis B di seluruh dunia.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 240,
+          "x": 540,
+          "y": 680,
+          "at": 0.1
+        },
+        {
+          "type": "number",
+          "value": 90,
+          "suffix": "%+",
+          "size": 270,
+          "y": 900,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 0.1,
+          "dots": false
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Risiko hepatitis B",
+            "kronis pada bayi",
+            "terinfeksi"
+          ],
+          "size": 74,
+          "y": 1250,
+          "at": 2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Bunda, ada cara mencegah hepatitis B pada bayi.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jika terdiagnosis\nhepatitis B,\nobat antivirus ada"
+        }
+      ]
+    },
+    {
+      "vo": "Tiga hal: segera tes hepatitis ke fasilitas kesehatan, vaksinasi bayi baru lahir, dan notifikasi pasangan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Tiga hal untuk",
+            "Bunda"
+          ],
+          "size": 92,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Tes hepatitis B\nke fasilitas kesehatan",
+          "y": 690,
+          "h": 220,
+          "size": 46,
+          "at": 0.8,
+          "from": -1,
+          "accent": [
+            22,
+            179,
+            163
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Vaksinasi hepatitis B\npada bayi baru lahir",
+          "y": 960,
+          "h": 220,
+          "size": 44,
+          "at": 2.6,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Notifikasi pasangan\nsebelum mempunyai anak",
+          "y": 1230,
+          "h": 220,
+          "size": 44,
+          "at": 4.2,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Jika Bunda terdiagnosis hepatitis B, obat antivirus diberikan di sebagian fasilitas.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-13-masker-jempol",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jika terdiagnosis\nhepatitis B,\nobat antivirus ada"
+        }
+      ]
+    },
+    {
+      "vo": "Tes hepatitis ke fasilitas kesehatan, vaksinasi hepatitis B pada bayi baru lahir, dan notifikasi pasangan sebelum mempunyai anak.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Mulai sekarang:",
+            "Bunda"
+          ],
+          "size": 92,
+          "y": 430,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Tes hepatitis ke\nfasilitas kesehatan",
+          "y": 690,
+          "h": 220,
+          "size": 46,
+          "at": 0.9,
+          "from": -1,
+          "accent": [
+            22,
+            179,
+            163
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Vaksinasi bayi\nbaru lahir",
+          "y": 960,
+          "h": 220,
+          "size": 48,
+          "at": 2.8,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Notifikasi pasangan\nsebelum mempunyai anak",
+          "y": 1230,
+          "h": 220,
+          "size": 44,
+          "at": 4.6,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Bagikan video ini ke ibu hamil yang kamu sayang.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kirim ke ibu hamil",
+            "yang kamu sayang"
+          ],
+          "size": 86,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Simpan dan bagikan",
+            "video ini, ya"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA",
+    "lines": [
+      "Hepatitis B",
+      "dari ibu ke anak"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "90%+",
+      "risiko kronis bayi"
+    ]
+  },
+  "caption": "Hepatitis B di Indonesia sebagian besar ditularkan dari ibu ke anak. Bayi yang terinfeksi virus hepatitis B memiliki risiko lebih dari 90 persen sampai 95 persen berkembang menjadi hepatitis B kronis.\n\nIbu hamil diimbau segera tes hepatitis B ke fasilitas kesehatan untuk mencegah penularan ke anak. Jika terdiagnosis hepatitis B, obat antivirus diberikan di sebagian fasilitas.\n\nLangkah pencegahan:\n✅ Tes hepatitis B ke fasilitas kesehatan\n✅ Vaksinasi hepatitis B pada bayi baru lahir\n✅ Notifikasi pasangan sebelum mempunyai anak\n\nBagikan video ini ke ibu hamil yang perlu tahu ini.\n\nSumber: Kementerian Kesehatan RI\n\n#HepatitisB #IbuHamil #CegahHepatitisB #KesehatanIbuDanAnak #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Bunda, kalau bayi Bunda terinfeksi virus hepatitis B, risikonya berkembang menjadi hepatitis B kronis lebih dari 90 persen sampai 95 persen.\n\nIbu hamil diimbau segera tes hepatitis B ke fasilitas kesehatan sebagai salah satu upaya pencegahan penularan ke anak.\n\nKamu, sudah pernah tes hepatitis B? Ceritakan di komentar, ya."
+}

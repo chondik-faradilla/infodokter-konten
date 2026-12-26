@@ -1,0 +1,270 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Terjebak dalam rasa takut mengenal klaustrofobia.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Terjebak dalam rasa takut",
+            "mengenal klaustrofobia"
+          ],
+          "size": 72,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Klaustrofobia adalah ketakutan berlebihan terhadap ruang sempit atau tempat tertutup.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Klaustrofobia: ketakutan",
+            "terhadap ruang sempit"
+          ],
+          "size": 72,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Klaustrofobia termasuk fobia spesifik yaitu gangguan kecemasan yang ditandai dengan rasa takut berlebihan terhadap situasi tertentu.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Fobia spesifik:",
+            "ketakutan berlebihan"
+          ],
+          "size": 72,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Ketakutan tersebut dapat muncul ketika berada di dalam lift, ruangan kecil, hingga saat menjalani pemeriksaan MRI.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Lift, ruangan kecil,\nhingga MRI"
+        }
+      ]
+    },
+    {
+      "vo": "Pemicu klaustrofobia dapat berbeda pada setiap orang dan beberapa situasi yang dapat memicunya antara lain berada di dalam lift dan berada di terowongan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pemicu antara lain:"
+          ],
+          "size": 64,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Lift",
+          "y": 780,
+          "h": 210,
+          "size": 50,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Terowongan",
+          "y": 1030,
+          "h": 210,
+          "size": 50,
+          "from": 1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Ruangan tertutup",
+          "y": 1280,
+          "h": 210,
+          "size": 50,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Penyebab pasti klaustrofobia belum diketahui sepenuhnya dan kondisi ini diduga berkaitan dengan berbagai faktor.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Penyebab pasti\nbelum diketahui"
+        }
+      ]
+    },
+    {
+      "vo": "Penanganan dapat meliputi terapi paparan, terapi perilaku kognitif, dan pada kondisi tertentu pemberian obat-obatan oleh dokter.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penanganan:",
+            "terapi dan obat"
+          ],
+          "size": 72,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Terapi paparan",
+          "y": 780,
+          "h": 210,
+          "size": 50,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Terapi perilaku kognitif",
+          "y": 1030,
+          "h": 210,
+          "size": 50,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Obat oleh dokter",
+          "y": 1280,
+          "h": 210,
+          "size": 50,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Keslan Kemkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Jangan ragu untuk mencari bantuan tenaga profesional apabila rasa takut terhadap ruang tertutup mulai mengganggu kehidupan sehari-hari.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Simpan dan bagikan",
+            "video ini, ya"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA",
+    "lines": [
+      "Klaustrofobia",
+      "faktor risiko"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "klaustrofobia",
+      "ketakutan ruang sempit"
+    ]
+  },
+  "caption": "Klaustrofobia adalah ketakutan berlebihan terhadap ruang sempit atau tempat tertutup. Kondisi ini termasuk fobia spesifik yaitu gangguan kecemasan yang ditandai dengan rasa takut berlebihan terhadap situasi tertentu.\n\nPemicu klaustrofobia dapat berbeda pada setiap orang dan beberapa situasi yang dapat memicunya antara lain berada di dalam lift, berada di terowongan, dan berada di ruangan tertutup.\n\nPenyebab pasti klaustrofobia belum diketahui sepenuhnya dan kondisi ini diduga berkaitan dengan berbagai faktor.\n\nPenanganan dapat meliputi terapi paparan, terapi perilaku kognitif, dan pada kondisi tertentu pemberian obat-obatan oleh dokter.\n\nSumber: Keslan Kemkes RI\n\n#Klaustrofobia #Infodokter #Kesehatan",
+  "threads": "Klaustrofobia adalah ketakutan berlebihan terhadap ruang sempit atau tempat tertutup. Apakah Anda pernah merasa tidak nyaman di lift atau ruangan tertutup? Ceritakan di kolom komentar."
+}

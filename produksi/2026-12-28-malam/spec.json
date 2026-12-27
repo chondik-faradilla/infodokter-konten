@@ -1,0 +1,318 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Nyeri punggung bawah adalah keluhan umum yang dialami banyak orang. Kondisi ini dapat terjadi karena berbagai faktor.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Nyeri punggung bawah",
+            "adalah keluhan umum"
+          ],
+          "size": 80,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "walk",
+          "size": 220,
+          "x": 540,
+          "y": 1250,
+          "at": 0.6
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "vo": "Postur tubuh yang buruk, cedera, atau kondisi medis tertentu dapat menyebabkan nyeri punggung bawah.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Postur tubuh yang buruk",
+            "dapat menyebabkan nyeri punggung"
+          ],
+          "size": 78,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Cedera dan kondisi medis",
+            "juga menyebabkan nyeri punggung"
+          ],
+          "size": 70,
+          "y": 820,
+          "at": 1.8,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "Beberapa penyebab adalah postur tubuh yang buruk, cedera, serta kondisi medis seperti infeksi atau penyakit ginjal.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 260,
+          "x": 540,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Penyebabnya postur tubuh",
+            "yang buruk, cedera, atau",
+            "kondisi medis tertentu"
+          ],
+          "size": 70,
+          "y": 1000,
+          "at": 0.6
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "Postur buruk dapat menegangkan otot punggung.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-04-mencatat-clipboard",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Postur buruk dapat\nmenegangkan otot punggung"
+        }
+      ]
+    },
+    {
+      "vo": "Tiga penyebab lainnya: hernia diskus, penyakit degeneratif seperti osteoartritis, dan kondisi medis.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penyebab lainnya:"
+          ],
+          "size": 80,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "scale",
+          "text": "Hernia diskus",
+          "y": 690,
+          "h": 210,
+          "size": 48,
+          "at": 0.9,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Penyakit\ndegeneratif",
+          "y": 950,
+          "h": 210,
+          "size": 48,
+          "at": 2.4,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Kondisi medis",
+          "y": 1210,
+          "h": 210,
+          "size": 48,
+          "at": 3.9,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "Konsultasikan ke dokter jika nyeri memburuk.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-15-konsultasi-online",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Konsultasikan ke\ndokter"
+        }
+      ]
+    },
+    {
+      "vo": "Cara mengatasi: beri waktu punggung untuk pulih, terapi fisik, edukasi postur, dan kompres hangat atau dingin.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Cara mengatasi:"
+          ],
+          "size": 86,
+          "y": 420,
+          "at": 0.08
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Beri waktu pulih\njangan terlalu lama",
+          "y": 650,
+          "h": 190,
+          "size": 44,
+          "at": 0.51,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "Terapi fisik",
+          "y": 870,
+          "h": 190,
+          "size": 48,
+          "at": 1.52,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Edukasi postur",
+          "y": 1090,
+          "h": 190,
+          "size": 48,
+          "at": 2.54,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "drop",
+          "text": "Kompres hangat\natau dingin",
+          "y": 1310,
+          "h": 190,
+          "size": 48,
+          "at": 3.72,
+          "from": 1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Direktorat Jenderal Kesehatan Lanjutan",
+          "at": 5.5
+        }
+      ]
+    },
+    {
+      "vo": "Bagikan ke rekan kerja yang sering duduk lama, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan ke rekan kerja"
+          ],
+          "size": 80,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "yang sering duduk lama"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "PUNGGUNG BAWAH",
+    "lines": [
+      "Penyebab",
+      "*umum*"
+    ],
+    "pose": "dokter-12-baca-rontgen",
+    "accent": [
+      31,
+      111,
+      209
+    ]
+  },
+  "caption": "Nyeri punggung bawah adalah keluhan umum yang dialami banyak orang 😟 Kondisi ini dapat terjadi karena berbagai faktor, termasuk postur tubuh yang buruk, cedera, atau kondisi medis tertentu.\n\nPenyebabnya meliputi postur tubuh yang buruk, cedera, hernia diskus, penyakit degeneratif seperti osteoartritis, serta kondisi medis seperti infeksi atau penyakit ginjal.\n\nCara mengatasi:\n✅ Beri waktu pulih\njangan terlalu lama\n✅ Terapi fisik\n✅ Edukasi postur\n✅ Kompres hangat\natau dingin\n\nJika nyeri berlanjut atau memburuk, penting untuk berkonsultasi dengan profesional medis.\n\nBagikan ke rekan kerja yang sering duduk lama 👇\n\nSumber: Direktorat Jenderal Kesehatan Lanjutan\n\n#NyeriPunggung #PunggungBawah #PosturTubuh #KesehatanTulang #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Kamu pilih mana? Nyeri punggung bawah setelah duduk lama? 🙋\n\na) Sering\nb) Kadang-kadang\nc) Jarang\n\nJawab pakai huruf di komentar. Bagikan ke rekan kerja yang sering duduk lama 👇\n"
+}

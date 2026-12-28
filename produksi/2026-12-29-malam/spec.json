@@ -1,0 +1,195 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Mudah lelah berkepanjangan, nyeri sendi, atau ruam pada kulit. Pernah kamu alami gejala seperti itu?",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Mudah lelah berkepanjangan,",
+            "nyeri sendi, atau ruam pada kulit.",
+            "Pernah kamu alami gejala",
+            "seperti itu?"
+          ],
+          "size": 74,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Penyakit autoimun terjadi ketika sistem kekebalan tubuh menyerang sel, jaringan, atau organ yang sehat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penyakit autoimun terjadi",
+            "ketika sistem kekebalan tubuh",
+            "menyerang sel, jaringan,",
+            "atau organ yang sehat."
+          ],
+          "size": 72,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Penyebab pasti belum diketahui, diduga berkaitan dengan faktor genetik dan lingkungan, antara lain infeksi tertentu, paparan bahan kimia, kebiasaan merokok, dan obesitas.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penyebab pasti belum diketahui,",
+            "diduga berkaitan dengan faktor",
+            "genetik dan lingkungan, antara",
+            "lain infeksi tertentu, paparan",
+            "bahan kimia, kebiasaan merokok,",
+            "dan obesitas."
+          ],
+          "size": 56,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Bukanlah penyakit menular.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-02-tangan-bersedekap",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Bukanlah\npenyakit menular"
+        }
+      ]
+    },
+    {
+      "vo": "Tidak ada satu pemeriksaan yang dapat digunakan untuk mendiagnosis seluruh jenis.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Tidak ada satu pemeriksaan yang",
+            "dapat digunakan untuk mendiagnosis",
+            "seluruh jenis."
+          ],
+          "size": 74,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Keluhan yang berlangsung lama perlu pemeriksaan medis.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-13-masker-jempol",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Keluhan yang\nberlangsung lama\nperlu pemeriksaan\nmedis."
+        }
+      ]
+    },
+    {
+      "vo": "Penanganan yang tepat dapat membantu mengendalikan aktivitas penyakit, jangan hentikan obat tanpa konsultasi dokter.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penanganan yang tepat dapat",
+            "membantu mengendalikan",
+            "aktivitas penyakit, jangan",
+            "hentikan obat tanpa",
+            "konsultasi dokter."
+          ],
+          "size": 70,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kementerian Kesehatan RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Periksa ke tenaga medis bila keluhan berlangsung lama, bagikan ke orang yang perlu tahu.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Periksa ke tenaga medis",
+            "bila keluhan berlangsung lama,",
+            "bagikan ke orang yang",
+            "perlu tahu."
+          ],
+          "size": 70,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "KENALI AUTOIMUN",
+    "lines": [
+      "Sistem imun",
+      "menyerang",
+      "jaringan"
+    ],
+    "pose": "dokter-04-mencatat-clipboard",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "80 jenis",
+      "dikenal"
+    ]
+  },
+  "caption": "Mudah lelah berkepanjangan, nyeri sendi, atau ruam pada kulit. Pernah kamu alami gejala seperti itu? 😟\n\nPenyakit autoimun terjadi ketika sistem kekebalan tubuh menyerang sel, jaringan, atau organ yang sehat.\n\nPenyebab pasti belum diketahui, diduga berkaitan dengan faktor genetik dan lingkungan, antara lain infeksi tertentu, paparan bahan kimia, kebiasaan merokok, dan obesitas.\n\n• Bukanlah penyakit menular.\n• Tidak ada satu pemeriksaan yang dapat digunakan untuk mendiagnosis seluruh jenis.\n• Penanganan yang tepat dapat membantu mengendalikan aktivitas penyakit, jangan hentikan obat tanpa konsultasi dokter.\n\nPeriksa ke tenaga medis bila keluhan berlangsung lama, bagikan ke orang yang perlu tahu 👇\n\nSumber: Kementerian Kesehatan RI\n\n#Autoimun #SistemKekebalan #Kesehatan #InfoKesehatan #EdukasiKesehatan #Kemenkes #infodokter #inidokterku",
+  "threads": "Mudah lelah berkepanjangan, nyeri sendi, atau ruam pada kulit. Pernah kamu alami gejala seperti itu?\n\nPenyakit autoimun terjadi ketika sistem kekebalan tubuh menyerang sel, jaringan, atau organ yang sehat. Penyebab pasti belum diketahui, diduga berkaitan dengan faktor genetik dan lingkungan, antara lain infeksi tertentu, paparan bahan kimia, kebiasaan merokok, dan obesitas.\n\nTerdapat lebih dari delapan puluh jenis penyakit autoimun yang telah dikenal. Tidak ada satu pemeriksaan yang dapat digunakan untuk mendiagnosis seluruh jenis.\n\nJangan hentikan obat tanpa konsultasi dokter.\n\nPeriksa ke tenaga medis bila keluhan berlangsung lama. Ceritakan di kolom komentar 👇"
+}

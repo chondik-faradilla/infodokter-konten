@@ -1,0 +1,351 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Pernah merasa cemas terus-menerus, tapi tidak tahu kenapa? Malamnya pun sulit tidur.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pernah merasa *cemas*",
+            "terus-menerus?"
+          ],
+          "size": 84,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tapi tidak tahu kenapa"
+          ],
+          "size": 56,
+          "y": 760,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "at": 1.6
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Malamnya pun *sulit_tidur*"
+          ],
+          "size": 70,
+          "y": 920,
+          "at": 2.8
+        },
+        {
+          "type": "icon",
+          "icon": "meter",
+          "size": 220,
+          "x": 540,
+          "y": 1260,
+          "at": 3.4
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ayo Sehat Kemenkes",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Itu bisa jadi gangguan kecemasan umum, atau GAD. Kecemasan berlebihan, berlarut-larut, dan sulit dikendalikan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Itu bisa jadi *GAD*"
+          ],
+          "size": 92,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Gangguan Kecemasan Umum"
+          ],
+          "size": 56,
+          "y": 760,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "at": 0.6
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Kecemasan berlebihan,",
+            "berlarut-larut, dan",
+            "*sulit_dikendalikan*"
+          ],
+          "size": 76,
+          "y": 920,
+          "at": 2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ayo Sehat Kemenkes",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Penyebabnya tidak dapat disebutkan dengan pasti. Biasanya melibatkan kombinasi faktor genetik, lingkungan, dan psikososial.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 240,
+          "x": 540,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Penyebabnya tidak dapat",
+            "disebutkan dengan *pasti*"
+          ],
+          "size": 78,
+          "y": 920,
+          "at": 0.5
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Biasanya melibatkan kombinasi",
+            "faktor genetik, lingkungan,",
+            "dan psikososial"
+          ],
+          "size": 56,
+          "y": 1180,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "at": 2.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ayo Sehat Kemenkes",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Coba cek: apakah kecemasanmu sudah mengganggu keseharian?",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Apakah kecemasanmu\nmengganggu keseharian?"
+        }
+      ]
+    },
+    {
+      "vo": "Dua hal yang perlu diketahui. Pertama, kecemasan berlebih dapat mengganggu fungsi sehari-hari dan kualitas hidup. Kedua, faktor risiko antara lain keturunan dan ketidakseimbangan kimia otak.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Dua hal yang perlu",
+            "*diketahui*"
+          ],
+          "size": 84,
+          "y": 470,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Kecemasan berlebih\ndapat mengganggu fungsi\nsehari-hari",
+          "y": 780,
+          "h": 210,
+          "size": 44,
+          "at": 1.6,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Faktor risiko antara\nlain keturunan dan\nketidakseimbangan kimia\notak",
+          "y": 1030,
+          "h": 210,
+          "size": 44,
+          "at": 3.6,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ayo Sehat Kemenkes",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Kabar baiknya, ada langkah yang bisa dilakukan.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-01-jempol-semangat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Kabar baiknya,\nada langkahnya"
+        }
+      ]
+    },
+    {
+      "vo": "Kelola stres dengan teknik relaksasi, meditasi, atau olahraga. Jaga pola makan seimbang dan tidur cukup. Bila gejala berat, konsultasikan ke profesional kesehatan mental.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Mulai *hari_ini:*"
+          ],
+          "size": 92,
+          "y": 430,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "Kelola stres dengan\nteknik relaksasi,\nmeditasi, atau olahraga",
+          "y": 690,
+          "h": 210,
+          "size": 44,
+          "at": 0.9,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Jaga pola makan\nseimbang dan\ntidur cukup",
+          "y": 950,
+          "h": 210,
+          "size": 44,
+          "at": 3,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Bila gejala berat,\nkonsultasikan ke\nprofesional kesehatan mental",
+          "y": 1210,
+          "h": 210,
+          "size": 44,
+          "at": 5,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ayo Sehat Kemenkes",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Jangan biarkan kecemasan mengatur hidupmu. Bagikan ke teman yang sering gelisah, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Jangan biarkan",
+            "*kecemasan* mengatur",
+            "hidupmu"
+          ],
+          "size": 80,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan ke teman yang",
+            "sering gelisah"
+          ],
+          "size": 58,
+          "y": 800,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "CEGAH & KENALI",
+    "lines": [
+      "Kecemasan yang",
+      "*sulit_dikendalikan*"
+    ],
+    "pose": "dokter-04-mencatat-clipboard",
+    "accent": [
+      31,
+      111,
+      209
+    ],
+    "badge": [
+      "GAD"
+    ]
+  },
+  "caption": "Pernah merasa cemas terus-menerus tapi tidak tahu kenapa? Malamnya pun sulit tidur 😟\n\nItu bisa jadi gangguan kecemasan umum, atau GAD. Gangguan Kecemasan Umum (GAD) adalah kondisi mental di mana seseorang mengalami kecemasan yang berlebihan, berlarut-larut, dan sulit dikendalikan.\n\nPenyebabnya tidak dapat disebutkan dengan pasti. Biasanya melibatkan kombinasi faktor genetik, lingkungan, dan psikososial. Faktor risiko antara lain:\n🧬 Keturunan\n🧠 Ketidakseimbangan kimia otak\n⚡ Stres dan trauma\n🤰 Perubahan hormon\n🏥 Kondisi medis tertentu\n\nKecemasan berlebih dapat mengganggu fungsi sehari-hari dan kualitas hidup. Gejalanya bisa berupa gelisah persisten, ketegangan otot, sulit konsentrasi, sulit tidur, kelelahan berlebih, hingga gangguan pencernaan.\n\nMulai hari ini:\n✅ Kelola stres dengan teknik relaksasi, meditasi, atau olahraga\n✅ Jaga pola makan seimbang dan tidur cukup\n✅ Bila gejala berat, konsultasikan ke profesional kesehatan mental\n\nJangan biarkan kecemasan mengatur hidupmu. Bagikan ke teman yang sering gelisah 👇\n\nSumber: Ayo Sehat Kementerian Kesehatan RI.\n\n#GangguanKecemasan #GAD #KesehatanMental #KelolaStres #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Jujur deh, kapan terakhir kamu merasa cemas tanpa alasan yang jelas?\n\na) Baru-baru ini\nb) Kadang-kadang\nc) Jarang, tapi kalau muncul berat banget\n\nJawab pakai huruf aja di komentar. Penasaran mayoritas di sini yang mana.\n"
+}

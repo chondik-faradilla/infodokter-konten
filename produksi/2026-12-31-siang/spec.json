@@ -1,0 +1,212 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Kondisi ini diduga akibat anemia defisiensi besi.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Diduga akibat",
+            "*anemia_defisiensi_besi*"
+          ],
+          "size": 70,
+          "y": 520,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "vo": "Anemia defisiensi besi terjadi karena kekurangan zat besi yang mengakibatkan penurunan jumlah sel darah merah yang sehat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kekurangan *zat_besi*"
+          ],
+          "size": 80,
+          "y": 500,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Mengakibatkan",
+            "penurunan *sel_darah_merah*"
+          ],
+          "size": 70,
+          "y": 900,
+          "kind": "body",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "vo": "Waspadai tanda-tanda anemia defisiensi besi.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Waspadai tanda-tanda\nanemia defisiensi besi"
+        }
+      ]
+    },
+    {
+      "vo": "Gejala lain dapat antara lain muka pucat, sulit berkonsentrasi, kaki tangan terasa dingin, hingga jantung berdetak dengan cepat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Gejala dapat",
+            "antara lain:"
+          ],
+          "size": 70,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Muka pucat dan\nsulit berkonsentrasi",
+          "y": 780,
+          "h": 210,
+          "size": 50,
+          "at": 0.6,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "Kaki tangan terasa\ndingin",
+          "y": 1030,
+          "h": 210,
+          "size": 50,
+          "at": 2,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Jantung berdetak\ncepat",
+          "y": 1280,
+          "h": 210,
+          "size": 50,
+          "at": 3.4,
+          "from": -1
+        }
+      ]
+    },
+    {
+      "vo": "Segera konsultasikan kondisi ini ke dokter.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-13-masker-jempol",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Segera konsultasikan\nkondisi ini ke dokter"
+        }
+      ]
+    },
+    {
+      "vo": "Pencegahan dapat dilakukan dengan konsumsi makanan tinggi zat besi seperti daging merah, sayuran hijau, dan kacang-kacangan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pencegahan dengan",
+            "*makanan_tinggi_zat_besi*"
+          ],
+          "size": 70,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "scale",
+          "text": "Daging merah dan\nsayuran hijau",
+          "y": 780,
+          "h": 210,
+          "size": 50,
+          "at": 0.6,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Kacang-kacangan",
+          "y": 1030,
+          "h": 210,
+          "size": 50,
+          "at": 2,
+          "from": 1
+        }
+      ]
+    },
+    {
+      "vo": "Bagikan info ini kepada rekan yang sering mengeluh cepat lelah!",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Bagikan info ini ke",
+            "rekan yang cepat lelah"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WASPADA KELELAHAN",
+    "lines": [
+      "Sering lelah,",
+      "*pusing_dan_sesak?*"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "Anemia",
+      "Defisiensi Besi"
+    ]
+  },
+  "caption": "Sering merasa lelah dan kurang berenergi? Bisa jadi itu tanda anemia defisiensi besi!\n\nAnemia defisiensi besi adalah kekurangan zat besi yang mengakibatkan penurunan jumlah sel darah merah yang sehat. Gejala dapat antara lain muka pucat, sulit berkonsentrasi, kaki tangan terasa dingin, dan jantung berdetak cepat.\n\nPencegahan dapat dilakukan dengan konsumsi makanan tinggi zat besi seperti:\n✅ Daging merah tanpa lemak\n✅ Sayuran hijau (bayam, brokoli)\n✅ Kacang-kacangan\n\nSegera konsultasikan kondisi ini ke dokter untuk mendapatkan pemeriksaan dan penanganan yang tepat.\n\nBagikan info ini ke rekan atau keluarga yang sering mengeluh cepat lelah!\n\nSumber: Ditjen Kesehatan Lanjutan, Kemenkes RI\n\n#AnemiaDefisiensiBesi #ZatBesi #Anemia #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Siapa di sini yang sering ngerasa lelah dan kurang berenergi? 🙋\n\nBisa jadi itu tanda anemia defisiensi besi. Gejala lainnya apa aja yang paling terasa buat kamu? Share di kolom komentar ya!\n"
+}

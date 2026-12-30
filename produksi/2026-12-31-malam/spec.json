@@ -1,0 +1,259 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Gangguan pendengaran adalah semua jenis gangguan dalam proses pendengaran normal.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Gangguan pendengaran",
+            "adalah semua jenis",
+            "gangguan dalam proses",
+            "pendengaran normal"
+          ],
+          "size": 70,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Pendengaran normal terjadi ketika gelombang suara ditangkap oleh telinga luar, melalui telinga tengah, dan akhirnya mencapai telinga dalam.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pendengaran normal:"
+          ],
+          "size": 74,
+          "y": 460,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "ditangkap oleh\ntelinga luar",
+          "y": 690,
+          "h": 210,
+          "size": 48,
+          "at": 0.6,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Melalui telinga\ntengah",
+          "y": 940,
+          "h": 210,
+          "size": 48,
+          "at": 2,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Mencapai telinga\ndalam",
+          "y": 1190,
+          "h": 210,
+          "size": 48,
+          "at": 3.4,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Gangguan pendengaran dapat disebabkan oleh berbagai faktor.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Gangguan pendengaran\ndapat disebabkan\nberbagai faktor"
+        }
+      ]
+    },
+    {
+      "vo": "Penyebabnya dapat antara lain sensorineural, konduktif, atau campuran.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Penyebabnya dapat",
+            "antara lain:"
+          ],
+          "size": 74,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Sensorineural:\ngangguan sensori atau\nsaraf telinga dalam",
+          "y": 690,
+          "h": 210,
+          "size": 44,
+          "at": 0.6,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Konduktif:\nhambatan penghantaran\nsuara",
+          "y": 940,
+          "h": 210,
+          "size": 44,
+          "at": 2,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Campuran:\ncampuran keduanya",
+          "y": 1190,
+          "h": 210,
+          "size": 44,
+          "at": 3.4,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Gejala dapat antara lain kesulitan mendengar, sering meminta ulang, dan mendengarkan musik atau TV lebih keras.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Gejala dapat antara\nlain kesulitan mendengar"
+        }
+      ]
+    },
+    {
+      "vo": "Beberapa jenis gangguan pendengaran memang tidak dapat dicegah, misalnya karena faktor usia atau kondisi cacat telinga bawaan sejak lahir.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Beberapa jenis",
+            "gangguan pendengaran",
+            "*tidak_dapat_dicegah*"
+          ],
+          "size": 70,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "misalnya karena faktor usia",
+            "atau kondisi cacat telinga",
+            "bawaan sejak lahir"
+          ],
+          "size": 56,
+          "kind": "body",
+          "y": 860,
+          "at": 2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Namun, kita dapat mencegahnya dengan menghindari suara keras, menjaga kebersihan telinga, dan menghindari trauma pada telinga.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Namun, dapat dicegah",
+            "dengan:"
+          ],
+          "size": 74,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Hindari suara\nkeras terus-menerus",
+          "y": 690,
+          "h": 210,
+          "size": 48,
+          "at": 0.6,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Jaga kebersihan\ntelinga",
+          "y": 940,
+          "h": 210,
+          "size": 48,
+          "at": 2,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Hindari trauma\npada telinga",
+          "y": 1190,
+          "h": 210,
+          "size": 48,
+          "at": 3.4,
+          "from": -1
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "REALITA PAHIT",
+    "lines": [
+      "Gangguan pendengaran",
+      "*tidak selalu*",
+      "*bisa dicegah*"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "Pencegahan",
+      "Tetap Penting"
+    ]
+  },
+  "caption": "Gangguan pendengaran adalah semua jenis gangguan dalam proses pendengaran normal. Penyebabnya dapat antara lain sensorineural, konduktif, atau campuran.\n\nBeberapa jenis gangguan pendengaran memang tidak dapat dicegah, misalnya karena faktor usia atau kondisi cacat telinga bawaan sejak lahir. Namun, kita dapat mencegahnya dengan:\n✅ Menghindari suara keras terus-menerus\n✅ Menjaga kebersihan telinga\n✅ Menghindari trauma pada telinga\n\nJika ada gejala, segera konsultasikan ke tenaga kesehatan.\n\nBagikan info ini ke keluarga atau rekan yang sering mendengarkan musik keras!\n\nSumber: Kemenkes RI\n\n#GangguanPendengaran #KesehatanTelinga #Pencegahan #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Jujur, seberapa sering kamu mendengarkan musik keras lewat earphone? 🎧\n\na) Setiap hari\nb) Kadang-kadang\nc) Jarang\n\nJawab pakai huruf aja di komentar. Penasaran, kamu termasuk yang mana?\n"
+}

@@ -1,0 +1,328 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Hipertensi tidak menunjukkan gejala pada sebagian besar penderita.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Hipertensi tidak menunjukkan gejala"
+          ],
+          "size": 80,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "pada sebagian besar penderita"
+          ],
+          "size": 60,
+          "y": 760,
+          "at": 0.6
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Hipertensi adalah peningkatan tekanan darah di dalam arteri.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Hipertensi adalah",
+            "peningkatan tekanan darah"
+          ],
+          "size": 80,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "di dalam arteri"
+          ],
+          "size": 60,
+          "y": 760,
+          "at": 0.6
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Sistolik lebih dari 140 mmHg dan diastolik lebih dari 90 mmHg, pada 2 kali pengukuran dengan selang waktu 5 menit dalam keadaan cukup istirahat.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Sistolik > 140 mmHg",
+            "Diastolik > 90 mmHg"
+          ],
+          "size": 72,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "icon",
+          "icon": "meter",
+          "size": 260,
+          "x": 540,
+          "y": 700,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "pada 2 kali pengukuran",
+            "selang 5 menit, cukup istirahat"
+          ],
+          "size": 58,
+          "y": 900,
+          "at": 0.8
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Gejala dapat timbul pada hipertensi berat atau menahun dan tidak diobati.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-04-mencatat-clipboard",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Gejala dapat timbul\npada hipertensi berat"
+        }
+      ]
+    },
+    {
+      "vo": "Dapat timbul gejala seperti sakit kepala, kelelahan, mual, muntah, sesak napas, gelisah, serta pandangan menjadi kabur.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Gejala hipertensi",
+            "berat atau menahun"
+          ],
+          "size": 72,
+          "y": 470,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "head",
+          "text": "Sakit kepala",
+          "y": 690,
+          "h": 190,
+          "size": 50,
+          "at": 0.6,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "tired",
+          "text": "Kelelahan",
+          "y": 870,
+          "h": 190,
+          "size": 50,
+          "at": 2.2,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "breath",
+          "text": "Sesak napas",
+          "y": 1090,
+          "h": 190,
+          "size": 50,
+          "at": 3.8,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Jika tidak dikontrol, hipertensi dapat menyebabkan komplikasi seperti penyakit jantung koroner dan stroke.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-01-jempol-semangat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jika tidak dikontrol\ndapat komplikasi"
+        }
+      ]
+    },
+    {
+      "vo": "Hipertensi dapat dicegah dengan CERDIK: cek kesehatan secara rutin, enyahkan asap rokok, rajin aktivitas fisik, diet seimbang, istirahat cukup, kelola stres dengan baik.",
+      "min": 10.8,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Cegah dengan",
+            "CERDIK"
+          ],
+          "size": 92,
+          "y": 430,
+          "at": 0.1,
+          "color": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Cek kesehatan\nsecara rutin",
+          "y": 650,
+          "h": 190,
+          "size": 50,
+          "at": 0.59,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "nosmoke",
+          "text": "Enyahkan asap\nrokok",
+          "y": 870,
+          "h": 190,
+          "size": 50,
+          "at": 2.16,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "Rajin aktivitas\nfisik",
+          "y": 1090,
+          "h": 190,
+          "size": 50,
+          "at": 3.73,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Diet seimbang",
+          "y": 1310,
+          "h": 190,
+          "size": 50,
+          "at": 5.31,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "rest",
+          "text": "Istirahat cukup",
+          "y": 1530,
+          "h": 190,
+          "size": 50,
+          "at": 6.88,
+          "from": -1
+        },
+        {
+          "type": "card",
+          "icon": "calm",
+          "text": "Kelola stres\ndengan baik",
+          "y": 1750,
+          "h": 190,
+          "size": 50,
+          "at": 8.45,
+          "from": 1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.49
+        }
+      ]
+    },
+    {
+      "vo": "Kapan terakhir kamu cek tekanan darah? Jawab di komentar, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kapan *terakhir* kamu",
+            "cek tekanan darah?"
+          ],
+          "size": 86,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Jawab di komentar, ya"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "CEK SEKARANG",
+    "lines": [
+      "Gejala tidak muncul",
+      "pada sebagian",
+      "besar penderita"
+    ],
+    "pose": "dokter-04-mencatat-clipboard",
+    "accent": [
+      31,
+      111,
+      209
+    ],
+    "badge": [
+      "sistolik >140",
+      "diastolik >90"
+    ]
+  },
+  "caption": "Hipertensi tidak menunjukkan gejala pada sebagian besar penderita 😟\n\nHipertensi adalah peningkatan tekanan darah di dalam arteri, ditandai sistolik lebih dari 140 mmHg dan diastolik lebih dari 90 mmHg, pada 2 kali pengukuran dengan selang waktu 5 menit dalam keadaan cukup istirahat. Tetapi gejala bisa muncul pada hipertensi berat atau menahun dan tidak diobati, seperti sakit kepala, kelelahan, mual, muntah, sesak napas, gelisah, serta pandangan menjadi kabur.\n\nJika tidak dikontrol, hipertensi dapat menyebabkan komplikasi seperti penyakit jantung koroner dan stroke.\n\nHipertensi dapat dicegah dengan CERDIK:\n✅ Cek kesehatan secara rutin\n✅ Enyahkan asap rokok\n✅ Rajin aktivitas fisik\n✅ Diet seimbang\n✅ Istirahat cukup\n✅ Kelola stres dengan baik\n\nKapan terakhir kamu cek tekanan darah? Jawab di komentar 👇 Tag keluarga yang perlu diingatkan.\n\nSumber: Kemenkes RI\n\n#Hipertensi #DarahTinggi #CERDIK #CekTekananDarah #HidupSehat #PencegahanHipertensi #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Pertanyaan serius tapi santai: kapan terakhir kamu cek tekanan darah? 🩸\n\na) Bulan ini\nb) Tahun lalu\nc) Lupa… atau belum pernah sama sekali 😅\n\nJawab pakai huruf aja di komentar. Penasaran mayoritas di sini yang mana.\n"
+}

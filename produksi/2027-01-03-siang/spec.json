@@ -1,0 +1,235 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Bayi napas cepat atau sulit menyusu? Ibu perlu waspada. Ini bisa jadi tanda Penyakit Jantung Bawaan pada anak.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Bayi napas cepat",
+            "atau sulit menyusu?"
+          ],
+          "size": 80,
+          "y": 600
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Waspada tanda",
+            "Penyakit Jantung Bawaan"
+          ],
+          "size": 60,
+          "y": 1000
+        },
+        {
+          "type": "source",
+          "text": "Sumber: IDAI"
+        }
+      ]
+    },
+    {
+      "vo": "PJB adalah kelainan struktur jantung sejak lahir, terjadi pada siapa saja.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Apa itu PJB?"
+          ],
+          "size": 80,
+          "y": 600
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Kelainan struktur jantung",
+            "sejak bayi lahir"
+          ],
+          "size": 60,
+          "y": 1000
+        }
+      ]
+    },
+    {
+      "vo": "Kondisi ini merupakan salah satu kelainan bawaan tersering dan dapat terjadi pada kehamilan yang tampak normal.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 200,
+          "x": 720,
+          "y": 600
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Salah satu kelainan",
+            "bawaan tersering"
+          ],
+          "size": 60,
+          "y": 1000
+        }
+      ]
+    },
+    {
+      "vo": "Mudah lelah saat beraktivitas juga perlu diwaspadai.",
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-02-tangan-bersedekap",
+          "size": 800,
+          "y": 1130,
+          "bubble": "Mudah lelah\nperlu diwaspadai"
+        }
+      ]
+    },
+    {
+      "vo": "Gejala PJB antara lain napas cepat, sulit menyusu, dan ujung jari kebiruan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Gejala PJB"
+          ],
+          "size": 80,
+          "y": 500
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "Napas cepat\natau sesak",
+          "y": 780,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Sulit menyusu",
+          "y": 1030,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Ujung jari\ntampak kebiruan",
+          "y": 1280,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Deteksi dini sangat penting bagi masa depan anak.",
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-06-peluk-hati-sehat",
+          "size": 800,
+          "y": 1130,
+          "bubble": "Deteksi dini\nsangat penting"
+        }
+      ]
+    },
+    {
+      "vo": "PJB dapat dicurigai lewat pemeriksaan fisik dan dikonfirmasi dengan ekokardiografi.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Deteksi PJB"
+          ],
+          "size": 80,
+          "y": 500
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Pemeriksaan fisik\n(bising jantung)",
+          "y": 850,
+          "accent": [
+            22,
+            179,
+            163
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Ekokardiografi",
+          "y": 1150,
+          "accent": [
+            18,
+            48,
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Segera konsultasikan ke dokter bila menemukan tanda yang tidak biasa. Pemeriksaan dini langkah sederhana dapat menyelamatkan masa depan anak.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Jangan ragu",
+            "konsultasi dokter!"
+          ],
+          "size": 70,
+          "y": 700
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Kirim ke orang tua",
+            "yang butuh info ini"
+          ],
+          "size": 50,
+          "y": 1200,
+          "kind": "body"
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1400
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "INFO JANTUNG ANAK",
+    "lines": [
+      "Deteksi Dini",
+      "PJB",
+      "Pada Anak"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "Penting",
+      "Tanda Waspada"
+    ]
+  },
+  "caption": "Ibu, waspadai tanda Penyakit Jantung Bawaan pada anak. Deteksi dini langkah sederhana dapat menyelamatkan masa depan anak. Segera konsultasikan ke dokter bila menemukan tanda yang tidak biasa. \n\nSumber: IDAI\n\n#infodokter #inidokterku #PJB #JantungAnak #DeteksiDini #KesehatanAnak #AnakSehat",
+  "threads": "Apakah Ibu pernah memperhatikan napas bayi yang dirasa lebih cepat dari biasanya? Tanda apa saja yang menurut Ibu perlu diwaspadai dari kondisi si kecil? Ceritakan di kolom komentar ya!"
+}

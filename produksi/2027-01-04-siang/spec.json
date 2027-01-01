@@ -1,0 +1,247 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Kongres Rumah Sakit Sedunia ke-48 di Jenewa Swiss, 10 sampai 13 November 2026.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 280,
+          "x": 540,
+          "y": 580,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "WHC ke-48, Jenewa Swiss",
+            "10-13 November 2026"
+          ],
+          "size": 72,
+          "y": 950,
+          "at": 0.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: PERSI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Hanevi Djasri hadir sebagai anggota IHF-Geneva Scientific Committee, perwakilan PERSI dan MMR UGM.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Hanevi Djasri hadir sebagai",
+            "anggota IHF-Geneva Scientific Committee",
+            "perwakilan PERSI dan MMR UGM"
+          ],
+          "size": 64,
+          "y": 1000,
+          "at": 0.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: PERSI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Isu strategis dibahas: Mutu, Kepemimpinan, AI, dan Keberlanjutan.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Isu strategis dibahas:"
+          ],
+          "size": 76,
+          "y": 480,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Mutu layanan\nKepemimpinan",
+          "y": 720,
+          "h": 190,
+          "size": 48,
+          "at": 1,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "AI dalam kesehatan\nKeberlanjutan",
+          "y": 960,
+          "h": 190,
+          "size": 48,
+          "at": 2.5,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: PERSI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Tersedia Renungan dan RTL untuk rumah sakit Indonesia di situs mutupelayanankesehatan.net.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Renungan & RTL\nuntuk RS Indonesia"
+        }
+      ]
+    },
+    {
+      "vo": "Reportase WHC ke-48 tersedia: pengantar, hari satu, hari dua, dan hari tiga.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Reportase WHC ke-48 tersedia:"
+          ],
+          "size": 76,
+          "y": 420,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Pengantar\nHari I\nHari II\nHari III",
+          "y": 680,
+          "h": 260,
+          "size": 48,
+          "at": 1.2,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: mutupelayanankesehatan.net",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Baca renungan dan rencana aksi untuk rumah sakit Indonesia.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-04-mencatat-clipboard",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Baca renungan\n& rencana aksi"
+        }
+      ]
+    },
+    {
+      "vo": "Semua reportase dan renungan ada di mutupelayanankesehatan.net.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Lihat lengkap di",
+            "mutupelayanankesehatan.net"
+          ],
+          "size": 72,
+          "y": 600,
+          "at": 0.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: mutupelayanankesehatan.net",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Kirim ke rekan kerja yang peduli mutu layanan rumah sakit.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kirim ke rekan kerja",
+            "yang peduli mutu layanan RS"
+          ],
+          "size": 76,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Baca renungannya bersama"
+          ],
+          "size": 60,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 760,
+          "at": 1.2
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.8
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "WAWASAN GLOBAL",
+    "lines": [
+      "WHC ke-48 Jenewa",
+      "Isu: Mutu, AI, Keberlanjutan"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "10-13 Nov 2026",
+      "Hanevi Djasri, PERSI"
+    ]
+  },
+  "caption": "Kongres Rumah Sakit Sedunia (WHC) ke-48 di Jenewa Swiss, 10-13 November 2026, dihadiri Hanevi Djasri sebagai anggota IHF-Geneva Scientific Committee serta perwakilan PERSI dan MMR UGM.\n\nIsu strategis dibahas: Mutu, Kepemimpinan, AI, hingga Keberlanjutan.\n\nReportase WHC ke-48 tersedia di mutupelayanankesehatan.net: pengantar, hari I, hari II, hari III, serta Renungan dan RTL untuk rumah sakit Indonesia.\n\nKirim ke rekan kerja yang peduli mutu layanan rumah sakit. Baca renungannya bersama 👇\n\nSumber: PERSI\n\n#MutuRumahSakit #WHC48 #PERSI #KualitasLayanan #Kepemimpinan #AIKesehatan #Keberlanjutan #infodokter #inidokterku",
+  "threads": "Pertanyaan buat yang kerja di rumah sakit atau peduli mutu layanan:\n\nKapan terakhir baca wawasan global Kongres Rumah Sakit Sedunia & buat rencana aksi?\n\na) Baru-baru ini\nb) Setahun lalu\nc) Belum pernah / lupa\n\nJawab pakai huruf di komentar. Penasaran mayoritas di sini yang mana 👇"
+}

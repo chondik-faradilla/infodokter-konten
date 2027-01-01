@@ -1,0 +1,316 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    31,
+    111,
+    209
+  ],
+  "scenes": [
+    {
+      "vo": "Sering haus, kencing berulang malam, makan banyak tapi badan turun lima sampai sepuluh kilogram dalam dua sampai empat minggu.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Sering haus,",
+            "kencing berulang malam,",
+            "makan banyak"
+          ],
+          "size": 76,
+          "y": 460,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "badan turun",
+            "5-10 kg dalam",
+            "2-4 minggu"
+          ],
+          "size": 70,
+          "y": 720,
+          "at": 1.5
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Gejala itu tanda diabetes melitus, penyakit kronis yang bisa meningkatkan morbiditas dan mortalitas.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Tanda gejala",
+            "diabetes melitus"
+          ],
+          "size": 84,
+          "y": 480,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Penyakit kronis,",
+            "meningkatkan",
+            "morbiditas dan",
+            "mortalitas"
+          ],
+          "size": 66,
+          "y": 760,
+          "at": 1.2,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Ada dua tipe. Tipe 1 tubuh tidak memproduksi insulin. Tipe 2 ditandai kenaikan gula darah akibat penurunan sekresi insulin dan atau resistensi insulin.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "clinic",
+          "size": 260,
+          "x": 540,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tipe 1: tubuh",
+            "tidak memproduksi",
+            "insulin"
+          ],
+          "size": 76,
+          "y": 880,
+          "at": 0.8
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Tipe 2: penurunan",
+            "sekresi insulin",
+            "dan atau resistensi insulin"
+          ],
+          "size": 66,
+          "y": 1140,
+          "at": 2.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Kemenkes RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Bayangkan seseorang terdiagnosis tipe 2, tapi tetap bisa produktif dengan pengelolaan yang benar.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-01-jempol-semangat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Tetap bisa\nproduktif!"
+        }
+      ]
+    },
+    {
+      "vo": "Terapi dokter yang benar, diet seimbang, dan olahraga teratur.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Yang perlu",
+            "dijalani:"
+          ],
+          "size": 82,
+          "y": 380,
+          "at": 0.07
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Terapi dokter:\nobat, dosis,\ndan waktu yang benar",
+          "y": 620,
+          "h": 200,
+          "size": 46,
+          "at": 0.59,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "food",
+          "text": "Diet seimbang\n60-70% karbohidrat,\n20-25% lemak,\n10-15% protein",
+          "y": 870,
+          "h": 240,
+          "size": 44,
+          "at": 1.85,
+          "from": 1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "walk",
+          "text": "Olahraga teratur\n3-4 kali\nseminggu",
+          "y": 1120,
+          "h": 200,
+          "size": 46,
+          "at": 3.1,
+          "from": -1
+        }
+      ]
+    },
+    {
+      "vo": "Olahraga dapat membantu mengatasi resistensi insulin.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-07-menjelaskan-presentasi",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Olahraga dapat membantu\nmengatasi resistensi"
+        }
+      ]
+    },
+    {
+      "vo": "Kontrol HbA1c tiap 3 bulan sekali, periksa mata tiap tahun, hindari alkohol dan rokok.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Langkah",
+            "lanjutan:"
+          ],
+          "size": 82,
+          "y": 380,
+          "at": 0.09
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "HbA1c tiap\n3 bulan\nsekali",
+          "y": 620,
+          "h": 200,
+          "size": 48,
+          "at": 0.68,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Periksa mata\ntiap tahun",
+          "y": 870,
+          "h": 200,
+          "size": 48,
+          "at": 2.04,
+          "from": 1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Hindari alkohol\ndan rokok",
+          "y": 1120,
+          "h": 200,
+          "size": 46,
+          "at": 3.4,
+          "from": -1
+        }
+      ]
+    },
+    {
+      "vo": "Kirim ke keluarga yang menderita diabetes, jangan tunda kontrol rutin.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Jangan tunda",
+            "kontrol rutin"
+          ],
+          "size": 86,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Kirim ke keluarga",
+            "yang menderita",
+            "diabetes"
+          ],
+          "size": 58,
+          "y": 780,
+          "at": 1,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "HIDUP DENGAN DIABETES",
+    "lines": [
+      "Diabetes",
+      "tipe 2",
+      "produktif"
+    ],
+    "pose": "dokter-01-jempol-semangat",
+    "accent": [
+      31,
+      111,
+      209
+    ],
+    "badge": [
+      "Olahraga teratur",
+      "3-4 kali",
+      "seminggu"
+    ]
+  },
+  "caption": "Sering haus, kencing berulang malam, makan banyak tapi badan turun 5 sampai 10 kilogram dalam 2 sampai 4 minggu. (ilustrasi)\n\nGejala itu tanda diabetes melitus, penyakit kronis yang bisa meningkatkan morbiditas dan mortalitas. Ada dua tipe: tipe 1 (tubuh tidak memproduksi insulin) dan tipe 2 (kenaikan gula darah akibat penurunan sekresi insulin dan atau resistensi insulin).\n\nBayangkan seseorang terdiagnosis tipe 2, tapi tetap bisa produktif dengan pengelolaan yang benar. Penatalaksanaan yang perlu dijalani:\n✅ Terapi dokter: obat, dosis, dan waktu yang benar\n✅ Diet seimbang (60-70% karbohidrat, 20-25% lemak, 10-15% protein)\n✅ Olahraga teratur 3-4 kali seminggu\n\nOlahraga dapat membantu mengatasi resistensi insulin. Kontrol HbA1c tiap 3 bulan sekali, periksa mata tiap tahun. Hindari alkohol dan rokok.\n\nJangan tunda kontrol rutin. Kirim ke keluarga yang menderita diabetes 👇\n\nSumber: Kemenkes RI\n\n#Diabetes #DiabetesTipe2 #KontrolDiabetes #HidupSehat #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Kalau kamu atau keluargamu didiagnosis diabetes melitus, langkah pertama apa?\n\nKamu pilih mana?\na) Langsung kontrol ke dokter\nb) Atur pola makan dan olahraga dulu\nc) Bingung, belum tahu mulai dari mana\n\nJawab pakai huruf di komentar. Penasaran jawaban mayoritas di sini."
+}

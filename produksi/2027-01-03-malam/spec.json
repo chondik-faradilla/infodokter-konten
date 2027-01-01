@@ -1,0 +1,309 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Setiap kurang lebih 25 menit, satu perempuan Indonesia meninggal dunia karena kanker serviks.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Setiap *kurang_lebi_25_menit*,"
+          ],
+          "size": 70,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "number",
+          "value": 1,
+          "size": 300,
+          "y": 760,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 0.4,
+          "count": 1.5,
+          "dots": false
+        },
+        {
+          "type": "text",
+          "lines": [
+            "perempuan Indonesia *meninggal_dunia*",
+            "karena kanker serviks"
+          ],
+          "size": 70,
+          "y": 1040,
+          "at": 1.2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: POGI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Padahal, sembilan puluh persen kasusnya dapat dicegah lewat vaksinasi HPV dan skrining rutin.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Padahal,"
+          ],
+          "size": 80,
+          "y": 540,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "*90_persen* kasusnya",
+            "dapat dicegah lewat",
+            "*vaksinasi_HPV* dan",
+            "skrining rutin"
+          ],
+          "size": 90,
+          "y": 760,
+          "at": 0.6
+        },
+        {
+          "type": "source",
+          "text": "Sumber: POGI",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "vo": "POGI menginisiasi Vaksinasi HPV Serentak dengan target lebih dari lima ratus penerima vaksin.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "shield",
+          "size": 260,
+          "x": 540,
+          "y": 600,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Target lebih dari",
+            "*500_penerima* vaksin"
+          ],
+          "size": 82,
+          "y": 1000,
+          "at": 0.4
+        },
+        {
+          "type": "source",
+          "text": "Sumber: POGI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Ini langkah nyata.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-01-jempol-semangat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Ini langkah\nnyata, lho!"
+        }
+      ]
+    },
+    {
+      "vo": "Tiga hal utama yang perlu diketahui:",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Tiga hal utama yang",
+            "*perlu_diketahui:*"
+          ],
+          "size": 76,
+          "y": 470,
+          "at": 0.05
+        },
+        {
+          "type": "card",
+          "icon": "meter",
+          "text": "90% kasus dapat\ndicegah",
+          "y": 780,
+          "h": 210,
+          "at": 0.45,
+          "from": -1,
+          "accent": [
+            22,
+            179,
+            163
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Vaksinasi HPV\ndan skrining rutin",
+          "y": 1030,
+          "h": 210,
+          "at": 1.13,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Investasi kesehatan\nmasa depan",
+          "y": 1280,
+          "h": 210,
+          "at": 1.8,
+          "from": -1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: POGI",
+          "at": 0.23
+        }
+      ]
+    },
+    {
+      "vo": "Mari saling menjaga.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-06-peluk-hati-sehat",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Mari saling\nmenjaga"
+        }
+      ]
+    },
+    {
+      "vo": "Segera cek jadwal vaksinasi HPV, edukasi orang terdekat, dan dukung gerakan pencegahan kanker serviks.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Langkah aksi:"
+          ],
+          "size": 92,
+          "y": 430,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Cek jadwal vaksinasi\nHPV terdekat",
+          "y": 690,
+          "h": 210,
+          "size": 44,
+          "at": 0.9,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Edukasi orang\nterdekat",
+          "y": 950,
+          "h": 210,
+          "size": 48,
+          "at": 3,
+          "from": 1,
+          "accent": [
+            22,
+            179,
+            163
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Dukung gerakan\npencegahan",
+          "y": 1210,
+          "h": 210,
+          "size": 48,
+          "at": 5,
+          "from": -1
+        }
+      ]
+    },
+    {
+      "vo": "Kirim video ini ke rekan perempuanmu agar mereka terlindungi. Sehat selalu, ya.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Kirim ke *rekan_perempuanmu*",
+            "agar mereka terlindungi"
+          ],
+          "size": 86,
+          "y": 560,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Sehat selalu, ya"
+          ],
+          "size": 58,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 800,
+          "at": 1
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.6
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "CEGAH KANKER SERVIKS",
+    "lines": [
+      "Vaksinasi HPV massal",
+      "target *500+* perempuan"
+    ],
+    "pose": "dokter-03-punya-ide",
+    "accent": [
+      22,
+      179,
+      163
+    ],
+    "badge": [
+      "target",
+      "500+ penerima vaksin"
+    ]
+  },
+  "caption": "Setiap kurang lebih 25 menit, satu perempuan Indonesia meninggal dunia akibat kanker serviks 😢 Padahal, 90% kasusnya dapat dicegah dengan vaksinasi HPV dan skrining rutin.\n\nPOGI menginisiasi Vaksinasi HPV Serentak dengan target lebih dari 500 penerima vaksin sebagai aksi nyata menuju target Eliminasi Kanker Serviks WHO.\n\nMari saling menjaga:\n✅ Cek jadwal vaksinasi HPV terdekat\n✅ Edukasi orang terdekat\n✅ Dukung gerakan pencegahan\n\nKirim video ini ke rekan perempuanmu agar mereka terlindungi. Sehat selalu, ya 👇\n\nSumber: Perkumpulan Obstetri dan Ginekologi Indonesia (POGI).\n\n#KankerServiks #VaksinHPV #CegahKankerServiks #KesehatanPerempuan #VaksinasiHPV #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Kamu sudah tahu kalau 90% kanker serviks bisa dicegah? 🩸\n\nPadahal 90% kasusnya bisa dicegah lewat vaksinasi HPV & skrining rutin.\n\nSudah pernah vaksinasi HPV atau masih rencana? Cerita yuk di kolom komentar 👇\n"
+}

@@ -1,0 +1,331 @@
+{
+  "voice": "Achernar",
+  "vo_style": "Kamu narator video edukasi kesehatan INFODOKTER. Bacakan naskah berikut dalam Bahasa Indonesia dengan suara hangat, tenang, jelas, tempo sedang, beri jeda singkat antar paragraf:",
+  "accent": [
+    226,
+    76,
+    75
+  ],
+  "scenes": [
+    {
+      "vo": "Bayangkan seseorang sudah lebih dari 10 hari pilek atau hidung tersumbat, tapi anggap hanya flu biasa.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Bayangkan seseorang sudah",
+            "lebih dari 10 hari pilek"
+          ],
+          "size": 76,
+          "y": 480,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "atau hidung tersumbat"
+          ],
+          "size": 84,
+          "y": 800,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 1.5
+        },
+        {
+          "type": "icon",
+          "icon": "calendar",
+          "size": 200,
+          "x": 540,
+          "y": 1200,
+          "at": 2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes RI",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "vo": "Flu biasa biasanya memuncak setelah tiga hingga lima hari lalu membaik, namun infeksi sinus bisa bertahan lebih lama.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Flu biasa biasanya memuncak",
+            "setelah tiga hingga lima hari lalu membaik"
+          ],
+          "size": 76,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Infeksi sinus: bisa bertahan",
+            "lebih lama"
+          ],
+          "size": 76,
+          "y": 880,
+          "color": [
+            226,
+            76,
+            75
+          ],
+          "at": 2
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Sinus meradang membuat lendir terjebak, dapat menjadi tempat berkembang biak bakteri.",
+      "elements": [
+        {
+          "type": "icon",
+          "icon": "drop",
+          "size": 280,
+          "x": 540,
+          "y": 580,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Sinus meradang, lendir terjebak",
+            "Bakteri dapat berkembang biak"
+          ],
+          "size": 78,
+          "y": 1000,
+          "at": 1
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes RI",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "vo": "Jangan biarkan pilek lama tanpa diperiksa.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-11-bingung-bertanya",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Jangan biarkan\npilek lama\ntanpa diperiksa!"
+        }
+      ]
+    },
+    {
+      "vo": "Tiga tanda yang bisa jadi pembeda: ingus kuning atau hijau, pilek lebih dari 10 hari, dan napas berbau.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Tanda yang bisa jadi pembeda:"
+          ],
+          "size": 80,
+          "y": 400,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Ingus kuning atau\nhijau",
+          "y": 650,
+          "h": 200,
+          "size": 48,
+          "at": 0.8,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "calendar",
+          "text": "Pilek lebih dari\n10 hari",
+          "y": 890,
+          "h": 200,
+          "size": 48,
+          "at": 2.2,
+          "from": 1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Napas berbau",
+          "y": 1130,
+          "h": 200,
+          "size": 48,
+          "at": 3.8,
+          "from": -1,
+          "accent": [
+            240,
+            150,
+            60
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Kenali ciri-cirinya, jangan menebak-nebak.",
+      "min": 3.6,
+      "elements": [
+        {
+          "type": "mascot",
+          "pose": "dokter-03-punya-ide",
+          "size": 800,
+          "y": 1130,
+          "at": 0.1,
+          "bubble": "Kenali ciri-cirinya,\njangan menebak-nebak"
+        }
+      ]
+    },
+    {
+      "vo": "Istirahat cukup, tetap terhidrasi, cuci hidung dengan larutan saline yang dapat membantu mengencerkan lendir. Jika tidak membaik dalam tujuh hari atau demam terus-menerus atau wajah bengkak atau nyeri wajah, segera periksakan ke dokter.",
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Lakukan sekarang:"
+          ],
+          "size": 84,
+          "y": 380,
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "icon": "shield",
+          "text": "Istirahat cukup\n& tetap terhidrasi",
+          "y": 620,
+          "h": 200,
+          "size": 44,
+          "at": 0.8,
+          "from": -1,
+          "accent": [
+            31,
+            111,
+            209
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "check",
+          "text": "Cuci hidung\ndengan larutan saline",
+          "y": 850,
+          "h": 200,
+          "size": 44,
+          "at": 3,
+          "from": 1,
+          "accent": [
+            22,
+            179,
+            163
+          ]
+        },
+        {
+          "type": "card",
+          "icon": "clinic",
+          "text": "Tidak membaik dalam tujuh hari\natau demam terus-menerus\natau wajah bengkak\natau nyeri wajah\nsegera periksakan ke dokter",
+          "y": 1000,
+          "h": 320,
+          "size": 42,
+          "at": 5.5,
+          "from": -1,
+          "accent": [
+            226,
+            76,
+            75
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Sumber: Ditjen Keslan Kemenkes RI",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "vo": "Pilek lama bukan hal sepele, cek ke dokter sebelum berlarut-larut. Kirim ke teman yang suka mengabaikan pilek.",
+      "tail": 2.5,
+      "elements": [
+        {
+          "type": "text",
+          "lines": [
+            "Pilek lama bukan hal sepele,",
+            "cek dokter sebelum berlarut-larut"
+          ],
+          "size": 74,
+          "y": 520,
+          "at": 0.1
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Kirim ke teman yang suka",
+            "mengabaikan pilek"
+          ],
+          "size": 56,
+          "kind": "body",
+          "weight": 800,
+          "color": [
+            31,
+            111,
+            209
+          ],
+          "y": 820,
+          "at": 1.2
+        },
+        {
+          "type": "logo",
+          "w": 780,
+          "y": 1120,
+          "at": 1.8
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "Pilek lebih dari 10 hari?",
+    "lines": [
+      "Bisa jadi",
+      "sinusitis",
+      "bukan flu biasa"
+    ],
+    "pose": "dokter-11-bingung-bertanya",
+    "accent": [
+      226,
+      76,
+      75
+    ],
+    "badge": [
+      "Lebih dari 10 hari",
+      "dicurigai sinusitis"
+    ]
+  },
+  "caption": "Bayangkan sudah lebih dari 10 hari pilek tapi anggap flu biasa 😟 Bisa jadi itu sinusitis, lho!\n\nFlu biasa biasanya memuncak setelah tiga hingga lima hari lalu membaik. Infeksi sinus bisa bertahan lebih lama. Tanda-tandanya:\n🟡 Ingus kuning atau hijau\n📅 Pilek lebih dari 10 hari\n👃 Napas berbau\n\nLakukan:\n✅ Istirahat cukup & tetap terhidrasi\n✅ Cuci hidung dengan larutan saline yang dapat membantu mengencerkan lendir\n🚨 Tidak membaik dalam tujuh hari atau demam terus-menerus atau wajah bengkak atau nyeri wajah, segera periksakan ke dokter\n\nJangan biarkan pilek lama tanpa diperiksa. Simpan & bagikan ke yang suka nganggurin pilek 👇\n\nSumber: Direktorat Jenderal Kesehatan Lanjutan Kemenkes RI (17 April 2023).\n\n#Sinusitis #FluBiasa #PilekLama #CekKeDokter #HidupSehat #InfoKesehatan #EdukasiKesehatan #infodokter #inidokterku",
+  "threads": "Pilek berapa hari terlama kamu biarkan tanpa ke dokter? 🤔\n\na) 1–2 hari\nb) 3–5 hari\nc) Seminggu lebih\nd) Dua minggu, eh malah sembuh sendiri 😅\n\nJawab pakai huruf di komentar. Biar tahu pola kita sama nggak 👇"
+}
